@@ -1,6 +1,3 @@
-# --- โปรเจกต์ภายนอก (มี git ของตัวเองอยู่แล้ว: github.com/ArcReel/ArcReel) ---
-ArcReel/
-
 # --- Python ---
 __pycache__/
 *.pyc

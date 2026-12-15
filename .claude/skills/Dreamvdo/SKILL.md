@@ -12,7 +12,7 @@ description: ควบคุมการผลิตวิดีโอซีร�
 **ที่อยู่ไฟล์ — งานทุกชิ้นที่ผลิตจากโปรเจ็คนี้เก็บใน Dream Content เท่านั้น ไม่เก็บใน VDE (ผู้ใช้สั่ง 15 ธ.ค.)**
 - skill นี้: `C:\Users\snoyk\OneDrive\Documents\Dream Content\.claude\skills\Dreamvdo\` (ใช้ได้เมื่อเปิด Claude Code ในโฟลเดอร์ Dream Content)
 - `VDE` = `C:\Users\snoyk\OneDrive\Documents\VisualDramaEngine_Codex` (เปลี่ยนได้ด้วย env `VDE_ROOT`) · มีเครื่องมือที่สคริปต์เรียกใช้: fal_image, xai_video, elevenlabs, ledger, คลัง `sfx/`, key ของ fal/xAI/ElevenLabs และบัญชี `Accounting/global_ledger.jsonl`
-- `DC` = `C:\Users\snoyk\OneDrive\Documents\Dream Content` · `E` = `DC/<วดป>_<ชื่อฝัน>` เช่น `151269_ฝันเห็นคนเสียชีวิต` (วันเดือนปี พ.ศ. 2 หลัก ของวันเริ่มตอน) เก็บภาพ วิดีโอ เสียง Draft prompt ทั้งหมดของตอน · `DC/kit/` = cards.py + fonts/ ที่ใช้ร่วมทุกตอน
+- `DC` = `C:\Users\snoyk\OneDrive\Documents\Dream Content` · `E` = `DC/<วดป>_<ชื่อฝัน>` เช่น `151269_ฝันเห็นคนเสียชีวิต` (วันเดือนปี พ.ศ. 2 หลัก ของวันเริ่มตอน) เก็บภาพ วิดีโอ เสียง Draft prompt ทั้งหมดของตอน · `DC/kit/` = cards.py + fonts/ ที่ใช้ร่วมทุกตอน · `DC/kit/sheets/` = ชีตกลางที่ใช้ซ้ำ (`C01_Jan_CS_อยุธยา.png` แม่จันทร์ชุดอยุธยา = "SHEET_แม่จันทร์_อยุธยา" ที่บทอ้างถึง · `_LOGO_ref.png` โลโก้หวยเจ๊ไฝบนพื้นเข้มสำหรับแนบเจนป้าย)
 - VDE ใช้แค่เป็นที่อยู่ของเครื่องมือและ key (สคริปต์ตอนอ้าง `VDE_ROOT` เอง) และตอนแม่แบบ EP01 (อ่านอย่างเดียว) · ห้ามสร้างหรือเก็บไฟล์งานใน VDE
 - รันสคริปต์ด้วย path เต็มจากที่ไหนก็ได้ (`python "<E>/gen.py" …`) · Dream Content ไม่ใช่ git repo จึงไม่ commit · ไฟล์ภาพ ปก บท ของทีมอยู่ที่ `Dream Content/Asset`, `Dream Content/Script` (อ่านอย่างเดียว)
 
@@ -135,7 +135,7 @@ description: ควบคุมการผลิตวิดีโอซีร�
 ## ขั้นผลิต (รายละเอียด)
 
 1. รับบท (ไฟล์ใน `Dream Content/Script/` หรือจาก skill เขียนบท) → ตรวจว่ามีครบตาม "สิ่งที่ต้องได้จากบท"
-2. `python "C:/Users/snoyk/OneDrive/Documents/Dream Content/.claude/skills/Dreamvdo/scripts/new_ep.py" EPxx <ชื่อสั้น> "<ชื่อฝัน>" FNMLxx` → สร้าง `DC/<วดป>_<ชื่อฝัน>` พร้อมสคริปต์ที่ชี้เครื่องมือ VDE แล้ว (ไม่เสียเงิน)
+2. `python "C:/Users/snoyk/OneDrive/Documents/Dream Content/.claude/skills/Dreamvdo/scripts/new_ep.py" EPxx <ชื่อสั้น> "<ชื่อฝัน>" FNMLxx` → สร้าง `DC/<วดป>_<ชื่อฝัน>` จากแม่แบบ EP02 `151269_ฝันเห็นคนเสียชีวิต` (สคริปต์ชี้เครื่องมือ VDE แล้ว) + คัดลอกชีตแม่จันทร์อยุธยาและภาพอ้างอิงโลโก้ป้ายจาก `DC/kit/sheets/` + โครง storyboard.json (ไม่เสียเงิน) · แล้วแก้ `CHAR_REFS`/`REF_FILE` ใน gen.py ตามตัวละครของตอน
 3. เขียน `narration.json`, **`storyboard.json`** (ดูหัวข้อ "สตอรี่บอร์ด"), `prompts/`, `refs.json` · `prompts_video/` (หัวไฟล์ `# วินาที:` `# ภาพตั้งต้น:`) เขียนให้ ACTION ตรงกับ Action ใน storyboard.json
 4. `python E/gen.py board --yes` → ตรวจภาพ: ฉากตรงบท ช็อตการ์ดเว้นพื้นที่ ป้ายปิดท้ายเห็นทั้งแผ่น โลโก้บนป้ายสะกดตรงไฟล์โลโก้ (ครอปเทียบ) ไม่มีตัวหนังสืออื่นในภาพ → `approvals.py request` ทำแผ่นสตอรี่บอร์ดรายช็อต (หรือรันเองด้วย `python "C:/Users/snoyk/OneDrive/Documents/Dream Content/tools/storyboard.py" <E>`) แล้วเปิดดูว่าข้อความไม่ล้นกล่อง
 5. `python E/voice.py` → ไม่มี `!` ค้าง
