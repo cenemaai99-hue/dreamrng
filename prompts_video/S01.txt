@@ -1,0 +1,20 @@
+# วินาที: 5
+# ภาพตั้งต้น: S01
+FS3D_S01 SHOT S01. One continuous shot of a stylized 3D animated feature film, vertical 9:16.
+TARGET DURATION: 5 seconds including handles.
+Animate the supplied starting image. Use only this request's image and instructions.
+STYLE LOCK: keep the stylized 3D CG animation look of the starting image for the whole clip: soft rounded shapes, large expressive eyes, smooth stylized skin, sculpted hair. Never drift toward live-action, photographic or realistic rendering.
+One continuous take: no cuts, no transitions, no dissolves, no fades, no zoom-out or reframing.
+SCENE GEOGRAPHY: a narrow earthen pilgrim trail climbing through a lush tropical mountain forest of old Siam, giant trees, ferns and hanging vines, golden sunbeams through the canopy.
+VISIBLE CAST: exactly three people. Mook, a young Siamese woman with black hair in a low bun wrapped with a white jasmine garland, a rose-pink silk sabai with a gold border over a cream chest wrap, a dark emerald-green chong kraben with a small gold pattern, gold armlets, a gold chain necklace, brown leather sandals. Jay, a chubby Siamese man with a thin mustache and an Ayutthaya-style haircut (shaved sides, short flat-top tuft), a loose indigo cotton shirt, a brown-and-cream checked chong kraben, a red waist sash, a striped cloth shoulder bag, barefoot, carrying two cloth bundles on a bamboo pole over his shoulder. Fah, a slim Siamese woman with short upswept black hair and a white frangipani behind her right ear, an indigo-blue sabai with a white border over a white chest wrap, a maroon chong kraben, a small rattan basket, barefoot. FRAME ORDER from screen-left to screen-right: Mook (front), Jay (middle), Fah (back, slightly right).
+CAMERA POSITION / VIEW DIRECTION: on the trail a few meters ahead of the group, slightly low, looking back down the trail at them.
+OFF-FRAME: no one else enters the frame at any time.
+START STATE: Mook walks in front, turned back toward her friends with a big smile; Jay wipes his forehead; Fah laughs.
+PERFORMANCE CONTEXT: a cheerful pilgrimage; Jay is tired, the girls are excited.
+ACTION: all three keep walking uphill toward the camera at an easy pace for the whole clip. Mook turns forward again and points ahead up the trail with an excited smile. Jay puffs out his cheeks and adjusts the bamboo pole on his shoulder. Fah nudges Jay's back to keep him moving. Dust motes float in the sunbeams.
+END STATE: the three are about two steps closer to the camera, Mook still pointing ahead, smiling.
+CAMERA: a slow steady backward dolly that keeps the same distance as they walk; no other movement.
+VISUAL CONTINUITY: Preserve the starting image's faces, hair, wardrobe, set geometry, lighting character and color treatment. Every head stays fully inside the frame for the whole clip. Allow only the specified actions and camera movement. No unplanned cuts, added people or animals, identity swaps or prop teleportation.
+AUDIO MODE: no dialogue.
+No intelligible speech or speech-like lip-sync.
+AMBIENCE/SFX: birdsong, cicadas, footsteps on dry leaves, Jay's tired puff of breath.

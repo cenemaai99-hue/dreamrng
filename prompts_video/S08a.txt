@@ -1,0 +1,20 @@
+# วินาที: 5
+# ภาพตั้งต้น: S08
+FS3D_S08a SHOT S08a. One continuous shot of a stylized 3D animated feature film, vertical 9:16.
+TARGET DURATION: 5 seconds including handles.
+Animate the supplied starting image. Use only this request's image and instructions.
+STYLE LOCK: keep the stylized 3D CG animation look of the starting image for the whole clip: soft rounded shapes, large expressive eyes, smooth stylized skin, sculpted hair. Never drift toward live-action, photographic or realistic rendering.
+One continuous take: no cuts, no transitions, no dissolves, no fades, no zoom-out or reframing.
+SCENE GEOGRAPHY: the edge of the sala at sunrise, misty mountain ridges beyond and a small white-and-gold chedi on a far hilltop catching the first light; Jay and Fah waking on their mats behind Mook.
+VISIBLE CAST: exactly three people. Mook, a young Siamese woman with black hair in a low bun wrapped with a white jasmine garland, a rose-pink silk sabai with a gold border over a cream chest wrap, a dark emerald-green chong kraben with a small gold pattern, gold armlets, a gold chain necklace, brown leather sandals in front. Jay, a chubby Siamese man with a thin mustache and an Ayutthaya-style haircut (shaved sides, short flat-top tuft), a loose indigo cotton shirt, a brown-and-cream checked chong kraben, a red waist sash, a striped cloth shoulder bag, barefoot and Fah, a slim Siamese woman with short upswept black hair and a white frangipani behind her right ear, an indigo-blue sabai with a white border over a white chest wrap, a maroon chong kraben, a small rattan basket, barefoot behind her, just waking. FRAME ORDER from screen-left to screen-right: Jay and Fah (behind), Mook (front).
+CAMERA POSITION / VIEW DIRECTION: medium-wide from outside the sala, slightly low; clear sky in the upper third.
+OFF-FRAME: no one else enters the frame at any time.
+START STATE: Mook stands smiling into the morning sun; Jay and Fah are stretching and yawning.
+PERFORMANCE CONTEXT: the fear is gone; the morning feels lucky and hopeful.
+ACTION: Mook closes her eyes and breathes in the morning air with a bright smile, then opens her eyes and looks toward the distant chedi, pressing her palms together in a small respectful wai. Behind her Jay stretches with a huge yawn and Fah rubs her eyes and smiles.
+END STATE: Mook with palms together in a wai toward the chedi, smiling; Jay and Fah sitting up behind her.
+CAMERA: a slow gentle push-in toward Mook; no other movement.
+VISUAL CONTINUITY: Preserve the starting image's faces, hair, wardrobe, set geometry, lighting character and color treatment. Every head stays fully inside the frame for the whole clip. Allow only the specified actions and camera movement. No unplanned cuts, added people or animals, identity swaps or prop teleportation.
+AUDIO MODE: no dialogue.
+No intelligible speech or speech-like lip-sync.
+AMBIENCE/SFX: morning birdsong, a soft breeze, Jay's long comic yawn without words.

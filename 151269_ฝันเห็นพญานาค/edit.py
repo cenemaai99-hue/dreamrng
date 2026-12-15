@@ -1,0 +1,236 @@
+"""ฝันนี้มีเลข EP02 ฝันเห็นพญานาค — ตัดต่อ Draft: คลิปตามเสียงพากย์ + ซับ Kanit + การ์ดคัมภีร์ Taviraj (โลโก้หวยเจ๊ไฝอยู่บนป้ายในภาพ S08)
+
+รันจาก Dream Content:   python 151269_ฝันเห็นพญานาค/edit.py
+ใช้ take ล่าสุดของแต่ละช็อตใน out_video/ · ผล: Edit/พญานาค_DraftNN.mp4 (เลขถัดไปทุกครั้ง)
+ข้อความบนจอทั้งหมดแก้ที่ส่วน "ข้อความ" ด้านล่างที่เดียว
+"""
+import json, os, re, subprocess, sys
+
+HERE = os.path.dirname(os.path.abspath(__file__))
+KIT = os.path.join(os.path.dirname(HERE), 'kit')   # Dream Content/kit (cards.py + fonts)
+VDE = os.environ.get('VDE_ROOT', r'C:\Users\snoyk\OneDrive\Documents\VisualDramaEngine_Codex')   # เครื่องมือ fal/xAI/ElevenLabs/ledger/sfx เท่านั้น · งานทั้งหมดอยู่ในโฟลเดอร์นี้ (Dream Content)
+ROOT = VDE
+sys.path.insert(0, KIT)
+import cards  # noqa: E402
+
+OV, VO, ED = os.path.join(HERE, 'out_video'), os.path.join(HERE, 'เสียง', 'บรรยาย'), os.path.join(HERE, 'Edit')
+SFX = lambda f: os.path.join(ROOT, 'sfx', f)
+MUSIC_DREAM, MUSIC_WARM = SFX('mystery_dark_ba64326f.mp3'), SFX('happy_uplifting_f35eae20.mp3')
+STING, WHOOSH, SPARKLE = SFX('fs_suspense_sting_fs-506295.mp3'), SFX('whoosh_0453066f.mp3'), SFX('sparkle_mi829ba4f9.mp3')
+W, H, FPS = 720, 1280, 24
+PAD, VO_IN, HOLD = 0.45, 0.12, 4.0     # HOLD = การ์ดเลขค้างหลังเสียงจบ ให้คนแคปจอ
+
+# ---- ข้อความ
+DREAM = 'ฝันเห็นพญานาค'
+# คำทำนาย ฝันเห็นพญานาค จาก sanook.com/horoscope/play/dream + sanook.com/horoscope/168573 + /149589 (ดูบท Script/สคริปต์_ฝันเห็นพญานาค.md)
+# ข้อความในการ์ดต้องมีคำเดียวกับใน narration.json (ข้อขึ้นพร้อมซับท่อนที่มี 7 ตัวอักษรแรกของข้อ)
+MEAN_T, MEAN = '', []                                  # บทนี้ไม่มีช่วงความเชื่อโบราณ
+WARN_T, WARN = 'ระวัง ๔ เรื่อง', ['ระวังกระทบกระทั่งกับคนในบ้าน', 'เคราะห์เล็กน้อย ผ่านพ้นได้', 'อุปสรรคไม่คาดคิด ให้ใจเย็น', 'ระวังสุขภาพ อาจมีเรื่องถึงหมอ']
+LUCK_T, LUCK = 'โชคลาภ ๔ เรื่อง', ['ได้ลาภจากการค้าและการลงทุน', 'มีข่าวดี หรือได้เจอเนื้อคู่', 'ได้พบเพื่อนเก่า มีงานสังสรรค์', 'หมดเคราะห์ พ้นทุกข์']
+NOSUB = {'S06w', 'S06L', 'S07'}               # ช่วงที่มีการ์ด ไม่ใส่ซับ (ผู้ใช้สั่ง)
+CARD_TOP = 40                                  # คัมภีร์ครึ่งบน ตัวละครครึ่งล่าง
+PAIRS, SINGLES = ['58', '43', '76'], ['404', '004', '409']   # สองตัว: ฝันเห็นพญานาค (168573) · สามตัว: ฝันเห็นคนตาย (149589)
+LABEL1, LABEL2 = 'สองตัว', 'สามตัว'
+NUM_DREAM = 'ฝันเห็น<br>คนเสียชีวิต'
+# โลโก้ลูกค้า (หวยเจ๊ไฝ) เจนลงป้ายในภาพ S08 แล้ว ไม่ใช้ SIGN_BOX / sign_logo
+
+
+def run(cmd):
+    r = subprocess.run(cmd, capture_output=True, text=True, encoding='utf-8', errors='replace')
+    if r.returncode:
+        sys.exit('คำสั่งล้มเหลว: ' + ' '.join(cmd)[:300] + '\n' + r.stderr[-1500:])
+    return r.stdout
+
+
+def dur(p):
+    return float(run(['ffprobe', '-v', 'error', '-show_entries', 'format=duration', '-of', 'csv=p=0', p]).strip())
+
+
+def take(s):
+    t = sorted(f for f in os.listdir(OV) if re.fullmatch(rf'{s}_T\d\d\.mp4', f))
+    if not t:
+        sys.exit(f'ไม่มีวิดีโอ {s}')
+    return os.path.join(OV, t[-1])
+
+
+def ts(t):
+    h, t = divmod(max(t, 0), 3600); m, s = divmod(t, 60)
+    return f'{int(h)}:{int(m):02d}:{s:05.2f}'
+
+
+def chunks(text, maxlen=22):
+    out, cur = [], ''
+    for w in text.split():
+        if cur and len(cur) + 1 + len(w) > maxlen:
+            out.append(cur); cur = w
+        else:
+            cur = (cur + ' ' + w).strip()
+    return out + ([cur] if cur else [])
+
+
+def main():
+    sys.stdout.reconfigure(encoding='utf-8', errors='replace')
+    tmp, ovd = os.path.join(ED, '_tmp'), os.path.join(ED, 'overlay')
+    os.makedirs(tmp, exist_ok=True); os.makedirs(ovd, exist_ok=True)
+    nar = json.load(open(os.path.join(HERE, 'narration.json'), encoding='utf-8'))
+    vod = {s: dur(os.path.join(VO, s + '.mp3')) for s in nar}
+
+    # ---- 1) ตารางช็อต
+    segs = []
+    def add(shot, clip, need):
+        f = take(clip); d = dur(f) - 0.05
+        speed = max(d / need, 0.7) if need > d else 1.0
+        segs.append({'shot': shot, 'file': f, 'len': round(min(need, d / speed), 2), 'speed': speed})
+    def addh(shot, clip, need, slow=0.8):
+        """คลิปสั้นกว่าเสียงมาก: ยืดได้ถึง slow แล้วค้างเฟรมท้ายส่วนที่เหลือ (ช่วงการ์ด คนดูอ่านการ์ดอยู่)"""
+        f = take(clip); d = dur(f) - 0.05
+        speed = max(d / need, slow) if need > d else 1.0
+        run_len = min(need, d / speed)
+        segs.append({'shot': shot, 'file': f, 'len': round(need, 2), 'speed': speed, 'hold': round(max(need - run_len, 0), 2)})
+    def still(shot, img, need):
+        segs.append({'shot': shot, 'file': os.path.join(HERE, 'out', img), 'len': round(need, 2), 'speed': 1.0, 'still': 1})
+    add('S01', 'S01', vod['S01'] + VO_IN + 0.8)          # Hook: โลโก้ชื่อตอนค้างให้อ่านทัน
+    for s in ['S02', 'S03', 'S04', 'S05']:
+        add(s, s, vod[s] + VO_IN + PAD)
+    def chain(shot, c1, c2, need):
+        """ช่วงการ์ดยาว: คลิปแรกเต็มคลิป ต่อด้วยคลิปต่อเนื่องจากเฟรมท้าย (<c>2) ไม่ให้ภาพค้าง"""
+        d1 = min(dur(take(c1)) - 0.05, need)
+        add(shot, c1, d1)
+        if need - d1 > 0.1:
+            addh(shot, c2, need - d1, slow=0.85)
+    chain('S06w', 'S06b', 'S06b2', vod['S06w'] + VO_IN + PAD)   # การ์ด ระวัง ๔ เรื่อง (พนมมือในศาลา)
+    chain('S06L', 'S06c', 'S06c2', vod['S06L'] + VO_IN + PAD)   # การ์ด โชคลาภ ๔ เรื่อง (นับเงินพดด้วง)
+    still('S07', 'S06c.png', vod['S07'] + VO_IN + HOLD)   # ฉากหลังการ์ดเลข: เบลอ มืด
+    add('S08', 'S08', max(vod['S08'] + VO_IN + 0.9, 5.0))
+
+    # ---- 2) ตัดทุกช่วงให้รูปแบบเดียวกัน
+    parts, t, start = [], 0.0, {}
+    for i, g in enumerate(segs):
+        out = os.path.join(tmp, f'{i:02d}.mp4')
+        if g.get('still'):
+            vf = f'scale={W}:{H},gblur=sigma=16,eq=brightness=-0.15:saturation=0.8,fps={FPS},format=yuv420p'
+            run(['ffmpeg', '-v', 'error', '-y', '-loop', '1', '-i', g['file'], '-f', 'lavfi', '-i', 'anullsrc=r=48000:cl=stereo',
+                 '-vf', vf, '-t', f'{g["len"]:.3f}', '-c:v', 'libx264', '-preset', 'veryfast', '-crf', '18',
+                 '-c:a', 'aac', '-ar', '48000', '-ac', '2', '-shortest', out])
+        else:
+            vf = f'setpts={1/g["speed"]:.4f}*PTS,scale={W}:{H}:flags=lanczos,fps={FPS},format=yuv420p'
+            af = (f'atempo={max(g["speed"],0.5):.4f},' if g['speed'] != 1 else '') + 'aresample=48000,volume=0.35'
+            if g.get('hold'):
+                vf += f',tpad=stop_mode=clone:stop_duration={g["hold"] + 0.2:.2f}'; af += ',apad'
+            run(['ffmpeg', '-v', 'error', '-y', '-i', g['file'], '-vf', vf, '-af', af, '-t', f'{g["len"]:.3f}',
+                 '-c:v', 'libx264', '-preset', 'veryfast', '-crf', '18', '-c:a', 'aac', '-ar', '48000', '-ac', '2', out])
+        start.setdefault(g['shot'], t)
+        g['start'] = t
+        t += dur(out)
+        parts.append(out)
+    total = t
+    lst = os.path.join(tmp, 'list.txt')
+    open(lst, 'w', encoding='utf-8').write(''.join(f"file '{p}'\n" for p in parts))
+    picture = os.path.join(tmp, 'picture.mp4')
+    run(['ffmpeg', '-v', 'error', '-y', '-f', 'concat', '-safe', '0', '-i', lst, '-c', 'copy', picture])
+    end = lambda s: start[s] + sum(g['len'] for g in segs if g['shot'] == s)
+
+    # ---- 3) ซับ (ASS, Kanit SemiBold) · Hook ไม่มีซับเพราะโลโก้บอกคำเดียวกัน
+    E, SUBT = [], {}
+    for s, text in nar.items():
+        if s == 'S01':
+            continue
+        clean = re.sub(r'\[[a-zA-Z ,\-]+\]\s*', '', text).replace('...', '… ').replace('||', ' ').strip()
+        cs, t0, d = chunks(clean), start[s] + VO_IN, vod[s]
+        n = sum(len(c) for c in cs)
+        for c in cs:
+            t1 = t0 + d * len(c) / n
+            SUBT.setdefault(s, []).append((t0, c))
+            if s not in NOSUB:
+                E.append(f'Dialogue: 0,{ts(t0)},{ts(t1 + 0.05)},Sub,,0,0,0,,{c}')
+            t0 = t1
+    def said(s, word, default):
+        hit = [t for t, c in SUBT.get(s, []) if word in c.replace(' ', '')]
+        return hit[0] if hit else default
+    ass = os.path.join(tmp, 'subs.ass')
+    open(ass, 'w', encoding='utf-8').write(f"""[Script Info]
+ScriptType: v4.00+
+PlayResX: {W}
+PlayResY: {H}
+WrapStyle: 2
+ScaledBorderAndShadow: yes
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Sub,Kanit SemiBold,44,&H00FFFFFF,&H00FFFFFF,&H00201015,&H80000000,0,0,0,0,100,100,0,0,1,3.2,1.5,2,40,40,120,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+""" + '\n'.join(E) + '\n')
+
+    # ---- 4) ภาพซ้อน (cards.py) · OV_EV = (png, เริ่ม, จบ)
+    warn = cards.list_card(ovd, 'warn', WARN_T, WARN, top=CARD_TOP)
+    luck = cards.list_card(ovd, 'luck', LUCK_T, LUCK, top=CARD_TOP)
+    num = cards.number_card(ovd, NUM_DREAM, PAIRS, SINGLES, LABEL2, LABEL1)
+    logo = sorted(f for f in os.listdir(os.path.join(ED, 'logo')) if re.fullmatch(r'title_\d\d\.png', f))[-1]
+    hook_logo = cards.shot(f'<img src="{cards.u(os.path.join(ED, "logo", logo))}" style="position:absolute;left:30px;top:150px;width:660px">',
+                           os.path.join(ovd, 'hook_logo.png'))
+    OV_EV = [(cards.shade(ovd), 0, end('S01')), (hook_logo, 0.15, end('S01'))]
+    def card(sh, layers, items):
+        c0, c1 = start[sh] + 0.3, end(sh) - 0.1
+        OV_EV.append((layers[0], c0, c1))
+        prev = c0
+        for i, it in enumerate(items):          # ข้อขึ้นตามลำดับ: หาท่อนซับที่มีคำของข้อนี้ หลังเวลาของข้อก่อนหน้า
+            key = it.replace(' ', '')[:7]
+            hit = [t for t, c in SUBT.get(sh, []) if t >= prev - 0.01 and key in c.replace(' ', '')]
+            prev = max(hit[0] if hit else prev + 1.6, c0 + 0.3)
+            OV_EV.append((layers[i + 1], prev, c1))
+    card('S06w', warn, WARN)
+    card('S06L', luck, LUCK)
+    a, b = start['S07'] + 0.2, end('S07')
+    OV_EV += [(num['base'], a, b), (num['pairs'], a + 0.5, b), (num['singles'], a + 1.1, b),
+              (cards.note(ovd), start['S07'], total),
+              # โลโก้ลูกค้าเจนลงป้ายในภาพ S08 แล้ว ไม่แปะ sign_logo ทับ (ผู้ใช้สั่ง 15 ธ.ค.)
+              (cards.caption(ovd, 's08', '⬇ <em>ลิงก์ใต้คอมเมนต์</em>\nใครฝันแบบไหน ไปถามในเว็บ', 880), start['S08'] + 0.4, total)]
+
+    # ---- 5) เสียง: พากย์ + เพลงสองช่วง (ducking) + SFX
+    ins, flt, k, vo_l = ['-i', picture], [], 1, []
+    for s in nar:
+        ins += ['-i', os.path.join(VO, s + '.mp3')]; ms = int((start[s] + VO_IN) * 1000)
+        flt.append(f'[{k}:a]aresample=48000,adelay={ms}|{ms},volume=1.6[v{k}]'); vo_l.append(f'[v{k}]'); k += 1
+    flt.append(''.join(vo_l) + f'amix=inputs={len(vo_l)}:normalize=0,aformat=sample_fmts=fltp:sample_rates=48000:channel_layouts=stereo,asplit=2[vo][vo2]')
+    split = start['S06w']
+    ins += ['-i', MUSIC_DREAM]; flt.append(f'[{k}:a]aresample=48000,atrim=0:{split + 1:.2f},afade=t=in:d=1.0,afade=t=out:st={split - 0.6:.2f}:d=1.2,volume=0.2[m1]'); k += 1
+    ins += ['-i', MUSIC_WARM]; ms = int((split - 0.3) * 1000)
+    flt.append(f'[{k}:a]aresample=48000,atrim=0:{total - split + 1:.2f},afade=t=in:d=1.2,afade=t=out:st={total - split - 1.2:.2f}:d=1.5,adelay={ms}|{ms},volume=0.2[m2]'); k += 1
+    sx = []
+    for f, at, vol in [(STING, start['S04'], 0.45), (SPARKLE, start['S04'] + 0.2, 0.5),   # ไม่ใช้ whoosh (ผู้ใช้ไม่เอา)
+                       (SPARKLE, start['S07'] + 0.6, 0.45)]:
+        if os.path.exists(f):
+            ins += ['-i', f]; ms = int(at * 1000)
+            flt.append(f'[{k}:a]aresample=48000,adelay={ms}|{ms},volume={vol}[x{k}]'); sx.append(f'[x{k}]'); k += 1
+    flt.append('[m1][m2]amix=inputs=2:normalize=0,aformat=sample_fmts=fltp:sample_rates=48000:channel_layouts=stereo[mus]')
+    flt.append('[mus][vo]sidechaincompress=threshold=0.04:ratio=6:attack=20:release=350[musd]')
+    flt.append('[0:a]aformat=sample_fmts=fltp:sample_rates=48000:channel_layouts=stereo[amb0]')
+    flt.append('[amb0][musd][vo2]' + ''.join(sx) + f'amix=inputs={3 + len(sx)}:normalize=0,alimiter=limit=0.95[aout]')
+    cur = '0:v'
+    for j, (png, t0, t1) in enumerate(OV_EV):
+        ins += ['-loop', '1', '-framerate', str(FPS), '-t', f'{total:.2f}', '-i', png]
+        flt.append(f'[{k}:v]format=rgba,fade=in:st={t0:.2f}:d=0.3:alpha=1,fade=out:st={t1 - 0.25:.2f}:d=0.25:alpha=1[c{j}]')
+        flt.append(f"[{cur}][c{j}]overlay=0:0:enable='between(t,{t0:.2f},{t1:.2f})'[o{j}]")
+        cur, k = f'o{j}', k + 1
+    fp = lambda p: p.replace('\\', '/').replace(':', r'\:')
+    flt.append(f"[{cur}]ass='{fp(ass)}':fontsdir='{fp(os.path.join(KIT, 'fonts'))}':shaping=complex[vout]")
+    n = 1
+    while os.path.exists(os.path.join(ED, f'พญานาค_Draft{n:02d}.mp4')):
+        n += 1
+    outp = os.path.join(ED, f'พญานาค_Draft{n:02d}.mp4')
+    run(['ffmpeg', '-v', 'error', '-y', *ins, '-filter_complex', ';'.join(flt), '-map', '[vout]', '-map', '[aout]',
+         '-c:v', 'libx264', '-preset', 'veryfast', '-crf', '19', '-c:a', 'aac', '-b:a', '192k', '-t', f'{total:.2f}',
+         '-movflags', '+faststart', outp])
+    json.dump({'segments': segs, 'start': start, 'total': round(total, 2)},
+              open(os.path.join(ED, f'Draft{n:02d}_timeline.json'), 'w', encoding='utf-8'), ensure_ascii=False, indent=1)
+    print(f'✓ {os.path.relpath(outp, HERE)} ยาว {total:.1f} วิ')
+    print('เวลาเริ่ม:', {s: round(v, 1) for s, v in start.items()})
+    for g in segs:
+        if g['speed'] != 1:
+            print(f"~ {g['shot']} ({os.path.basename(g['file'])}): ยืดช้าเป็น {g['speed']:.2f}x")
+
+
+if __name__ == '__main__':
+    main()

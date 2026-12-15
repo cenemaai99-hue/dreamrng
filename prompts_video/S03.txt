@@ -1,0 +1,21 @@
+# วินาที: 6
+# ภาพตั้งต้น: S03
+FS3D_S03 SHOT S03. One continuous shot of a stylized 3D animated feature film, vertical 9:16.
+TARGET DURATION: 6 seconds including handles.
+Animate the supplied starting image. Use only this request's image and instructions.
+STYLE LOCK: keep the stylized 3D CG animation look of the starting image for the whole clip: soft rounded shapes, large expressive eyes, smooth stylized skin, sculpted hair. Never drift toward live-action, photographic or realistic rendering.
+One continuous take: no cuts, no transitions, no dissolves, no fades, no zoom-out or reframing.
+SCENE GEOGRAPHY: the same sala late at night, the campfire reduced to embers; behind, Jay and Fah asleep under a white mosquito net; dark trees with thin mist to screen-right under cool moonlight.
+VISIBLE CAST: exactly three people. Mook, a young Siamese woman with black hair in a low bun wrapped with a white jasmine garland, a rose-pink silk sabai with a gold border over a cream chest wrap, a dark emerald-green chong kraben with a small gold pattern, gold armlets, a gold chain necklace, brown leather sandals, holding a burning hand torch of bound palm leaves in her right hand. Jay and Fah asleep and still in the background. FRAME ORDER from screen-left to screen-right: Jay and Fah (asleep, background left), Mook (foreground).
+CAMERA POSITION / VIEW DIRECTION: chest height from screen-right of Mook, open space on the screen-right side where she looks.
+OFF-FRAME: no one else enters the frame at any time.
+PROP STATE: the torch stays in Mook's right hand, burning.
+START STATE: Mook stands at the foot of the sala steps, torch raised, looking toward the dark trees at screen-right with a curious, slightly worried face.
+PERFORMANCE CONTEXT: she heard a strange sound from the forest and is deciding whether to go and look.
+ACTION: Mook tilts her head, listening, then turns her body toward the forest and takes two slow careful steps toward screen-right, the torch held out in front of her. The flame flickers and throws moving light on the ground. Jay and Fah stay asleep.
+END STATE: Mook two steps further toward screen-right, still facing the dark trees, torch held out.
+CAMERA: a slow pan following Mook a little to screen-right; no other movement.
+VISUAL CONTINUITY: Preserve the starting image's faces, hair, wardrobe, set geometry, lighting character and color treatment. Every head stays fully inside the frame for the whole clip. Allow only the specified actions and camera movement. No unplanned cuts, added people or animals, identity swaps or prop teleportation.
+AUDIO MODE: no dialogue.
+No intelligible speech or speech-like lip-sync.
+AMBIENCE/SFX: night insects, a distant strange rustle in the forest, the torch flame crackling, soft footsteps.

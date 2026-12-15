@@ -1,0 +1,20 @@
+# วินาที: 6
+# ภาพตั้งต้น: S07
+FS3D_S07a SHOT S07a. One continuous shot of a stylized 3D animated feature film, vertical 9:16.
+TARGET DURATION: 6 seconds including handles.
+Animate the supplied starting image. Use only this request's image and instructions.
+STYLE LOCK: keep the stylized 3D CG animation look of the starting image for the whole clip: soft rounded shapes, large expressive eyes, smooth stylized skin, sculpted hair. Never drift toward live-action, photographic or realistic rendering.
+One continuous take: no cuts, no transitions, no dissolves, no fades, no zoom-out or reframing.
+SCENE GEOGRAPHY: inside the sala in cool blue pre-dawn light, roof beams above, a clay oil lamp glowing.
+VISIBLE CAST: exactly one person. Mook, a young Siamese woman with black hair in a low bun wrapped with a white jasmine garland, a rose-pink silk sabai with a gold border over a cream chest wrap, a dark emerald-green chong kraben with a small gold pattern, gold armlets, a gold chain necklace, brown leather sandals, sitting in the phap phiap pose on her mat, both legs folded to one side. FRAME ORDER from screen-left to screen-right: Mook.
+CAMERA POSITION / VIEW DIRECTION: medium-wide at sitting eye level, slightly from her screen-right side; empty roof beams in the upper third.
+OFF-FRAME: no one else enters the frame at any time.
+START STATE: Mook sits looking up and to screen-right with a worried, thoughtful frown, one hand on her thigh.
+PERFORMANCE CONTEXT: she is thinking about what the dream might mean.
+ACTION: Mook slowly rubs her shin with her right hand, glances down at her ankle, then looks up again and sighs, her brows drawing together in thought. The lamp flame wavers; the light outside slowly brightens a little.
+END STATE: Mook looking up to screen-right, worried and thoughtful, her hand resting on her shin.
+CAMERA: a very slow push-in, about 5 percent closer; no other movement.
+VISUAL CONTINUITY: Preserve the starting image's faces, hair, wardrobe, set geometry, lighting character and color treatment. Every head stays fully inside the frame for the whole clip. Allow only the specified actions and camera movement. No unplanned cuts, added people or animals, identity swaps or prop teleportation.
+AUDIO MODE: no dialogue.
+No intelligible speech or speech-like lip-sync.
+AMBIENCE/SFX: quiet pre-dawn birds starting, soft breathing, the lamp flame.

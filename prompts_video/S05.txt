@@ -1,0 +1,20 @@
+# วินาที: 3
+# ภาพตั้งต้น: S05
+FS3D_S05 SHOT S05. One continuous shot of a stylized 3D animated feature film, vertical 9:16.
+TARGET DURATION: 3 seconds including handles.
+Animate the supplied starting image. Use only this request's image and instructions.
+STYLE LOCK: keep the stylized 3D CG animation look of the starting image for the whole clip: soft rounded shapes, large expressive eyes, smooth stylized skin, sculpted hair. Never drift toward live-action, photographic or realistic rendering.
+One continuous take: no cuts, no transitions, no dissolves, no fades, no zoom-out or reframing.
+SCENE GEOGRAPHY: the same night forest floor among roots and ferns, no buildings.
+VISIBLE CAST: one person seen from the knees down and one snake. Mook, a young Siamese woman with black hair in a low bun wrapped with a white jasmine garland, a rose-pink silk sabai with a gold border over a cream chest wrap, a dark emerald-green chong kraben with a small gold pattern, gold armlets, a gold chain necklace, brown leather sandals (lower leg and sandal visible, the torch above). the snake: deep emerald-green scales with a darker diamond pattern, a pale gold belly, large glossy amber eyes. FRAME ORDER from screen-left to screen-right: Mook's leg, the snake.
+CAMERA POSITION / VIEW DIRECTION: ankle height from the side, about one meter away.
+OFF-FRAME: no one else enters the frame at any time.
+START STATE: the snake is lunging out of the ferns toward Mook's ankle, mouth open, a hand's width away.
+PERFORMANCE CONTEXT: the instant of the strike in the dream.
+ACTION: the snake shoots forward in a fast blur toward Mook's ankle; Mook's leg jerks back sharply; the torch swings and scatters sparks. The snake reaches the ankle area as the clip ends, with no blood and no wound visible.
+END STATE: the snake's head at Mook's ankle, motion blurred; sparks in the air.
+CAMERA: a quick small shake on the strike, otherwise locked-off.
+VISUAL CONTINUITY: Preserve the starting image's faces, hair, wardrobe, set geometry, lighting character and color treatment. Every head stays fully inside the frame for the whole clip. Allow only the specified actions and camera movement. No unplanned cuts, added people or animals, identity swaps or prop teleportation.
+AUDIO MODE: no dialogue.
+No intelligible speech or speech-like lip-sync.
+AMBIENCE/SFX: a sharp snake hiss, a fast whoosh, sparks crackling, Mook's short gasp.

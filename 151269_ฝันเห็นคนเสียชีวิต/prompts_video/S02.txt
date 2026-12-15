@@ -1,0 +1,18 @@
+# วินาที: 6
+# ภาพตั้งต้น: S02
+FNML02_S02 SHOT S02. One continuous shot of a stylized 3D animated feature film, vertical 9:16.
+TARGET DURATION: 6 seconds including handles.
+Animate the supplied starting image. Use only this request's image and instructions.
+STYLE LOCK: keep the stylized 3D CG animation look of the starting image for the whole clip: soft rounded shapes, large expressive eyes, smooth stylized skin, sculpted hair. Never drift toward live-action, photographic or realistic rendering.
+One continuous take: no cuts, no transitions, no dissolves, no fades, no zoom-out or reframing.
+SCENE GEOGRAPHY: night inside an open Ayutthaya temple pavilion during a funeral chant: rows of glowing white cloth lanterns, tall candles, a closed gold-patterned red coffin on a gilded stand with jasmine garlands. Monks sit far away in the background with their backs to the camera.
+VISIBLE CAST: Jan in focus: Jan, a young Siamese woman with short glossy black chin-length hair, a plain ivory-white silk sabai breast cloth draped over the left shoulder, a deep plum-purple pha nung skirt, barefoot, a thin gold bracelet, holding one cream wood-shaving funeral flower in both hands. Distant monks stay small, still and out of focus.
+CAMERA POSITION / VIEW DIRECTION: medium-wide from behind and to the side of the aisle.
+START STATE: Jan walking slowly up the aisle toward the coffin.
+ACTION: Jan walks slowly and respectfully a few steps forward along the aisle toward the closed coffin, holding the flower at her chest; the cloth lanterns sway gently; candle flames flicker.
+END STATE: Jan nearer the coffin, still walking calmly.
+CAMERA: slow follow from behind, moving forward with her.
+VISUAL CONTINUITY: Preserve the starting image's faces, hair, wardrobe, set geometry, lighting character and color treatment. Every head stays fully inside the frame for the whole clip. Allow only the specified actions and camera movement. No unplanned cuts, added people or animals, identity swaps or prop teleportation. Family-friendly: no blood, no open-mouth close-up, never show inside the mouth. Calm and respectful, never scary: the coffin stays closed, no body, no ghost, no blood.
+AUDIO MODE: no dialogue.
+No intelligible speech or speech-like lip-sync.
+AMBIENCE/SFX: a soft distant monks' chant, gentle night breeze, mysterious soft music.

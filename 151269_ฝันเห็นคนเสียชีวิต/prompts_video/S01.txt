@@ -1,0 +1,18 @@
+# วินาที: 8
+# ภาพตั้งต้น: S01
+FNML02_S01 SHOT S01. One continuous shot of a stylized 3D animated feature film, vertical 9:16.
+TARGET DURATION: 8 seconds including handles.
+Animate the supplied starting image. Use only this request's image and instructions.
+STYLE LOCK: keep the stylized 3D CG animation look of the starting image for the whole clip: soft rounded shapes, large expressive eyes, smooth stylized skin, sculpted hair. Never drift toward live-action, photographic or realistic rendering.
+One continuous take: no cuts, no transitions, no dissolves, no fades, no zoom-out or reframing.
+SCENE GEOGRAPHY: night inside an Ayutthaya teak Thai house, a white mosquito net, a small clay oil lamp.
+VISIBLE CAST: exactly one person. Jan, a young Siamese woman with short glossy black chin-length hair, a vermilion-red silk sabai breast cloth with a thin gold border draped over the left shoulder, a deep plum-purple pha nung skirt, barefoot, a thin gold bracelet, lying asleep on her side under the net.
+CAMERA POSITION / VIEW DIRECTION: medium close-up, slightly above.
+START STATE: Jan asleep, brow furrowed, a little sad.
+ACTION: Jan stirs uneasily in her sleep, frowns more deeply and turns her head slightly on the pillow, her hand tightening on the blanket; the oil-lamp flame flickers; the net sways faintly in a night breeze.
+END STATE: Jan still asleep, troubled expression.
+CAMERA: a very slow gentle push-in, framing otherwise unchanged.
+VISUAL CONTINUITY: Preserve the starting image's faces, hair, wardrobe, set geometry, lighting character and color treatment. Every head stays fully inside the frame for the whole clip. Allow only the specified actions and camera movement. No unplanned cuts, added people or animals, identity swaps or prop teleportation. Family-friendly: no blood, no open-mouth close-up, never show inside the mouth.
+AUDIO MODE: no dialogue.
+No intelligible speech or speech-like lip-sync.
+AMBIENCE/SFX: soft night crickets, a faint distant temple chant.

@@ -1,0 +1,8 @@
+Create one storyboard frame, shot S06.
+STYLE: stylized 3D animated feature-film render, high-end family CG animation look: soft rounded shapes, large expressive eyes with crisp catchlights, smooth subsurface-scattered skin, sculpted stylized hair with soft specular highlights, slightly exaggerated friendly proportions, rich warm cinematic lighting, gentle depth of field. Every person and animal is rendered in this same 3D style. No photographic texture, no live-action, no realistic skin pores, no 2D drawing, no anime, no cel shading.
+PERIOD: the Ayutthaya kingdom of old Siam, around the 17th century. Everything is hand-made from wood, bamboo, rattan, clay, cotton, silk and brass. No modern objects at all: no plastic, no zippers, no backpacks, no tents, no flashlights, no glasses, no watches, no printed text.
+REFERENCE IMAGES:
+Image 1: Mook character sheet (five views): copy her face, skin tone, hairstyle, body shape and complete outfit exactly.
+SCENE: Inside the sala at night under a white cotton mosquito net, lit by a small clay oil lamp with a single flame. Mook bolts upright from her woven sleeping mat, gasping, eyes wide open, a few beads of sweat on her forehead, one hand clutching her rose-pink sabai at her chest; a few strands of hair have slipped from her bun.
+CAMERA: medium close-up, frontal at her eye level; her eyes on the upper-third line; the bottom fifth shows only the mat and blanket.
+Vertical 9:16 storyboard frame for an animated short. Show only this single moment. The bottom fifth of the frame holds only ground, body or set, with no face and no key object (subtitles go there). Do not copy the plain background, the multi-view layout or the poses from any design sheet. No captions, subtitles, text, labels, panels or watermark.

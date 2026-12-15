@@ -1,0 +1,31 @@
+# --- โปรเจกต์ภายนอก (มี git ของตัวเองอยู่แล้ว: github.com/ArcReel/ArcReel) ---
+ArcReel/
+
+# --- Python ---
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# --- ความลับ / ค่าเฉพาะเครื่อง ---
+.env
+.env.*
+*.dpapi
+secrets/
+.claude/settings.local.json
+
+# --- ไฟล์งานที่เจนใหม่ได้ และไฟล์ใหญ่ (วิดีโอ) ---
+*.mp4
+*.mov
+*.webm
+*.log
+**/Edit/_tmp/
+_tmp/
+
+# --- ฟอนต์ที่ห้ามแจกจ่ายต่อ (ลิขสิทธิ์ Microsoft) ---
+Leelawadee*.ttf
+
+# --- ระบบ ---
+Thumbs.db
+desktop.ini
+.DS_Store

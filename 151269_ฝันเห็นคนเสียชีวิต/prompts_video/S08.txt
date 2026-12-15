@@ -1,0 +1,18 @@
+# วินาที: 6
+# ภาพตั้งต้น: S08
+FNML02_S08 SHOT S08. One continuous shot of a stylized 3D animated feature film, vertical 9:16.
+TARGET DURATION: 6 seconds including handles.
+Animate the supplied starting image. Use only this request's image and instructions.
+STYLE LOCK: keep the stylized 3D CG animation look of the starting image for the whole clip: soft rounded shapes, large expressive eyes, smooth stylized skin, sculpted hair. Never drift toward live-action, photographic or realistic rendering.
+One continuous take: no cuts, no transitions, no dissolves, no fades, no zoom-out or reframing.
+SCENE GEOGRAPHY: late golden afternoon on a temple courtyard in front of a red-and-gold Ayutthaya pavilion, a white frangipani tree, golden bells; a wooden signboard with carved wooden Thai lettering hangs from the roof beam in the upper part of the frame.
+VISIBLE CAST: exactly one person. Jan, a young Siamese woman with short glossy black chin-length hair, a vermilion-red silk sabai breast cloth with a thin gold border draped over the left shoulder, a deep plum-purple pha nung skirt, barefoot, a thin gold bracelet, standing centered below the sign, waist-up.
+CAMERA POSITION / VIEW DIRECTION: medium shot at eye level, straight-on to the signboard.
+START STATE: Jan smiling and waving one hand at the camera.
+ACTION: Jan waves warmly at the camera with a big friendly smile, tilts her head a little and gives a small cheerful nod, then waves again. The signboard stays completely still, flat and unobstructed the whole time; nobody passes in front of it.
+END STATE: Jan smiling and waving under the still signboard.
+CAMERA: locked-off tripod, the framing never changes.
+VISUAL CONTINUITY: Preserve the starting image's faces, hair, wardrobe, set geometry, lighting character and color treatment. Every head stays fully inside the frame for the whole clip. Allow only the specified actions and camera movement. No unplanned cuts, added people or animals, identity swaps or prop teleportation. Family-friendly: no blood, no open-mouth close-up, never show inside the mouth. The carved wooden logo letters on the signboard stay exactly the same, sharp and undistorted for the whole clip; the sign does not swing.
+AUDIO MODE: no dialogue.
+No intelligible speech or speech-like lip-sync.
+AMBIENCE/SFX: afternoon birds, soft temple bells in the breeze, warm music.

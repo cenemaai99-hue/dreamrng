@@ -1,0 +1,18 @@
+# วินาที: 8
+# ภาพตั้งต้น: S04
+FNML02_S04 SHOT S04. One continuous shot of a stylized 3D animated feature film, vertical 9:16.
+TARGET DURATION: 8 seconds including handles.
+Animate the supplied starting image. Use only this request's image and instructions.
+STYLE LOCK: keep the stylized 3D CG animation look of the starting image for the whole clip: soft rounded shapes, large expressive eyes, smooth stylized skin, sculpted hair. Never drift toward live-action, photographic or realistic rendering.
+One continuous take: no cuts, no transitions, no dissolves, no fades, no zoom-out or reframing.
+SCENE GEOGRAPHY: night inside an open Ayutthaya temple pavilion during a funeral chant: rows of glowing white cloth lanterns, tall candles, a closed gold-patterned red coffin on a gilded stand with jasmine garlands. A carved gold-framed painted portrait of a kind old man stands on an easel.
+VISIBLE CAST: exactly one living person: Jan, a young Siamese woman with short glossy black chin-length hair, a plain ivory-white silk sabai breast cloth draped over the left shoulder, a deep plum-purple pha nung skirt, barefoot, a thin gold bracelet. The old man exists only as the painting in the frame.
+CAMERA POSITION / VIEW DIRECTION: medium-wide at eye level.
+START STATE: cream flowers swirling around Jan in a golden spiral, Jan stepping back in amazement.
+ACTION: A sudden soft wind sweeps through the pavilion: all candle flames lean the same way, the white cloth lanterns sway, and the cream flowers keep swirling up in a gentle golden spiral around Jan with soft glowing sparkles. The painted old man's warm smile in the portrait grows slightly wider and kinder. Jan takes half a step back, eyes wide, hands at her chest, amazed rather than afraid.
+END STATE: flowers still drifting in the golden light, Jan amazed.
+CAMERA: slight slow push-in.
+VISUAL CONTINUITY: Preserve the starting image's faces, hair, wardrobe, set geometry, lighting character and color treatment. Every head stays fully inside the frame for the whole clip. Allow only the specified actions and camera movement. No unplanned cuts, added people or animals, identity swaps or prop teleportation. Family-friendly: no blood, no open-mouth close-up, never show inside the mouth. Calm and respectful, never scary: the coffin stays closed, no body, no ghost, no blood. Magical and warm, not a ghost: the portrait stays a painting inside its frame.
+AUDIO MODE: no dialogue.
+No intelligible speech or speech-like lip-sync.
+AMBIENCE/SFX: a soft rush of wind through cloth, gentle magical chime.

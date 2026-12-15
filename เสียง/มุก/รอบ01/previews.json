@@ -1,0 +1,23 @@
+{
+ "description": "Young Thai woman in her early 20s, native Thai speaker, warm soft mid-range voice, a gentle storyteller telling a mysterious old tale, intimate and expressive, able to drop to a suspenseful whisper, clear Thai pronunciation, clean studio recording, no music.",
+ "text": "วันนั้น ข้าเดินทางขึ้นเขาไปไหว้พระกับสหายอีกสองคน พอตกดึก ข้าได้ยินเสียงประหลาดดังมาจากในป่า ทันใดนั้น ข้าก็เห็นงูตัวหนึ่ง มันชูคอขึ้น จ้องมาที่ข้าไม่วางตา",
+ "model": "eleven_ttv_v3",
+ "at": "2026-12-14T16:02:56",
+ "previews": [
+  {
+   "n": 1,
+   "generated_voice_id": "hr5CY48qi7BaM76X9OQq",
+   "file": "preview_1.mp3"
+  },
+  {
+   "n": 2,
+   "generated_voice_id": "O8AzNCNHD6nDQOaxyHJm",
+   "file": "preview_2.mp3"
+  },
+  {
+   "n": 3,
+   "generated_voice_id": "8IXRgv6uWV78o0HIg5tZ",
+   "file": "preview_3.mp3"
+  }
+ ]
+}

@@ -1,0 +1,10 @@
+Create one storyboard frame, shot S10.
+STYLE: stylized 3D animated feature-film render, high-end family CG animation look: soft rounded shapes, large expressive eyes with crisp catchlights, smooth subsurface-scattered skin, sculpted stylized hair with soft specular highlights, slightly exaggerated friendly proportions, rich warm cinematic lighting, gentle depth of field. Every person and animal is rendered in this same 3D style. No photographic texture, no live-action, no realistic skin pores, no 2D drawing, no anime, no cel shading.
+PERIOD: the Ayutthaya kingdom of old Siam, around the 17th century. Everything is hand-made from wood, bamboo, rattan, clay, cotton, silk and brass. No modern objects at all: no plastic, no zippers, no backpacks, no tents, no flashlights, no glasses, no watches, no printed text.
+REFERENCE IMAGES:
+Image 1: Mook character sheet (five views): copy her face, skin tone, hairstyle, body shape and complete outfit exactly.
+Image 2: Jay character sheet (five views): copy his face, haircut, mustache, body shape and complete outfit exactly.
+Image 3: Fah character sheet (five views): copy her face, short hair, flower, body shape and complete outfit exactly.
+SCENE: Morning beside the sala. Mook, close to the camera, smiles warmly and winks, pointing down with her index finger toward the bottom edge of the frame as if pointing at something below the video. Behind her, softly out of focus, Jay and Fah wave at the camera beside the wooden sala.
+CAMERA: medium close-up at eye level, Mook's eyes on the upper-third line, her pointing hand reaching down into the lower third (the hand may enter the bottom fifth).
+Vertical 9:16 storyboard frame for an animated short. Show only this single moment. The bottom fifth of the frame holds only ground, body or set, with no face and no key object (subtitles go there). Do not copy the plain background, the multi-view layout or the poses from any design sheet. No captions, subtitles, text, labels, panels or watermark.

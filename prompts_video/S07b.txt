@@ -1,0 +1,20 @@
+# วินาที: 6
+# ภาพตั้งต้น: last:S07a
+FS3D_S07b SHOT S07b. One continuous shot of a stylized 3D animated feature film, vertical 9:16.
+TARGET DURATION: 6 seconds including handles.
+Animate the supplied starting image. Use only this request's image and instructions.
+STYLE LOCK: keep the stylized 3D CG animation look of the starting image for the whole clip: soft rounded shapes, large expressive eyes, smooth stylized skin, sculpted hair. Never drift toward live-action, photographic or realistic rendering.
+One continuous take: no cuts, no transitions, no dissolves, no fades, no zoom-out or reframing.
+SCENE GEOGRAPHY: the same pre-dawn sala.
+VISIBLE CAST: exactly one person. Mook, a young Siamese woman with black hair in a low bun wrapped with a white jasmine garland, a rose-pink silk sabai with a gold border over a cream chest wrap, a dark emerald-green chong kraben with a small gold pattern, gold armlets, a gold chain necklace, brown leather sandals, sitting on her mat. FRAME ORDER from screen-left to screen-right: Mook.
+CAMERA POSITION / VIEW DIRECTION: continue exactly from the starting image's framing.
+OFF-FRAME: no one else enters the frame at any time.
+START STATE: continue exactly from the starting image.
+PERFORMANCE CONTEXT: she lists in her mind the dangers the dream warns about.
+ACTION: Mook nods slowly to herself, counting on her fingers one, two, three, four with a serious face, then folds her hands in her lap and takes a calm breath.
+END STATE: Mook sitting calmly, hands folded in her lap, a serious but steady expression.
+CAMERA: locked-off, the framing never changes.
+VISUAL CONTINUITY: Preserve the starting image's faces, hair, wardrobe, set geometry, lighting character and color treatment. Every head stays fully inside the frame for the whole clip. Allow only the specified actions and camera movement. No unplanned cuts, added people or animals, identity swaps or prop teleportation.
+AUDIO MODE: no dialogue.
+No intelligible speech or speech-like lip-sync.
+AMBIENCE/SFX: soft pre-dawn birds, a gentle breeze through the sala.

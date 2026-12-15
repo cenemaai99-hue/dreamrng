@@ -1,0 +1,18 @@
+# วินาที: 8
+# ภาพตั้งต้น: last:S06b
+FNML02_S06b2 SHOT S06b2. One continuous shot of a stylized 3D animated feature film, vertical 9:16.
+TARGET DURATION: 8 seconds including handles.
+Animate the supplied starting image. Use only this request's image and instructions.
+STYLE LOCK: keep the stylized 3D CG animation look of the starting image for the whole clip: soft rounded shapes, large expressive eyes, smooth stylized skin, sculpted hair. Never drift toward live-action, photographic or realistic rendering.
+One continuous take: no cuts, no transitions, no dissolves, no fades, no zoom-out or reframing.
+SCENE GEOGRAPHY: night inside an open Ayutthaya temple pavilion during a funeral chant: rows of glowing white cloth lanterns, tall candles, a closed gold-patterned red coffin on a gilded stand with jasmine garlands.
+VISIBLE CAST: exactly one person in focus: Jan, a young Siamese woman with short glossy black chin-length hair, a plain ivory-white silk sabai breast cloth draped over the left shoulder, a deep plum-purple pha nung skirt, barefoot, a thin gold bracelet, kneeling on the floor.
+CAMERA POSITION / VIEW DIRECTION: wide shot at eye level. Jan stays small in the LOWER half of the frame for the whole clip; the top half stays calm empty background (reserved for an on-screen card).
+START STATE: Jan kneeling with palms together.
+ACTION: Jan slowly lowers her hands to her lap, takes a calm deep breath and gives a small reassured nod, her face softening into calm acceptance; a few flowers settle on the floor; lanterns sway gently.
+END STATE: Jan kneeling calmly, gentle expression.
+CAMERA: locked-off.
+VISUAL CONTINUITY: Preserve the starting image's faces, hair, wardrobe, set geometry, lighting character and color treatment. Every head stays fully inside the frame for the whole clip. Allow only the specified actions and camera movement. No unplanned cuts, added people or animals, identity swaps or prop teleportation. Family-friendly: no blood, no open-mouth close-up, never show inside the mouth. Calm and respectful, never scary: the coffin stays closed, no body, no ghost, no blood.
+AUDIO MODE: no dialogue.
+No intelligible speech or speech-like lip-sync.
+AMBIENCE/SFX: soft distant chant, gentle breeze, warm calm music.
