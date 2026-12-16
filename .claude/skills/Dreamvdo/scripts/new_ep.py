@@ -12,6 +12,7 @@ import datetime, json, os, re, shutil, sys
 DC = os.path.dirname(os.path.dirname(os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__))))))
 SHEETS = os.path.join(DC, 'kit', 'sheets')
 DEFAULT_SRC = '151269_ฝันเห็นคนเสียชีวิต'
+EPS = os.path.join(DC, 'ทำนายฝัน')   # ทุกตอนเก็บใน Dream Content/ทำนายฝัน/ (ผู้ใช้สั่ง 15 ธ.ค.)
 
 
 def main():
@@ -25,7 +26,7 @@ def main():
     src = sys.argv[sys.argv.index('--from') + 1] if '--from' in sys.argv else DEFAULT_SRC
     t = datetime.date.today()
     folder = f'{t.day:02d}{t.month:02d}{(t.year + 543) % 100:02d}_{dream}'
-    S, D = os.path.join(DC, src), os.path.join(DC, folder)
+    S, D = os.path.join(EPS, src), os.path.join(EPS, folder)
     if os.path.exists(D):
         sys.exit(f'! มีโฟลเดอร์ {D} อยู่แล้ว')
     edit = open(os.path.join(S, 'edit.py'), encoding='utf-8').read()
@@ -43,8 +44,8 @@ def main():
     shutil.copy2(os.path.join(SHEETS, 'C01_Jan_CS_อยุธยา.txt'), os.path.join(D, 'prompts', 'C01_Jan_CS.txt'))
     shutil.copy2(os.path.join(SHEETS, '_LOGO_ref.png'), os.path.join(D, 'out', '_LOGO_ref.png'))
     json.dump({}, open(os.path.join(D, 'refs.json'), 'w'))
-    nar = {'S01': '[intrigued] <ชื่อตอน… ด้านร้าย หรือด้านดี?> ฟังข้าเล่าก่อนเจ้าค่ะ', 'S02': '[warm, storytelling] คืนนั้น ข้าฝันว่า…',
-           'S03': '…', 'S04': '[shocked] …', 'S05': '[gasping, then puzzled] …สะดุ้งตื่น! ฝันแบบนี้ หมายความว่าอะไร?',
+    nar = {'S01': '[intrigued] <ฮุกชวนสงสัย ห้ามขึ้นต้น ฝันเห็น/ฝันว่า ห้ามอ่านชื่อตอน ไม่ซ้ำตอนอื่น>', 'S02': '[warm, storytelling] <เล่าเข้าเหตุการณ์ตรงๆ ห้ามขึ้นต้น คืนนั้น ข้าฝันว่า>',
+           'S03': '…', 'S04': '[shocked] …', 'S05': '[gasping, then puzzled] <จังหวะตื่นที่ต่อจากปมของตอนนี้ + คำถาม · ห้ามใช้ประโยคเดิม ก็สะดุ้งตื่น ฝันแบบนี้หมายความว่าอะไร>',
            'S06': '[gentle, reassuring] ตามความเชื่อโบราณ … (ลบถ้าบทไม่มี)', 'S06w': '[clear, serious] … ระวังสี่เรื่องเจ้าค่ะ || … || …',
            'S06L': '[brighter, hopeful] ส่วนโชคลาภ ก็มีสี่เรื่องเจ้าค่ะ || … || …', 'S07': '[excited] ส่วนเลขนำโชคจาก… สองตัว … || สามตัว … จดไว้เลยเจ้าค่ะ',
            'S08': '[friendly, cheerful] ใครฝันแบบไหน ไปถามในเว็บได้เลย ลิงก์อยู่ใต้คอมเมนต์เจ้าค่ะ!'}
@@ -52,7 +53,7 @@ def main():
     # สตอรี่บอร์ดรายช็อต (ผู้ใช้สั่ง 15 ธ.ค.): เติม time / scene / action / screen / sound ทุกช่วงก่อน approvals.py request
     blank = lambda shot, img, nar, screen: {'shot': shot, 'img': img, 'nar': nar, 'time': '', 'scene': '', 'action': '', 'screen': screen, 'sound': ''}
     sb = {'title': f'{ep} {dream}', 'shots': [
-        blank('S01 · Hook', 'S01', 'S01', 'โลโก้ชื่อตอน + เงาไล่มืดด้านบน · ไม่มีซับ'), blank('S02 · เล่าฝัน', 'S02', 'S02', 'ซับ'),
+        blank('S01 · Hook', 'S01', 'S01', 'โลโก้ชื่อตอน + เงาไล่มืดด้านบน · ซับล่าง'), blank('S02 · เล่าฝัน', 'S02', 'S02', 'ซับ'),
         blank('S03 · เล่าฝัน', 'S03', 'S03', 'ซับ'), blank('S04 · พีคของฝัน', 'S04', 'S04', 'ซับ'),
         blank('S05 · ตื่น', 'S05', 'S05', 'ซับ · ห้ามมีคำโปรยลอย'), blank('S06 · ความเชื่อโบราณ (ลบถ้าบทไม่มี)', 'S06a', 'S06', 'การ์ด 2 ข้อ ครึ่งบน · ไม่มีซับ'),
         blank('S06w · ระวัง ๔ เรื่อง', 'S06b', 'S06w', 'การ์ด 4 ข้อ ครึ่งบน · ไม่มีซับ'), blank('S06L · โชคลาภ ๔ เรื่อง', 'S06c', 'S06L', 'การ์ด 4 ข้อ ครึ่งบน · ไม่มีซับ'),
