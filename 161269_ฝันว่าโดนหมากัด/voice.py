@@ -94,6 +94,10 @@ def main():
                 print(f'! {sid}: อัด {TRIES} รอบแล้วท้ายเสียงยังไม่เงียบ ต้องฟังเอง')
             trim_tail(pdest)
             files.append(pdest)
+        t, marks = 0.0, []                    # เวลาเริ่มของแต่ละท่อน || ในไฟล์รวม → edit.py ให้ข้อคัมภีร์ขึ้นตรงเสียง (ผู้ใช้สั่ง 16 ธ.ค.)
+        for f, part in zip(files, parts):
+            marks.append({'start': round(t, 3), 'text': part}); t += dur(f)
+        json.dump(marks, open(dest.replace('.mp3', '.parts.json'), 'w', encoding='utf-8'), ensure_ascii=False, indent=1)
         if len(files) > 1:
             lst = dest + '.txt'
             open(lst, 'w', encoding='utf-8').write(''.join(f"file '{f}'\n" for f in files))

@@ -25,7 +25,7 @@ W, H, FPS = 720, 1280, 24
 XF = 0.4   # วินาทีเฟดผสมรอยต่อคลิปต่อเนื่อง (chain)
 PAD, VO_IN, HOLD = 0.45, 0.12, 4.0     # HOLD = การ์ดเลขค้างหลังเสียงจบ ให้คนแคปจอ
 COVER_LEN = 0.5   # เปิดคลิปด้วยภาพปก Edit/cover/cover_NN.png ล่าสุด แทนโลโก้ชื่อตอนบนช็อตหลับ (ผู้ใช้สั่ง 16 ธ.ค.)
-HOOK_CUT = 5.0    # ท่อนชื่อตอน (S01) ย้ายไปหลังฝันจบ (หลัง S05) ตัดเสียงที่ 5.0 วิ เหลือ "ฝันว่าโดนหมากัด… ปากเสียงในบ้าน หรือชนะศัตรู?" ไม่เอา "ฟังข้าเล่าก่อนขอรับ"
+# ท่อนชื่อตอน (S01) เล่นหลังฝันจบ (หลัง S05) · ถ้าเสียง S01 ยังมี "ฟังข้าเล่าก่อน…" ตัดทิ้งที่ช่วงเงียบสุดท้าย (ผู้ใช้สั่ง 16 ธ.ค.)
 
 # ---- ข้อความ
 DREAM = 'ฝันว่าโดนหมากัด'
@@ -133,8 +133,60 @@ def tall_scroll(dc):
     dc.B_HEAD, dc.B_ITEM, dc.B_CY = SCROLL_HEAD, SCROLL_ITEM, SCROLL_CY
 
 
-# ข้อ ๑–๔ ขึ้นตรงคำว่า หนึ่ง/สอง/สาม/สี่ ในเสียงพากย์ (วินาทีนับจากต้นไฟล์เสียง วัดช่วงเงียบด้วย silencedetect · ผู้ใช้สั่ง 16 ธ.ค.) · อัดเสียงใหม่ต้องวัดใหม่
+# ข้อ ๑–๔ ขึ้นตรงคำว่า หนึ่ง/สอง/สาม/สี่ ในเสียงพากย์ (ผู้ใช้สั่ง 16 ธ.ค.) · ลำดับ: ITEM_AT (วินาทีในไฟล์เสียง) → <เสียง>.parts.json จาก voice.py → เวลาประมาณจากซับ
+# ตั้งเองได้ต่อช่วง (ใช้แทนค่าที่หาเอง) · ตอนนี้อัดเสียงก่อน voice.py บันทึกเวลาท่อน จึงวัดจากช่วงเงียบด้วยมือ
 ITEM_AT = {'S06w': [3.09, 5.90, 8.20, 11.02], 'S06L': [3.07, 6.10, 10.08, 13.37]}
+
+
+def pauses(mp3, n=-30, d=0.15):
+    """ช่วงเงียบในไฟล์เสียง [(เริ่ม, จบ)] (ช่วงที่ติดกันรวมเป็นช่วงเดียว)"""
+    o = subprocess.run(['ffmpeg', '-hide_banner', '-i', mp3, '-af', f'silencedetect=n={n}dB:d={d}', '-f', 'null', '-'],
+                       capture_output=True, text=True).stderr
+    ps = list(zip(map(float, re.findall(r'silence_start: ([\d.]+)', o)), map(float, re.findall(r'silence_end: ([\d.]+)', o))))
+    out = []
+    for a, b in ps:
+        if out and a - out[-1][1] < 0.05:
+            out[-1] = (out[-1][0], b)
+        else:
+            out.append((a, b))
+    return out
+
+
+def item_cues(mp3, items):
+    """เวลาที่เริ่มพูดแต่ละข้อในไฟล์เสียง (วิ) จาก <เสียง>.parts.json ที่ voice.py บันทึก (เวลาเริ่มของแต่ละท่อน ||)
+    ข้อที่อยู่ต้นท่อน = เวลาเริ่มท่อนนั้นพอดี · ข้อกลางท่อน = ประมาณตามจำนวนตัวอักษรแล้วจับจุดเริ่มพูดหลังช่วงเงียบที่ใกล้ที่สุด
+    ไม่มีไฟล์ = None (ใช้เวลาจากซับ) · บทพากย์ควรขึ้นท่อนใหม่ || ทุกข้อ: "|| หนึ่ง … || สอง … || สาม … || สี่ …" """
+    pj = mp3.replace('.mp3', '.parts.json')
+    if not os.path.exists(pj):
+        return [None] * len(items)
+    marks, total = json.load(open(pj, encoding='utf-8')), dur(mp3)
+    nums = ('หนึ่ง', 'สอง', 'สาม', 'สี่')
+    clean = lambda x: re.sub(r'\[[^\]]*\]|\s', '', x)
+    starts = [b for a, b in pauses(mp3)]
+    out, k0, p0 = [], 0, 0
+    for i, it in enumerate(items):
+        at = None
+        for k in range(k0, len(marks)):
+            pt = clean(marks[k]['text']); key = clean(it)[:7]
+            pos = pt.find(key, p0 if k == k0 else 0)
+            if pos >= 0 and i < 4:                  # ถอยไปที่คำนับข้อ (หนึ่ง/สอง/…) ที่พูดนำหน้าข้อ
+                q = pt.rfind(nums[i], 0, pos)
+                pos = q if q >= 0 and pos - q <= len(nums[i]) + 2 else pos
+            if pos < 0:
+                continue
+            a = marks[k]['start']; b = marks[k + 1]['start'] if k + 1 < len(marks) else total
+            if pos <= 1:
+                at = a
+            else:
+                est = a + (b - a) * pos / len(pt)
+                c = [x for x in starts if a < x < b and abs(x - est) <= 0.8]
+                at = min(c, key=lambda x: abs(x - est)) if c else est
+            k0, p0 = k, pos + 1
+            break
+        out.append(at)
+    return out
+
+
 UNROLL, ROD_TOP, ROD_BOT = 0.9, 112, 596   # คัมภีร์คลี่ลงมา (วิ) · แถวล่างของไม้ม้วนบน / แถวบนของไม้ม้วนล่าง บนเฟรม (ผู้ใช้สั่ง 16 ธ.ค.)
 
 
@@ -162,7 +214,11 @@ def main():
     nar = json.load(open(os.path.join(HERE, 'narration.json'), encoding='utf-8'))
     vof = {s: os.path.join(VO, s + '.mp3') for s in nar}
     vof['S01'] = os.path.join(tmp, 'S01_cut.mp3')
-    run(['ffmpeg', '-v', 'error', '-y', '-i', os.path.join(VO, 'S01.mp3'), '-t', f'{HOOK_CUT}', '-af', f'afade=t=out:st={HOOK_CUT - 0.2}:d=0.2', vof['S01']])
+    src1 = os.path.join(VO, 'S01.mp3'); cut = dur(src1)
+    if 'ฟังข้าเล่าก่อน' in nar['S01']:
+        gaps = [a for a, b in pauses(src1, n=-26, d=0.25) if b < cut - 0.3]
+        cut = gaps[-1] + 0.1 if gaps else cut
+    run(['ffmpeg', '-v', 'error', '-y', '-i', src1, '-t', f'{cut:.2f}', '-af', f'afade=t=out:st={cut - 0.2:.2f}:d=0.2', vof['S01']])
     nar['S01'] = re.sub(r'\s*ฟังข้าเล่าก่อน\S*', '', nar['S01'])
     vod = {s: dur(vof[s]) for s in nar}
 
@@ -180,7 +236,10 @@ def main():
         segs.append({'shot': shot, 'file': f, 'len': round(need, 2), 'speed': speed, 'hold': round(max(need - run_len, 0), 2)})
     def still(shot, img, need):
         segs.append({'shot': shot, 'file': os.path.join(HERE, 'out', img), 'len': round(need, 2), 'speed': 1.0, 'still': 1})
-    cov = sorted(f for f in os.listdir(os.path.join(ED, 'cover')) if re.fullmatch(r'cover_\d\d\.png', f))[-1]
+    cov = sorted(f for f in os.listdir(os.path.join(ED, 'cover')) if re.fullmatch(r'cover_\d\d\.png', f)) if os.path.isdir(os.path.join(ED, 'cover')) else []
+    if not cov:
+        sys.exit('! ยังไม่มีภาพปก Edit/cover/cover_NN.png — ทำปกก่อน (dream-cover) คลิปเปิดด้วยปก 0.5 วิ')
+    cov = cov[-1]
     segs.append({'shot': 'COVER', 'file': os.path.join(ED, 'cover', cov), 'len': COVER_LEN, 'speed': 1.0, 'still': 'plain'})
     for s in ['S02', 'S03', 'S04', 'S05']:
         add(s, s, vod[s] + VO_IN + PAD)
@@ -269,7 +328,7 @@ Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
     # ---- 4) ภาพซ้อน (cards.py) · OV_EV = (png, เริ่ม, จบ)
     if CARD_STYLE == 'dream-card':     # ข้อความ/เลขบนการ์ดมาจากบท (Script/สคริปต์_<ฝัน>.md) ไม่ใช้ WARN/LUCK/PAIRS/SINGLES ด้านบน
         sys.path.insert(0, DREAM_CARD); import dreamcard  # noqa: E402
-        tall_scroll(dreamcard)   # คัมภีร์ ๔ ข้อ สูงเกือบเต็มจอ ตัวอักษรใหญ่ (ผู้ใช้สั่ง 16 ธ.ค. ตามภาพตัวอย่าง เฉพาะตอนนี้)
+        tall_scroll(dreamcard)   # คัมภีร์ ๔ ข้อ สูงเกือบเต็มจอ ตัวอักษรใหญ่ (ผู้ใช้สั่ง 16 ธ.ค. ตามภาพตัวอย่าง)
         dc = dreamcard.video_layers(HERE, outdir=ovd)
         warn, luck, num, warn_i, luck_i = dc['warn'], dc['luck'], dc['num'], dc['warn_items'], dc['luck_items']
     else:
@@ -286,13 +345,16 @@ Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
         OV_EV.append((unroll(layers[0], os.path.join(tmp, sh + '_unroll.mov')), c0, c0 + UNROLL + 0.05))
         OV_EV.append((layers[0], c0 + UNROLL, c1, 0))
         prev = c0 + UNROLL
+        auto = item_cues(vof[sh], items)
         for i, it in enumerate(items):          # ข้อขึ้นตามลำดับ: หาท่อนซับที่มีคำของข้อนี้ หลังเวลาของข้อก่อนหน้า
             key = it.replace(' ', '')[:7]
             hit = [t for t, c in SUBT.get(sh, []) if t >= prev - 0.01 and key in c.replace(' ', '')] or \
                   [t for t, c in SUBT.get(sh, []) if t >= prev - 0.01 and ('หนึ่ง', 'สอง', 'สาม', 'สี่')[i] in c.replace(' ', '')]   # สำรอง: คำนับข้อที่พูด
             prev = max(hit[0] if hit else prev + 1.6, c0 + 0.3)
-            if sh in ITEM_AT:                     # เวลาจริงที่เริ่มพูดข้อนี้ (วัดจากช่วงเงียบในไฟล์เสียง) แทนเวลาประมาณจากซับ
-                prev = max(start[sh] + VO_IN + ITEM_AT[sh][i] - 0.05, c0 + UNROLL)
+            v0 = start[sh] + VO_IN                # ข้อขึ้นตรงจังหวะที่เริ่มพูดข้อนี้จริง (ITEM_AT หรือหาจากช่วงเงียบ) ไม่ใช่เวลาประมาณจากซับ
+            at = ITEM_AT[sh][i] if sh in ITEM_AT else (auto[i] if auto[i] is not None else prev - v0)
+            print(f'  {sh} ข้อ {i + 1}: {at:.2f} วิ ในเสียง (ซับประมาณ {prev - v0:.2f})')
+            prev = max(v0 + at - 0.05, c0 + UNROLL)
             OV_EV.append((layers[i + 1], prev, c1))
     card('S06w', warn, warn_i)
     card('S06L', luck, luck_i)
