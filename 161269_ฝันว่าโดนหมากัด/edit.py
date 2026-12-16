@@ -112,6 +112,27 @@ def chunks(text):
     return ['\n'.join(lines[i:i + MAX_LINES]) for i in range(0, len(lines), MAX_LINES)]
 
 
+SCROLL_FRAME = (0, 48, 720)          # คัมภีร์ ๔ ข้อ left top กว้าง บนเฟรม 720×1280 → ราว y 48–654 (ตามภาพตัวอย่างผู้ใช้ 16 ธ.ค.)
+SCROLL_H, SCROLL_HEAD, SCROLL_ITEM, SCROLL_CY = 1230, 104, 80, 560   # กระดาษสูง (px ของภาพคัมภีร์ 1462 กว้าง) · ขนาดหัวข้อ/ข้อ · กลางบล็อกตัวอักษร
+
+
+def tall_scroll(dc):
+    """ทำคัมภีร์สูงขึ้นโดยแทรกเนื้อกระดาษช่วงกลาง (ใต้พู่ เหนือลายมุมล่าง) แบบกลับด้านสลับกันไม่ให้เห็นรอยต่อ · ตัวอักษรวางใหม่ ไม่ยืด"""
+    import numpy as np
+    from PIL import Image
+    b = np.asarray(Image.open(dc.BANNER).convert('RGBA'))
+    band = b[390:500]; add = SCROLL_H - b.shape[0]
+    tiles, k = [], 0
+    while sum(len(t) for t in tiles) < add:
+        tiles.append(band if k % 2 else band[::-1]); k += 1
+    fill = np.concatenate(tiles)[:add]
+    out = np.concatenate([b[:445], fill, b[445:]])
+    path = os.path.join(ED, '_tmp', 'scroll_tall.png'); os.makedirs(os.path.dirname(path), exist_ok=True)
+    Image.fromarray(out).save(path)
+    dc.BANNER, dc.V_SCROLL = path, SCROLL_FRAME
+    dc.B_HEAD, dc.B_ITEM, dc.B_CY = SCROLL_HEAD, SCROLL_ITEM, SCROLL_CY
+
+
 def main():
     sys.stdout.reconfigure(encoding='utf-8', errors='replace')
     tmp, ovd = os.path.join(ED, '_tmp'), os.path.join(ED, 'overlay')
@@ -226,7 +247,7 @@ Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
     # ---- 4) ภาพซ้อน (cards.py) · OV_EV = (png, เริ่ม, จบ)
     if CARD_STYLE == 'dream-card':     # ข้อความ/เลขบนการ์ดมาจากบท (Script/สคริปต์_<ฝัน>.md) ไม่ใช้ WARN/LUCK/PAIRS/SINGLES ด้านบน
         sys.path.insert(0, DREAM_CARD); import dreamcard  # noqa: E402
-        dreamcard.V_SCROLL = (20, 162, 680)   # คัมภีร์ ๔ ข้อ ขยายกว้าง 680 ราว y 162–522 (กรอบเขียวรอบ 2) กลางจอ (ผู้ใช้สั่ง 16 ธ.ค. เฉพาะตอนนี้: ตามกรอบเขียวในภาพตัวอย่าง)
+        tall_scroll(dreamcard)   # คัมภีร์ ๔ ข้อ สูงเกือบเต็มจอ ตัวอักษรใหญ่ (ผู้ใช้สั่ง 16 ธ.ค. ตามภาพตัวอย่าง เฉพาะตอนนี้)
         dc = dreamcard.video_layers(HERE, outdir=ovd)
         warn, luck, num, warn_i, luck_i = dc['warn'], dc['luck'], dc['num'], dc['warn_items'], dc['luck_items']
     else:
