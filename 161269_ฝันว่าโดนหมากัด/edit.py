@@ -253,7 +253,7 @@ def main():
             segs[-1]['xf'] = XF   # เฟดผสมรอยต่อ: เฟรมแรกของคลิปต่อสี/รายละเอียดไม่ตรงเฟรมท้ายคลิปแรก ตัดชนแล้วเห็นภาพกระโดด (ผู้ใช้บอกกระตุก 16 ธ.ค.)
     chain('S06w', 'S06b', 'S06b2', vod['S06w'] + VO_IN + PAD)   # การ์ด ระวัง ๔ เรื่อง
     chain('S06L', 'S06c', 'S06c2', vod['S06L'] + VO_IN + PAD)   # การ์ด โชคลาภ ๔ เรื่อง
-    segs.append({'shot': 'S07', 'file': take('S06c2'), 'len': round(vod['S07'] + VO_IN + HOLD, 2), 'speed': 1.0, 'still': 'loop'})   # ฉากหลังการ์ดเลข: ฟุตเทจเดิม S06c2 เล่นถอยหลังจากเฟรมท้าย (ต่อเนื่องกับช่วงก่อน) แล้วเดินหน้า วน · เบลอ มืด (ผู้ใช้สั่ง 16 ธ.ค.)
+    segs.append({'shot': 'S07', 'file': take('S06c2'), 'len': round(vod['S07'] + VO_IN + HOLD, 2), 'speed': 1.0, 'still': 'loop'})   # ฉากหลังการ์ดเลข: ฟุตเทจเดิม S06c2 เล่นถอยหลังจากเฟรมท้าย (ต่อเนื่องกับช่วงก่อน) แล้วเดินหน้า วน · ไม่เบลอ หรี่แสงเล็กน้อย (ผู้ใช้สั่ง 16 ธ.ค.)
     add('S08', 'S08', max(vod['S08'] + VO_IN + 0.9, 5.0))
 
     # ---- 2) ตัดทุกช่วงให้รูปแบบเดียวกัน
@@ -265,7 +265,7 @@ def main():
             if g['still'] == 'loop':
                 run(['ffmpeg', '-v', 'error', '-y', '-i', g['file'], '-f', 'lavfi', '-i', 'anullsrc=r=48000:cl=stereo', '-filter_complex',
                      f'[0:v]scale={W}:{H},fps={FPS},split[a][b];[a]reverse[r];[r][b]concat=n=2:v=1:a=0,loop=-1:size=32767,'
-                     f'gblur=sigma=16,eq=brightness=-0.15:saturation=0.8,format=yuv420p[v]', '-map', '[v]', '-map', '1:a',
+                     f'eq=brightness=-0.15:saturation=0.8,format=yuv420p[v]', '-map', '[v]', '-map', '1:a',
                      '-t', f'{g["len"]:.3f}', '-c:v', 'libx264', '-preset', 'veryfast', '-crf', '18', '-c:a', 'aac', '-ar', '48000', '-ac', '2', out])
                 start.setdefault(g['shot'], t); g['start'] = t; t += dur(out); parts.append(out)
                 continue
@@ -367,9 +367,8 @@ Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
     card('S06L', luck, luck_i)
     a, b = start['S07'] + 0.2, end('S07')
     OV_EV += [(num['base'], a, b), (num['pairs'], a + 0.5, b), (num['singles'], a + 1.1, b),
-              (cards.note(ovd), start['S07'], total),
-              # โลโก้ลูกค้าเจนลงป้ายในภาพ S08 แล้ว ไม่แปะ sign_logo ทับ (ผู้ใช้สั่ง 15 ธ.ค.)
-              (cards.caption(ovd, 's08', '⬇ <em>ลิงก์ใต้คอมเมนต์</em>\nใครฝันแบบไหน ไปถามในเว็บ', 880), start['S08'] + 0.4, total)]
+              (cards.note(ovd), start['S07'], total)]
+    # โลโก้ลูกค้าเจนลงป้ายในภาพ S08 แล้ว ไม่แปะ sign_logo ทับ (ผู้ใช้สั่ง 15 ธ.ค.) · S08 ไม่มีข้อความ "ลิงก์ใต้คอมเมนต์ / ใครฝันแบบไหน ไปถามในเว็บ" บนจอ (ผู้ใช้สั่งลบ 16 ธ.ค.)
 
     # ---- 5) เสียง: พากย์ + เพลงสองช่วง (ducking) + SFX
     ins, flt, k, vo_l = ['-i', picture], [], 1, []
