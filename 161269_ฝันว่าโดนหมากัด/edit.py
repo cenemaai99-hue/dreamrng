@@ -133,6 +133,8 @@ def tall_scroll(dc):
     dc.B_HEAD, dc.B_ITEM, dc.B_CY = SCROLL_HEAD, SCROLL_ITEM, SCROLL_CY
 
 
+# ข้อ ๑–๔ ขึ้นตรงคำว่า หนึ่ง/สอง/สาม/สี่ ในเสียงพากย์ (วินาทีนับจากต้นไฟล์เสียง วัดช่วงเงียบด้วย silencedetect · ผู้ใช้สั่ง 16 ธ.ค.) · อัดเสียงใหม่ต้องวัดใหม่
+ITEM_AT = {'S06w': [3.09, 5.90, 8.20, 11.02], 'S06L': [3.07, 6.10, 10.08, 13.37]}
 UNROLL, ROD_TOP, ROD_BOT = 0.9, 112, 596   # คัมภีร์คลี่ลงมา (วิ) · แถวล่างของไม้ม้วนบน / แถวบนของไม้ม้วนล่าง บนเฟรม (ผู้ใช้สั่ง 16 ธ.ค.)
 
 
@@ -289,6 +291,8 @@ Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
             hit = [t for t, c in SUBT.get(sh, []) if t >= prev - 0.01 and key in c.replace(' ', '')] or \
                   [t for t, c in SUBT.get(sh, []) if t >= prev - 0.01 and ('หนึ่ง', 'สอง', 'สาม', 'สี่')[i] in c.replace(' ', '')]   # สำรอง: คำนับข้อที่พูด
             prev = max(hit[0] if hit else prev + 1.6, c0 + 0.3)
+            if sh in ITEM_AT:                     # เวลาจริงที่เริ่มพูดข้อนี้ (วัดจากช่วงเงียบในไฟล์เสียง) แทนเวลาประมาณจากซับ
+                prev = max(start[sh] + VO_IN + ITEM_AT[sh][i] - 0.05, c0 + UNROLL)
             OV_EV.append((layers[i + 1], prev, c1))
     card('S06w', warn, warn_i)
     card('S06L', luck, luck_i)
