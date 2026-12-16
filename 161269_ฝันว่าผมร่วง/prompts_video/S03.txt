@@ -1,0 +1,18 @@
+# วินาที: 8
+# ภาพตั้งต้น: S03
+FNML09_S03 SHOT S03. One continuous shot of a stylized 3D animated feature film, vertical 9:16.
+TARGET DURATION: 8 seconds including handles.
+Animate the supplied starting image. Use only this request's image and instructions.
+STYLE LOCK: keep the stylized 3D CG animation look of the starting image for the whole clip: soft rounded shapes, large expressive eyes, smooth stylized skin, sculpted hair. Never drift toward live-action, photographic or realistic rendering.
+One continuous take: no cuts, no transitions, no dissolves, no fades, no zoom-out or reframing.
+SCENE GEOGRAPHY: dream, early dawn on the wide calm river-canal leading to the Ayutthaya royal palace, soft mist on the water, a pale gold sky, the red-and-gold palace landing pavilion and golden spires in the distance
+VISIBLE CAST: Perm, a kind, slightly plump Siamese man about 45, a thin mustache, thick glossy black hair with a few silver strands at the temples, natural tan-brown skin, a soft light-gray long-sleeved cotton shirt, a dark brown chong kraben, a red-and-white checked sash, barefoot, sitting in a long wooden dugout boat piled with folded bolts of colorful cloth and baskets of fruit; Mee, a tall lean grinning Siamese boat trader about 45, bare-chested, sun-darkened skin, an olive-green chong kraben, a blue-and-white checked cloth over one shoulder, a woven palm-leaf hat in a second wooden boat
+CAMERA POSITION / VIEW DIRECTION: medium-wide shot at eye level across the water, locked-off.
+START STATE: Mee's boat beside Perm's, Mee holding out a folded indigo headcloth.
+ACTION: Perm looks sadly at a few hair clumps floating by and at his load of cloth and fruit; Mee leans over with a big grin and puts the folded indigo headcloth into his hands; Perm, touched, quickly wraps it around his head and gives Mee a grateful nod; Mee gives a thumbs-up and pushes Perm's boat on toward the palace.
+END STATE: Perm wearing the indigo headcloth, paddling away, Mee waving.
+CAMERA: locked-off.
+VISUAL CONTINUITY: Preserve the starting image's faces, hair, wardrobe, set geometry, lighting character and color treatment, with natural neutral skin tones. Every head stays fully inside the frame for the whole clip. Allow only the specified actions and camera movement. No unplanned cuts, added people or animals, identity swaps or prop teleportation. Family-friendly: no blood, no open-mouth close-up, never show inside the mouth. Lighthearted family-film mood, never scary or gross: his head always stays full of thick black hair, never bald, no bald patches, no scalp wounds, no blood.
+AUDIO MODE: no dialogue.
+No intelligible speech or speech-like lip-sync.
+AMBIENCE/SFX: water lapping, wooden boats knocking softly.
