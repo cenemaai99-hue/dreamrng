@@ -133,6 +133,26 @@ def tall_scroll(dc):
     dc.B_HEAD, dc.B_ITEM, dc.B_CY = SCROLL_HEAD, SCROLL_ITEM, SCROLL_CY
 
 
+UNROLL, ROD_TOP, ROD_BOT = 0.9, 112, 596   # คัมภีร์คลี่ลงมา (วิ) · แถวล่างของไม้ม้วนบน / แถวบนของไม้ม้วนล่าง บนเฟรม (ผู้ใช้สั่ง 16 ธ.ค.)
+
+
+def unroll(base_png, out):
+    """ภาพเคลื่อนไหวคัมภีร์คลี่: ไม้ม้วนบนอยู่กับที่ ไม้ม้วนล่างเลื่อนลง เผยกระดาษ (และหัวข้อ) จากบนลงล่าง · .mov มีช่องใส"""
+    import numpy as np
+    from PIL import Image
+    b = np.asarray(Image.open(base_png).convert('RGBA')); bot = b[ROD_BOT:]
+    d = os.path.join(os.path.dirname(out), os.path.basename(out) + '_f'); os.makedirs(d, exist_ok=True)
+    n = round(UNROLL * FPS)
+    for i in range(n):
+        p = (i + 1) / n; e = 1 - (1 - p) ** 3           # ease-out: เร็วตอนแรก ค่อยๆ ช้าลงตอนกางสุด
+        h = round(e * (ROD_BOT - ROD_TOP))
+        f = np.zeros_like(b); f[:ROD_TOP + h] = b[:ROD_TOP + h]
+        y = ROD_TOP + h; f[y:y + len(bot)] = np.maximum(f[y:y + len(bot)] * (bot[..., 3:] == 0), bot[:b.shape[0] - y])
+        Image.fromarray(f).save(os.path.join(d, f'{i:03d}.png'))
+    run(['ffmpeg', '-v', 'error', '-y', '-framerate', str(FPS), '-i', os.path.join(d, '%03d.png'), '-c:v', 'png', out])
+    return out
+
+
 def main():
     sys.stdout.reconfigure(encoding='utf-8', errors='replace')
     tmp, ovd = os.path.join(ED, '_tmp'), os.path.join(ED, 'overlay')
@@ -261,8 +281,9 @@ Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
     OV_EV = []   # ไม่มีโลโก้ชื่อตอนแล้ว (ใช้ภาพปกเปิดคลิป)
     def card(sh, layers, items):
         c0, c1 = start[sh] + 0.3, end(sh) - 0.1
-        OV_EV.append((layers[0], c0, c1))
-        prev = c0
+        OV_EV.append((unroll(layers[0], os.path.join(tmp, sh + '_unroll.mov')), c0, c0 + UNROLL + 0.05))
+        OV_EV.append((layers[0], c0 + UNROLL, c1, 0))
+        prev = c0 + UNROLL
         for i, it in enumerate(items):          # ข้อขึ้นตามลำดับ: หาท่อนซับที่มีคำของข้อนี้ หลังเวลาของข้อก่อนหน้า
             key = it.replace(' ', '')[:7]
             hit = [t for t, c in SUBT.get(sh, []) if t >= prev - 0.01 and key in c.replace(' ', '')] or \
@@ -298,9 +319,14 @@ Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
     flt.append('[0:a]aformat=sample_fmts=fltp:sample_rates=48000:channel_layouts=stereo[amb0]')
     flt.append('[amb0][musd][vo2]' + ''.join(sx) + f'amix=inputs={3 + len(sx)}:normalize=0,alimiter=limit=0.95[aout]')
     cur = '0:v'
-    for j, (png, t0, t1) in enumerate(OV_EV):
-        ins += ['-loop', '1', '-framerate', str(FPS), '-t', f'{total:.2f}', '-i', png]
-        flt.append(f'[{k}:v]format=rgba,fade=in:st={t0:.2f}:d=0.3:alpha=1,fade=out:st={t1 - 0.25:.2f}:d=0.25:alpha=1[c{j}]')
+    for j, (png, t0, t1, *fin) in enumerate(OV_EV):
+        if png.endswith('.mov'):                 # ภาพเคลื่อนไหว (คัมภีร์คลี่) เล่นครั้งเดียวเริ่มที่ t0
+            ins += ['-i', png]
+            flt.append(f'[{k}:v]format=rgba,setpts=PTS+{t0:.3f}/TB[c{j}]')
+        else:
+            ins += ['-loop', '1', '-framerate', str(FPS), '-t', f'{total:.2f}', '-i', png]
+            fi = f'fade=in:st={t0:.2f}:d=0.3:alpha=1,' if (fin[0] if fin else 0.3) else ''
+            flt.append(f'[{k}:v]format=rgba,{fi}fade=out:st={t1 - 0.25:.2f}:d=0.25:alpha=1[c{j}]')
         flt.append(f"[{cur}][c{j}]overlay=0:0:enable='between(t,{t0:.2f},{t1:.2f})'[o{j}]")
         cur, k = f'o{j}', k + 1
     fp = lambda p: p.replace('\\', '/').replace(':', r'\:')
