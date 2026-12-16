@@ -10,9 +10,9 @@
 import glob, os, subprocess
 
 KIT = os.path.dirname(os.path.abspath(__file__))
-ASSET = r'C:\Users\snoyk\OneDrive\Documents\Dream Content\Asset'
+ASSET = os.path.join(os.path.dirname(KIT), 'Asset')
 LOGO_MEHENG = os.path.join(ASSET, 'Logo', 'โลโก้มีเฮงสีทองพร้อมตรา 88 สีแดง.png')   # แนวนอนเท่านั้น (ไม่ใช้แบบแนวตั้ง)
-CHROME = r'C:\Program Files\Google\Chrome\Application\chrome.exe'
+CHROME = next((p for p in ['/Applications/Google Chrome.app/Contents/MacOS/Google Chrome', r'C:\Program Files\Google\Chrome\Application\chrome.exe'] if os.path.exists(p)), '/Applications/Google Chrome.app/Contents/MacOS/Google Chrome')
 W, H = 720, 1280
 u = lambda p: 'file:///' + p.replace('\\', '/')
 FONT = {k: u(os.path.join(KIT, 'fonts', f)) for k, f in

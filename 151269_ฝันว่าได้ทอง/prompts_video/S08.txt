@@ -1,0 +1,18 @@
+# วินาที: 6
+# ภาพตั้งต้น: S08
+FNML04_S08 SHOT S08. One continuous shot of a stylized 3D animated feature film, vertical 9:16.
+TARGET DURATION: 6 seconds including handles.
+Animate the supplied starting image. Use only this request's image and instructions.
+STYLE LOCK: keep the stylized 3D CG animation look of the starting image for the whole clip: soft rounded shapes, large expressive eyes, smooth stylized skin, sculpted hair. Never drift toward live-action, photographic or realistic rendering.
+One continuous take: no cuts, no transitions, no dissolves, no fades, no zoom-out or reframing.
+SCENE GEOGRAPHY: bright golden morning in the banana garden behind an Ayutthaya teak Thai house on stilts, loose dug earth beds, banana plants, a bamboo fence and gate with ripe banana bunches; a dark teak signboard with a carved golden-honey wooden logo hangs from the gate arch.
+VISIBLE CAST: Grandma Eiam, a small lively elderly Siamese woman about 68, short cropped snow-white hair, round smiling face with crow's-feet, sun-tanned skin, an old indigo-blue sabai breast cloth over the left shoulder, a burnt-brown chong kraben at the center, waist-up; granddaughter Lan, a bright Siamese girl about 15, long black hair in a high bun, a turmeric-yellow sabai, a blood-red chong kraben stands further back to one side.
+CAMERA POSITION / VIEW DIRECTION: medium shot at eye level, locked-off, straight-on; the whole signboard fully visible above Grandma Eiam's head.
+START STATE: Grandma Eiam smiling at the camera under the sign.
+ACTION: Grandma Eiam smiles warmly and waves at the camera with one hand, nodding cheerfully; Lan waves from behind; banana leaves sway gently. The signboard and the carved logo letters stay perfectly still.
+END STATE: both still waving and smiling.
+CAMERA: locked-off, no camera movement.
+VISUAL CONTINUITY: Preserve the starting image's faces, hair, wardrobe, set geometry, lighting character and color treatment. Every head stays fully inside the frame for the whole clip. Allow only the specified actions and camera movement. No unplanned cuts, added people or animals, identity swaps or prop teleportation. Family-friendly: no blood, no open-mouth close-up, never show inside the mouth. Warm, hopeful and gentle, never scary: no skeleton, no ghost, no writing on the jar. The logo letters on the signboard stay exactly the same, sharp and undistorted for the whole clip; nothing passes in front of the sign.
+AUDIO MODE: no dialogue.
+No intelligible speech or speech-like lip-sync.
+AMBIENCE/SFX: morning birds, warm happy music.

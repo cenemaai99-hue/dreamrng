@@ -10,7 +10,7 @@ storyboard.json = {"title": "...", "shots": [{"shot", "img", "nar", "time", "sce
 """
 import html, json, os, re, subprocess, sys
 
-CHROME = r'C:\Program Files\Google\Chrome\Application\chrome.exe'
+CHROME = next((p for p in ['/Applications/Google Chrome.app/Contents/MacOS/Google Chrome', r'C:\Program Files\Google\Chrome\Application\chrome.exe'] if os.path.exists(p)), '/Applications/Google Chrome.app/Contents/MacOS/Google Chrome')
 KIT = os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))), 'kit')
 u = lambda p: 'file:///' + os.path.abspath(p).replace('\\', '/')
 WIDTH, CARD_H, HEAD_H = 1500, 650, 150

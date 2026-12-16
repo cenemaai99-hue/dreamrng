@@ -8,7 +8,7 @@ import json, os, re, subprocess, sys
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 KIT = os.path.join(os.path.dirname(HERE), 'kit')   # Dream Content/kit (cards.py + fonts)
-VDE = os.environ.get('VDE_ROOT', r'C:\Users\snoyk\OneDrive\Documents\VisualDramaEngine_Codex')   # เครื่องมือ fal/xAI/ElevenLabs/ledger/sfx เท่านั้น · งานทั้งหมดอยู่ในโฟลเดอร์นี้ (Dream Content)
+VDE = os.environ.get('VDE_ROOT') or next((p for p in [os.path.expanduser('~/Desktop/ที่เก็บ/VisualDramaEngine_Codex')] if os.path.isdir(p)), r'C:\Users\snoyk\OneDrive\Documents\VisualDramaEngine_Codex')   # เครื่องมือ fal/xAI/ElevenLabs/ledger/sfx เท่านั้น · งานทั้งหมดอยู่ในโฟลเดอร์นี้ (Dream Content)
 ROOT = VDE
 sys.path.insert(0, KIT)
 import cards  # noqa: E402
@@ -27,7 +27,7 @@ DREAM = 'ฝันว่าฟันหลุด'
 MEAN_T, MEAN = '', []                                  # บทนี้ไม่มีช่วงความเชื่อโบราณ
 WARN_T, WARN = 'ระวัง ๔ เรื่อง', ['ระวังกระทบกระทั่งกับคนในบ้าน', 'เคราะห์เล็กน้อย ผ่านพ้นได้', 'อุปสรรคไม่คาดคิด ให้ใจเย็น', 'ระวังสุขภาพ อาจมีเรื่องถึงหมอ']
 LUCK_T, LUCK = 'โชคลาภ ๔ เรื่อง', ['ได้ลาภจากการค้าและการลงทุน', 'มีข่าวดี หรือได้เจอเนื้อคู่', 'ได้พบเพื่อนเก่า มีงานสังสรรค์', 'หมดเคราะห์ พ้นทุกข์']
-NOSUB = {'S06w', 'S06L', 'S07'}               # ช่วงที่มีการ์ด ไม่ใส่ซับ (ผู้ใช้สั่ง)
+NOSUB = {'S06w', 'S06L', 'S07', 'S08'}        # ช่วงการ์ด + ปิดท้าย (ลิงก์ใต้คอมเมนต์) ไม่ใส่ซับ (ผู้ใช้สั่ง)
 CARD_TOP = 40                                  # คัมภีร์ครึ่งบน ตัวละครครึ่งล่าง
 PAIRS, SINGLES = ['58', '43', '76'], ['404', '004', '409']   # สองตัว: ฝันว่าฟันหลุด (168573) · สามตัว: ฝันเห็นคนตาย (149589)
 LABEL1, LABEL2 = 'สองตัว', 'สามตัว'
@@ -58,14 +58,50 @@ def ts(t):
     return f'{int(h)}:{int(m):02d}:{s:05.2f}'
 
 
-def chunks(text, maxlen=22):
-    out, cur = [], ''
-    for w in text.split():
-        if cur and len(cur) + 1 + len(w) > maxlen:
-            out.append(cur); cur = w
-        else:
-            cur = (cur + ' ' + w).strip()
-    return out + ([cur] if cur else [])
+MAX_SYL, MAX_LINES = 6, 2   # ซับไม่เกิน 6 พยางค์ต่อบรรทัด เกินตัดลงบรรทัดใหม่ · ขึ้นจอทีละไม่เกิน 2 บรรทัด (ผู้ใช้สั่ง 16 ธ.ค.)
+try:
+    from pythainlp.tokenize import syllable_tokenize, word_tokenize   # pip install pythainlp
+except ImportError:
+    syllable_tokenize = word_tokenize = None
+    print('⚠ ไม่มี pythainlp — นับพยางค์แบบประมาณ (pip install pythainlp)')
+
+
+def sylls(w):
+    """แยกพยางค์ (ไม่นับเครื่องหมายวรรคตอน)"""
+    if syllable_tokenize:
+        return [x for x in syllable_tokenize(w) if x.strip()]
+    base = re.sub(r'[\u0E31\u0E34-\u0E3A\u0E47-\u0E4E]', '', w)   # ตัดสระบน/ล่าง วรรณยุกต์ แล้วประมาณ 2.5 ตัวต่อพยางค์
+    return [w] * max(1, round(len(base) / 2.5))
+
+
+def nsyl(w):
+    return sum(1 for x in sylls(w) if re.search('[ก-ฮ]', x))
+
+
+def chunks(text):
+    """ตัดซับเป็นบรรทัดละไม่เกิน MAX_SYL พยางค์ ตัดที่ช่องว่างก่อน ถ้าวลียาวเกินค่อยตัดที่รอยต่อคำ"""
+    lines, cur, n = [], '', 0
+    for ph in text.split():
+        k = nsyl(ph)
+        if k <= MAX_SYL:                       # วลีสั้น: ต่อท้ายบรรทัดเดิมถ้ายังพอ ไม่งั้นขึ้นบรรทัดใหม่
+            if cur and n + k > MAX_SYL:
+                lines.append(cur); cur, n = ph, k
+            else:
+                cur, n = (cur + ' ' + ph).strip(), n + k
+            continue
+        if cur:                                # วลียาว: ขึ้นบรรทัดใหม่ แล้วแบ่งเท่า ๆ กันที่รอยต่อคำ
+            lines.append(cur); cur, n = '', 0
+        units = [w for w in (word_tokenize(ph) if word_tokenize else [ph]) if w.strip()]
+        units = [y for w in units for y in ([w] if nsyl(w) <= MAX_SYL else sylls(w))]
+        target = k / -(-k // MAX_SYL)
+        for w in units:
+            kw = nsyl(w)
+            if cur and kw and (n + kw > MAX_SYL or n >= target - 0.01 or n + kw / 2 > target):
+                lines.append(cur); cur, n = w, kw
+            else:
+                cur, n = cur + w, n + kw
+    lines += [cur] if cur else []
+    return ['\n'.join(lines[i:i + MAX_LINES]) for i in range(0, len(lines), MAX_LINES)]
 
 
 def main():
@@ -131,6 +167,7 @@ def main():
     end = lambda s: start[s] + sum(g['len'] for g in segs if g['shot'] == s)
 
     # ---- 3) ซับ (ASS, Kanit SemiBold) · Hook ไม่มีซับเพราะโลโก้บอกคำเดียวกัน
+    #      ตำแหน่ง: ชิดบน MarginV 859 ขนาด 75 = บรรทัดแรกอยู่ราว 68–71% ของความสูงจอ บรรทัดที่ 2 ต่อลงด้านล่าง (ตามภาพตัวอย่างผู้ใช้ 16 ธ.ค.)
     E, SUBT = [], {}
     for s, text in nar.items():
         if s == 'S01':
@@ -140,9 +177,9 @@ def main():
         n = sum(len(c) for c in cs)
         for c in cs:
             t1 = t0 + d * len(c) / n
-            SUBT.setdefault(s, []).append((t0, c))
+            SUBT.setdefault(s, []).append((t0, c.replace('\n', ' ')))
             if s not in NOSUB:
-                E.append(f'Dialogue: 0,{ts(t0)},{ts(t1 + 0.05)},Sub,,0,0,0,,{c}')
+                E.append(f'Dialogue: 0,{ts(t0)},{ts(t1 + 0.05)},Sub,,0,0,0,,{c.replace(chr(10), chr(92) + "N")}')
             t0 = t1
     def said(s, word, default):
         hit = [t for t, c in SUBT.get(s, []) if word in c.replace(' ', '')]
@@ -157,7 +194,7 @@ ScaledBorderAndShadow: yes
 
 [V4+ Styles]
 Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
-Style: Sub,Kanit SemiBold,44,&H00FFFFFF,&H00FFFFFF,&H00201015,&H80000000,0,0,0,0,100,100,0,0,1,3.2,1.5,2,40,40,120,1
+Style: Sub,Kanit SemiBold,75,&H00FFFFFF,&H00FFFFFF,&H00000000,&H80000000,0,0,0,0,100,100,0,0,1,4,2.5,8,30,30,859,1
 
 [Events]
 Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text

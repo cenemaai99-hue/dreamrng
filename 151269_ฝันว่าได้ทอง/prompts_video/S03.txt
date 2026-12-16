@@ -1,0 +1,18 @@
+# วินาที: 6
+# ภาพตั้งต้น: S03
+FNML04_S03 SHOT S03. One continuous shot of a stylized 3D animated feature film, vertical 9:16.
+TARGET DURATION: 6 seconds including handles.
+Animate the supplied starting image. Use only this request's image and instructions.
+STYLE LOCK: keep the stylized 3D CG animation look of the starting image for the whole clip: soft rounded shapes, large expressive eyes, smooth stylized skin, sculpted hair. Never drift toward live-action, photographic or realistic rendering.
+One continuous take: no cuts, no transitions, no dissolves, no fades, no zoom-out or reframing.
+SCENE GEOGRAPHY: dream, late afternoon in the banana garden behind an Ayutthaya teak Thai house on stilts, loose dug earth beds, banana plants, a bamboo fence and gate, warm orange light, an old squat clay jar half-buried in the freshly dug hole.
+VISIBLE CAST: exactly one person. Grandma Eiam, a small lively elderly Siamese woman about 68, short cropped snow-white hair, round smiling face with crow's-feet, sun-tanned skin, an old indigo-blue sabai breast cloth over the left shoulder, a burnt-brown chong kraben, kneeling in the hole.
+CAMERA POSITION / VIEW DIRECTION: medium close shot from a low three-quarter front angle.
+START STATE: Grandma Eiam lifting the rough clay lid a little, golden light rising from the jar.
+ACTION: Grandma Eiam lifts the clay lid higher with trembling hands; brilliant warm golden light pours up out of the jar and washes over her face; soft sparkles float up; her mouth falls open and her eyes widen in wonder.
+END STATE: the jar open and glowing, Grandma Eiam astonished and lit in gold.
+CAMERA: slow push-in toward her face and the jar.
+VISUAL CONTINUITY: Preserve the starting image's faces, hair, wardrobe, set geometry, lighting character and color treatment. Every head stays fully inside the frame for the whole clip. Allow only the specified actions and camera movement. No unplanned cuts, added people or animals, identity swaps or prop teleportation. Family-friendly: no blood, no open-mouth close-up, never show inside the mouth. Warm, hopeful and gentle, never scary: no skeleton, no ghost, no writing on the jar.
+AUDIO MODE: no dialogue.
+No intelligible speech or speech-like lip-sync.
+AMBIENCE/SFX: a soft magical chime, gentle rising shimmer.

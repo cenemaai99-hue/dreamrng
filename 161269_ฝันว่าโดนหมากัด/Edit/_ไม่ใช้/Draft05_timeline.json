@@ -1,0 +1,105 @@
+{
+ "segments": [
+  {
+   "shot": "COVER",
+   "file": "/Users/ypproduction/Desktop/ทำนายฝัน/161269_ฝันว่าโดนหมากัด/Edit/cover/cover_01.png",
+   "len": 0.5,
+   "speed": 1.0,
+   "still": "plain",
+   "start": 0.0
+  },
+  {
+   "shot": "S02",
+   "file": "/Users/ypproduction/Desktop/ทำนายฝัน/161269_ฝันว่าโดนหมากัด/out_video/S02_T01.mp4",
+   "len": 6.67,
+   "speed": 1.0,
+   "start": 0.5
+  },
+  {
+   "shot": "S03",
+   "file": "/Users/ypproduction/Desktop/ทำนายฝัน/161269_ฝันว่าโดนหมากัด/out_video/S03_T01.mp4",
+   "len": 6.17,
+   "speed": 1.0,
+   "start": 7.17
+  },
+  {
+   "shot": "S04",
+   "file": "/Users/ypproduction/Desktop/ทำนายฝัน/161269_ฝันว่าโดนหมากัด/out_video/S04_T01.mp4",
+   "len": 5.37,
+   "speed": 1.0,
+   "start": 13.34
+  },
+  {
+   "shot": "S05",
+   "file": "/Users/ypproduction/Desktop/ทำนายฝัน/161269_ฝันว่าโดนหมากัด/out_video/S05_T01.mp4",
+   "len": 3.82,
+   "speed": 1.0,
+   "start": 18.715
+  },
+  {
+   "shot": "S01",
+   "file": "/Users/ypproduction/Desktop/ทำนายฝัน/161269_ฝันว่าโดนหมากัด/out_video/S01_T01.mp4",
+   "len": 5.57,
+   "speed": 1.0,
+   "start": 22.548333
+  },
+  {
+   "shot": "S06w",
+   "file": "/Users/ypproduction/Desktop/ทำนายฝัน/161269_ฝันว่าโดนหมากัด/out_video/S06b_T01.mp4",
+   "len": 7.99,
+   "speed": 1.0,
+   "start": 28.131666
+  },
+  {
+   "shot": "S06w",
+   "file": "/Users/ypproduction/Desktop/ทำนายฝัน/161269_ฝันว่าโดนหมากัด/out_video/S06b2_T01.mp4",
+   "len": 6.53,
+   "speed": 1.0,
+   "hold": 0.0,
+   "start": 36.131665999999996
+  },
+  {
+   "shot": "S06L",
+   "file": "/Users/ypproduction/Desktop/ทำนายฝัน/161269_ฝันว่าโดนหมากัด/out_video/S06c_T01.mp4",
+   "len": 7.99,
+   "speed": 1.0,
+   "start": 42.673333
+  },
+  {
+   "shot": "S06L",
+   "file": "/Users/ypproduction/Desktop/ทำนายฝัน/161269_ฝันว่าโดนหมากัด/out_video/S06c2_T01.mp4",
+   "len": 9.11,
+   "speed": 0.9871912895586928,
+   "hold": 0.0,
+   "start": 50.673333
+  },
+  {
+   "shot": "S07",
+   "file": "/Users/ypproduction/Desktop/ทำนายฝัน/161269_ฝันว่าโดนหมากัด/out_video/S06c_T01.mp4",
+   "len": 13.64,
+   "speed": 1.0,
+   "still": "loop",
+   "start": 59.798333
+  },
+  {
+   "shot": "S08",
+   "file": "/Users/ypproduction/Desktop/ทำนายฝัน/161269_ฝันว่าโดนหมากัด/out_video/S08_T01.mp4",
+   "len": 5.22,
+   "speed": 1.0,
+   "start": 73.465
+  }
+ ],
+ "start": {
+  "COVER": 0.0,
+  "S02": 0.5,
+  "S03": 7.17,
+  "S04": 13.34,
+  "S05": 18.715,
+  "S01": 22.548333,
+  "S06w": 28.131666,
+  "S06L": 42.673333,
+  "S07": 59.798333,
+  "S08": 73.465
+ },
+ "total": 78.69
+}

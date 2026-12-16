@@ -1,0 +1,96 @@
+{
+ "segments": [
+  {
+   "shot": "S01",
+   "file": "/Users/ypproduction/Desktop/ทำนายฝัน/161269_ฝันว่าแต่งงาน/out_video/S01_T01.mp4",
+   "len": 6.17,
+   "speed": 1.0,
+   "start": 0.0
+  },
+  {
+   "shot": "S02",
+   "file": "/Users/ypproduction/Desktop/ทำนายฝัน/161269_ฝันว่าแต่งงาน/out_video/S02_T01.mp4",
+   "len": 6.32,
+   "speed": 1.0,
+   "start": 6.17
+  },
+  {
+   "shot": "S03",
+   "file": "/Users/ypproduction/Desktop/ทำนายฝัน/161269_ฝันว่าแต่งงาน/out_video/S03_T01.mp4",
+   "len": 5.17,
+   "speed": 1.0,
+   "start": 12.503333
+  },
+  {
+   "shot": "S04",
+   "file": "/Users/ypproduction/Desktop/ทำนายฝัน/161269_ฝันว่าแต่งงาน/out_video/S04_T01.mp4",
+   "len": 5.32,
+   "speed": 1.0,
+   "start": 17.673333
+  },
+  {
+   "shot": "S05",
+   "file": "/Users/ypproduction/Desktop/ทำนายฝัน/161269_ฝันว่าแต่งงาน/out_video/S05_T01.mp4",
+   "len": 4.37,
+   "speed": 1.0,
+   "start": 23.006666
+  },
+  {
+   "shot": "S06w",
+   "file": "/Users/ypproduction/Desktop/ทำนายฝัน/161269_ฝันว่าแต่งงาน/out_video/S06b_T01.mp4",
+   "len": 7.99,
+   "speed": 1.0,
+   "start": 27.381666
+  },
+  {
+   "shot": "S06w",
+   "file": "/Users/ypproduction/Desktop/ทำนายฝัน/161269_ฝันว่าแต่งงาน/out_video/S06b2_T01.mp4",
+   "len": 8.13,
+   "speed": 1.0,
+   "hold": 0.0,
+   "start": 35.381665999999996
+  },
+  {
+   "shot": "S06L",
+   "file": "/Users/ypproduction/Desktop/ทำนายฝัน/161269_ฝันว่าแต่งงาน/out_video/S06c_T01.mp4",
+   "len": 7.99,
+   "speed": 1.0,
+   "start": 43.511666
+  },
+  {
+   "shot": "S06L",
+   "file": "/Users/ypproduction/Desktop/ทำนายฝัน/161269_ฝันว่าแต่งงาน/out_video/S06c2_T01.mp4",
+   "len": 7.76,
+   "speed": 1.0,
+   "hold": 0.0,
+   "start": 51.511666
+  },
+  {
+   "shot": "S07",
+   "file": "/Users/ypproduction/Desktop/ทำนายฝัน/161269_ฝันว่าแต่งงาน/out/S06c.png",
+   "len": 14.62,
+   "speed": 1.0,
+   "still": 1,
+   "start": 59.271665999999996
+  },
+  {
+   "shot": "S08",
+   "file": "/Users/ypproduction/Desktop/ทำนายฝัน/161269_ฝันว่าแต่งงาน/out_video/S08_T01.mp4",
+   "len": 5.47,
+   "speed": 1.0,
+   "start": 73.891666
+  }
+ ],
+ "start": {
+  "S01": 0.0,
+  "S02": 6.17,
+  "S03": 12.503333,
+  "S04": 17.673333,
+  "S05": 23.006666,
+  "S06w": 27.381666,
+  "S06L": 43.511666,
+  "S07": 59.271665999999996,
+  "S08": 73.891666
+ },
+ "total": 79.36
+}

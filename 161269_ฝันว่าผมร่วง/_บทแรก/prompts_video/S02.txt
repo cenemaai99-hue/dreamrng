@@ -1,0 +1,18 @@
+# วินาที: 7
+# ภาพตั้งต้น: S02
+FNML09_S02 SHOT S02. One continuous shot of a stylized 3D animated feature film, vertical 9:16.
+TARGET DURATION: 7 seconds including handles.
+Animate the supplied starting image. Use only this request's image and instructions.
+STYLE LOCK: keep the stylized 3D CG animation look of the starting image for the whole clip: soft rounded shapes, large expressive eyes, smooth stylized skin, sculpted hair. Never drift toward live-action, photographic or realistic rendering.
+One continuous take: no cuts, no transitions, no dissolves, no fades, no zoom-out or reframing.
+SCENE GEOGRAPHY: dream, a teak boat landing in front of an Ayutthaya Thai stilt house beside a calm canal at early dawn, thin mist on the water, a small clay oil lamp glowing on the deck, cool blue-gray light
+VISIBLE CAST: Perm, a kind, slightly plump Siamese man about 45, a thin mustache, thick glossy black hair with a few silver strands at the temples, natural tan-brown skin, a soft light-gray long-sleeved cotton shirt, a dark brown chong kraben, a red-and-white checked sash, barefoot, squatting at the edge of the landing
+CAMERA POSITION / VIEW DIRECTION: close medium shot at eye level, locked-off static camera.
+START STATE: Perm squatting, staring at the comb in his hand.
+ACTION: In real time, Perm lifts the wooden comb and pulls it slowly through the top of his hair once; he looks at it: only three thin hairs are caught. He combs a second time and pulls the comb away: now a whole clump of black hair is caught in its teeth. He freezes, eyes widening, staring at the comb; a few loose hairs drift down onto the water. PROP LOCK: one single plain wooden comb in his right hand, the same comb for the whole clip; it does not bend, break, split, multiply or change shape.
+END STATE: Perm frozen, staring wide-eyed at the clump of hair in the comb.
+CAMERA: locked-off static camera, a very slow push-in.
+VISUAL CONTINUITY: Preserve the starting image's faces, hair, wardrobe, set geometry, lighting character and color treatment, with natural neutral skin tones. Every head stays fully inside the frame for the whole clip. Allow only the specified actions and camera movement. No unplanned cuts, added people or animals, identity swaps or prop teleportation. Family-friendly: no blood, no open-mouth close-up, never show inside the mouth. Gentle and a little magical, never scary or gross: his head always stays full of thick black hair, never bald, no bald patches, no scalp wounds, no blood.
+AUDIO MODE: no dialogue.
+No intelligible speech or speech-like lip-sync.
+AMBIENCE/SFX: soft comb strokes through hair, gentle water lapping, a mysterious low tone.

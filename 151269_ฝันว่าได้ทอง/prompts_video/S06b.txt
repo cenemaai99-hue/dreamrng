@@ -1,0 +1,18 @@
+# วินาที: 8
+# ภาพตั้งต้น: S06b
+FNML04_S06b SHOT S06b. One continuous shot of a stylized 3D animated feature film, vertical 9:16.
+TARGET DURATION: 8 seconds including handles.
+Animate the supplied starting image. Use only this request's image and instructions.
+STYLE LOCK: keep the stylized 3D CG animation look of the starting image for the whole clip: soft rounded shapes, large expressive eyes, smooth stylized skin, sculpted hair. Never drift toward live-action, photographic or realistic rendering.
+One continuous take: no cuts, no transitions, no dissolves, no fades, no zoom-out or reframing.
+SCENE GEOGRAPHY: dream, sunset in the banana garden behind an Ayutthaya teak Thai house on stilts, loose dug earth beds, banana plants, a bamboo fence and gate, the open old clay jar, a gold bracelet half-hidden in a furrow of soil near her hand.
+VISIBLE CAST: exactly one person. Grandma Eiam, a small lively elderly Siamese woman about 68, short cropped snow-white hair, round smiling face with crow's-feet, sun-tanned skin, an old indigo-blue sabai breast cloth over the left shoulder, a burnt-brown chong kraben, sitting on the earth beside the jar.
+CAMERA POSITION / VIEW DIRECTION: wide shot at eye level, locked-off. Every person stays small and complete in the LOWER half of the frame for the whole clip; the top half stays calm empty background (banana leaves and sky), reserved for an on-screen card.
+START STATE: Grandma Eiam looking down at her empty wrist, worried.
+ACTION: Grandma Eiam rubs her empty wrist and looks around worriedly, shaking her head slowly with regret; the gold bracelet keeps glinting softly in the soil just behind her hand, unnoticed; banana leaves sway in the evening breeze.
+END STATE: Grandma Eiam still worried, the bracelet still unnoticed.
+CAMERA: locked-off.
+VISUAL CONTINUITY: Preserve the starting image's faces, hair, wardrobe, set geometry, lighting character and color treatment. Every head stays fully inside the frame for the whole clip. Allow only the specified actions and camera movement. No unplanned cuts, added people or animals, identity swaps or prop teleportation. Family-friendly: no blood, no open-mouth close-up, never show inside the mouth. Warm, hopeful and gentle, never scary: no skeleton, no ghost, no writing on the jar.
+AUDIO MODE: no dialogue.
+No intelligible speech or speech-like lip-sync.
+AMBIENCE/SFX: evening breeze through banana leaves, warm calm music.

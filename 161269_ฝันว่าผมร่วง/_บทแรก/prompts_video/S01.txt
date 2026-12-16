@@ -1,0 +1,18 @@
+# วินาที: 7
+# ภาพตั้งต้น: S01
+FNML09_S01 SHOT S01. One continuous shot of a stylized 3D animated feature film, vertical 9:16.
+TARGET DURATION: 7 seconds including handles.
+Animate the supplied starting image. Use only this request's image and instructions.
+STYLE LOCK: keep the stylized 3D CG animation look of the starting image for the whole clip: soft rounded shapes, large expressive eyes, smooth stylized skin, sculpted hair. Never drift toward live-action, photographic or realistic rendering.
+One continuous take: no cuts, no transitions, no dissolves, no fades, no zoom-out or reframing.
+SCENE GEOGRAPHY: early morning, the same an Ayutthaya teak Thai house bedroom, a white cotton mosquito net, a woven mat, a small clay oil lamp, pale dawn light through window slats, the wooden door open with bright morning light streaming in
+VISIBLE CAST: Perm, a kind, slightly plump Siamese man about 45, a thin mustache, thick glossy black hair with a few silver strands at the temples, natural tan-brown skin, a soft light-gray long-sleeved cotton shirt, a dark brown chong kraben, a red-and-white checked sash, barefoot, sitting on the edge of the mat
+CAMERA POSITION / VIEW DIRECTION: medium shot at eye level, locked-off.
+START STATE: Perm sitting on the edge of the mat, turning toward the open door.
+ACTION: Perm rubs his eyes, glances once at his open palm, smooths his hair, then turns toward the bright doorway with a curious, hopeful little smile and starts to get up.
+END STATE: Perm half standing, looking toward the doorway.
+CAMERA: locked-off.
+VISUAL CONTINUITY: Preserve the starting image's faces, hair, wardrobe, set geometry, lighting character and color treatment, with natural neutral skin tones. Every head stays fully inside the frame for the whole clip. Allow only the specified actions and camera movement. No unplanned cuts, added people or animals, identity swaps or prop teleportation. Family-friendly: no blood, no open-mouth close-up, never show inside the mouth. Gentle and a little magical, never scary or gross: his head always stays full of thick black hair, never bald, no bald patches, no scalp wounds, no blood.
+AUDIO MODE: no dialogue.
+No intelligible speech or speech-like lip-sync.
+AMBIENCE/SFX: morning birds, water lapping outside.

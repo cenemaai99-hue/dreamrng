@@ -6,7 +6,7 @@
 import json, os, re, subprocess, sys
 
 HERE = os.path.dirname(os.path.abspath(__file__))
-ROOT = os.environ.get('VDE_ROOT') or r'C:\Users\snoyk\OneDrive\Documents\VisualDramaEngine_Codex'   # VDE: เครื่องมือ fal/xAI/ElevenLabs, sfx, ledger
+ROOT = os.environ.get('VDE_ROOT') or next((p for p in [os.path.expanduser('~/Desktop/ที่เก็บ/VisualDramaEngine_Codex')] if os.path.isdir(p)), r'C:\Users\snoyk\OneDrive\Documents\VisualDramaEngine_Codex')   # VDE: เครื่องมือ fal/xAI/ElevenLabs, sfx, ledger
 OV, VO, ED = os.path.join(HERE, 'out_video'), os.path.join(HERE, 'เสียง', 'บรรยาย'), os.path.join(HERE, 'Edit')
 FONT_SRC = os.path.join(ROOT, '_เก็บ', 'โฆษณา_เจ๊ไฝ', 'Ads', 'หวยเจ๊ไฝ_15วิ', 'font.ttf')   # Leelawadee (มีภาษาไทย)
 SFX = lambda f: os.path.join(ROOT, 'sfx', f)

@@ -13,7 +13,7 @@ ED = os.path.join(HERE, 'Edit')
 FONTS = os.path.join(ED, 'fonts')
 OUTD = os.path.join(ED, 'cards')
 W, H = 720, 1280
-CHROME = next((p for p in [r'C:\Program Files\Google\Chrome\Application\chrome.exe',
+CHROME = next((p for p in ['/Applications/Google Chrome.app/Contents/MacOS/Google Chrome', r'C:\Program Files\Google\Chrome\Application\chrome.exe',
                            r'C:\Program Files (x86)\Microsoft\Edge\Application\msedge.exe'] if os.path.exists(p)), None)
 THAI_DIGITS = '๐๑๒๓๔๕๖๗๘๙'
 

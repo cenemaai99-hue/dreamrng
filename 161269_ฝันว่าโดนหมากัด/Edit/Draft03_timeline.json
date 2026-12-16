@@ -1,0 +1,96 @@
+{
+ "segments": [
+  {
+   "shot": "S01",
+   "file": "/Users/ypproduction/Desktop/ทำนายฝัน/161269_ฝันว่าโดนหมากัด/out_video/S01_T01.mp4",
+   "len": 8.02,
+   "speed": 0.9964672069825438,
+   "start": 0.0
+  },
+  {
+   "shot": "S02",
+   "file": "/Users/ypproduction/Desktop/ทำนายฝัน/161269_ฝันว่าโดนหมากัด/out_video/S02_T01.mp4",
+   "len": 6.67,
+   "speed": 1.0,
+   "start": 8.02
+  },
+  {
+   "shot": "S03",
+   "file": "/Users/ypproduction/Desktop/ทำนายฝัน/161269_ฝันว่าโดนหมากัด/out_video/S03_T01.mp4",
+   "len": 6.17,
+   "speed": 1.0,
+   "start": 14.69
+  },
+  {
+   "shot": "S04",
+   "file": "/Users/ypproduction/Desktop/ทำนายฝัน/161269_ฝันว่าโดนหมากัด/out_video/S04_T01.mp4",
+   "len": 5.37,
+   "speed": 1.0,
+   "start": 20.86
+  },
+  {
+   "shot": "S05",
+   "file": "/Users/ypproduction/Desktop/ทำนายฝัน/161269_ฝันว่าโดนหมากัด/out_video/S05_T01.mp4",
+   "len": 3.82,
+   "speed": 1.0,
+   "start": 26.235
+  },
+  {
+   "shot": "S06w",
+   "file": "/Users/ypproduction/Desktop/ทำนายฝัน/161269_ฝันว่าโดนหมากัด/out_video/S06b_T01.mp4",
+   "len": 7.99,
+   "speed": 1.0,
+   "start": 30.068333
+  },
+  {
+   "shot": "S06w",
+   "file": "/Users/ypproduction/Desktop/ทำนายฝัน/161269_ฝันว่าโดนหมากัด/out_video/S06b2_T01.mp4",
+   "len": 6.53,
+   "speed": 1.0,
+   "hold": 0.0,
+   "start": 38.068332999999996
+  },
+  {
+   "shot": "S06L",
+   "file": "/Users/ypproduction/Desktop/ทำนายฝัน/161269_ฝันว่าโดนหมากัด/out_video/S06c_T01.mp4",
+   "len": 7.99,
+   "speed": 1.0,
+   "start": 44.61
+  },
+  {
+   "shot": "S06L",
+   "file": "/Users/ypproduction/Desktop/ทำนายฝัน/161269_ฝันว่าโดนหมากัด/out_video/S06c2_T01.mp4",
+   "len": 9.11,
+   "speed": 0.9871912895586928,
+   "hold": 0.0,
+   "start": 52.61
+  },
+  {
+   "shot": "S07",
+   "file": "/Users/ypproduction/Desktop/ทำนายฝัน/161269_ฝันว่าโดนหมากัด/out/S06c.png",
+   "len": 13.64,
+   "speed": 1.0,
+   "still": 1,
+   "start": 61.735
+  },
+  {
+   "shot": "S08",
+   "file": "/Users/ypproduction/Desktop/ทำนายฝัน/161269_ฝันว่าโดนหมากัด/out_video/S08_T01.mp4",
+   "len": 5.22,
+   "speed": 1.0,
+   "start": 75.36
+  }
+ ],
+ "start": {
+  "S01": 0.0,
+  "S02": 8.02,
+  "S03": 14.69,
+  "S04": 20.86,
+  "S05": 26.235,
+  "S06w": 30.068333,
+  "S06L": 44.61,
+  "S07": 61.735,
+  "S08": 75.36
+ },
+ "total": 80.58
+}

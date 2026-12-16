@@ -1,0 +1,18 @@
+# วินาที: 9
+# ภาพตั้งต้น: S03
+FNML09_S03 SHOT S03. One continuous shot of a stylized 3D animated feature film, vertical 9:16.
+TARGET DURATION: 9 seconds including handles.
+Animate the supplied starting image. Use only this request's image and instructions.
+STYLE LOCK: keep the stylized 3D CG animation look of the starting image for the whole clip: soft rounded shapes, large expressive eyes, smooth stylized skin, sculpted hair. Never drift toward live-action, photographic or realistic rendering.
+One continuous take: no cuts, no transitions, no dissolves, no fades, no zoom-out or reframing.
+SCENE GEOGRAPHY: dream, a teak boat landing in front of an Ayutthaya Thai stilt house beside a calm canal at early dawn, thin mist on the water, a small clay oil lamp glowing on the deck, cool blue-gray light; inside the open doorway a vermilion silk embroidery hangs on a wooden rail, its center unfinished
+VISIBLE CAST: Perm, a kind, slightly plump Siamese man about 45, a thin mustache, thick glossy black hair with a few silver strands at the temples, natural tan-brown skin, a soft light-gray long-sleeved cotton shirt, a dark brown chong kraben, a red-and-white checked sash, barefoot, the indigo-blue headcloth on his head
+CAMERA POSITION / VIEW DIRECTION: medium-wide shot at eye level from the canal side, locked-off.
+START STATE: Perm on the landing reaching up as the headcloth starts to lift off his head.
+ACTION: Perm glances back worriedly at the unfinished silk embroidery inside the house, then a sudden gust of wind lifts the indigo headcloth off his head; it flutters through the air and lands softly on the water. Small dark clumps of hair float away on the canal. Perm reaches after it in vain, then drops his hands, dismayed. His own hair stays full on his head.
+END STATE: the headcloth floating on the water, Perm standing dismayed at the edge of the landing.
+CAMERA: locked-off.
+VISUAL CONTINUITY: Preserve the starting image's faces, hair, wardrobe, set geometry, lighting character and color treatment, with natural neutral skin tones. Every head stays fully inside the frame for the whole clip. Allow only the specified actions and camera movement. No unplanned cuts, added people or animals, identity swaps or prop teleportation. Family-friendly: no blood, no open-mouth close-up, never show inside the mouth. Gentle and a little magical, never scary or gross: his head always stays full of thick black hair, never bald, no bald patches, no scalp wounds, no blood.
+AUDIO MODE: no dialogue.
+No intelligible speech or speech-like lip-sync.
+AMBIENCE/SFX: a sudden gust of wind, cloth fluttering, a soft splash.

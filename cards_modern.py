@@ -11,7 +11,7 @@ ED = os.path.join(HERE, 'Edit')
 FONTS = os.path.join(ED, 'fonts')
 OUTD = os.path.join(ED, 'cards')
 W, H = 720, 1280
-CHROME = next((p for p in [r'C:\Program Files\Google\Chrome\Application\chrome.exe',
+CHROME = next((p for p in ['/Applications/Google Chrome.app/Contents/MacOS/Google Chrome', r'C:\Program Files\Google\Chrome\Application\chrome.exe',
                            r'C:\Program Files (x86)\Microsoft\Edge\Application\msedge.exe'] if os.path.exists(p)), None)
 
 
@@ -83,7 +83,7 @@ def page(inner, top=150, item=False):
     css = CSS
     for k, f in {'kx': 'Kanit-ExtraBold.ttf', 'kb': 'Kanit-Black.ttf', 'ks': 'Kanit-SemiBold.ttf', 'pm': 'Prompt-Medium.ttf'}.items():
         css = css.replace(f'@{k}@', furl(f))
-    return f'<!DOCTYPE html><html><head><meta charset="utf-8"><style>{css}</style></head><body class="{'item' if item else ''}" style="--top:{top}px">{inner}</body></html>'
+    return f'<!DOCTYPE html><html><head><meta charset="utf-8"><style>{css}</style></head><body class="{("item" if item else "")}" style="--top:{top}px">{inner}</body></html>'
 
 
 def shot(htmltext, out):

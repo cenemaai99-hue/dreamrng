@@ -2,49 +2,49 @@
  "segments": [
   {
    "shot": "S01",
-   "file": "C:\\Users\\snoyk\\OneDrive\\Documents\\Dream Content\\151269_ฝันเห็นคนเสียชีวิต\\out_video\\S01_T01.mp4",
+   "file": "/Users/ypproduction/Desktop/ทำนายฝัน/151269_ฝันเห็นคนเสียชีวิต/out_video/S01_T01.mp4",
    "len": 7.72,
    "speed": 1.0,
    "start": 0.0
   },
   {
    "shot": "S02",
-   "file": "C:\\Users\\snoyk\\OneDrive\\Documents\\Dream Content\\151269_ฝันเห็นคนเสียชีวิต\\out_video\\S02_T01.mp4",
+   "file": "/Users/ypproduction/Desktop/ทำนายฝัน/151269_ฝันเห็นคนเสียชีวิต/out_video/S02_T01.mp4",
    "len": 6.02,
    "speed": 0.9952935215946844,
    "start": 7.72
   },
   {
    "shot": "S03",
-   "file": "C:\\Users\\snoyk\\OneDrive\\Documents\\Dream Content\\151269_ฝันเห็นคนเสียชีวิต\\out_video\\S03_T01.mp4",
+   "file": "/Users/ypproduction/Desktop/ทำนายฝัน/151269_ฝันเห็นคนเสียชีวิต/out_video/S03_T01.mp4",
    "len": 6.12,
    "speed": 0.9790305555555556,
    "start": 13.739999999999998
   },
   {
    "shot": "S04",
-   "file": "C:\\Users\\snoyk\\OneDrive\\Documents\\Dream Content\\151269_ฝันเห็นคนเสียชีวิต\\out_video\\S04_T01.mp4",
+   "file": "/Users/ypproduction/Desktop/ทำนายฝัน/151269_ฝันเห็นคนเสียชีวิต/out_video/S04_T01.mp4",
    "len": 7.52,
    "speed": 1.0,
    "start": 19.865
   },
   {
    "shot": "S05",
-   "file": "C:\\Users\\snoyk\\OneDrive\\Documents\\Dream Content\\151269_ฝันเห็นคนเสียชีวิต\\out_video\\S05_T01.mp4",
+   "file": "/Users/ypproduction/Desktop/ทำนายฝัน/151269_ฝันเห็นคนเสียชีวิต/out_video/S05_T01.mp4",
    "len": 4.42,
    "speed": 1.0,
    "start": 27.384999999999998
   },
   {
    "shot": "S06w",
-   "file": "C:\\Users\\snoyk\\OneDrive\\Documents\\Dream Content\\151269_ฝันเห็นคนเสียชีวิต\\out_video\\S06b_T01.mp4",
+   "file": "/Users/ypproduction/Desktop/ทำนายฝัน/151269_ฝันเห็นคนเสียชีวิต/out_video/S06b_T01.mp4",
    "len": 7.99,
    "speed": 1.0,
    "start": 31.805
   },
   {
    "shot": "S06w",
-   "file": "C:\\Users\\snoyk\\OneDrive\\Documents\\Dream Content\\151269_ฝันเห็นคนเสียชีวิต\\out_video\\S06b2_T01.mp4",
+   "file": "/Users/ypproduction/Desktop/ทำนายฝัน/151269_ฝันเห็นคนเสียชีวิต/out_video/S06b2_T01.mp4",
    "len": 8.18,
    "speed": 0.9771755442093153,
    "hold": 0.0,
@@ -52,14 +52,14 @@
   },
   {
    "shot": "S06L",
-   "file": "C:\\Users\\snoyk\\OneDrive\\Documents\\Dream Content\\151269_ฝันเห็นคนเสียชีวิต\\out_video\\S06c_T01.mp4",
+   "file": "/Users/ypproduction/Desktop/ทำนายฝัน/151269_ฝันเห็นคนเสียชีวิต/out_video/S06c_T01.mp4",
    "len": 7.99,
    "speed": 1.0,
    "start": 47.985
   },
   {
    "shot": "S06L",
-   "file": "C:\\Users\\snoyk\\OneDrive\\Documents\\Dream Content\\151269_ฝันเห็นคนเสียชีวิต\\out_video\\S06c2_T01.mp4",
+   "file": "/Users/ypproduction/Desktop/ทำนายฝัน/151269_ฝันเห็นคนเสียชีวิต/out_video/S06c2_T01.mp4",
    "len": 8.33,
    "speed": 0.9595758238773594,
    "hold": 0.0,
@@ -67,7 +67,7 @@
   },
   {
    "shot": "S07",
-   "file": "C:\\Users\\snoyk\\OneDrive\\Documents\\Dream Content\\151269_ฝันเห็นคนเสียชีวิต\\out\\S06c.png",
+   "file": "/Users/ypproduction/Desktop/ทำนายฝัน/151269_ฝันเห็นคนเสียชีวิต/out/S06c.png",
    "len": 15.72,
    "speed": 1.0,
    "still": 1,
@@ -75,7 +75,7 @@
   },
   {
    "shot": "S08",
-   "file": "C:\\Users\\snoyk\\OneDrive\\Documents\\Dream Content\\151269_ฝันเห็นคนเสียชีวิต\\out_video\\S08_T01.mp4",
+   "file": "/Users/ypproduction/Desktop/ทำนายฝัน/151269_ฝันเห็นคนเสียชีวิต/out_video/S08_T01.mp4",
    "len": 5.57,
    "speed": 1.0,
    "start": 80.02666599999999

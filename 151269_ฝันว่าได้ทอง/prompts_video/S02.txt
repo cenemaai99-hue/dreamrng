@@ -1,0 +1,18 @@
+# วินาที: 6
+# ภาพตั้งต้น: S02
+FNML04_S02 SHOT S02. One continuous shot of a stylized 3D animated feature film, vertical 9:16.
+TARGET DURATION: 6 seconds including handles.
+Animate the supplied starting image. Use only this request's image and instructions.
+STYLE LOCK: keep the stylized 3D CG animation look of the starting image for the whole clip: soft rounded shapes, large expressive eyes, smooth stylized skin, sculpted hair. Never drift toward live-action, photographic or realistic rendering.
+One continuous take: no cuts, no transitions, no dissolves, no fades, no zoom-out or reframing.
+SCENE GEOGRAPHY: dream, late afternoon in the banana garden behind an Ayutthaya teak Thai house on stilts, loose dug earth beds, banana plants, a bamboo fence and gate, warm orange sunset light, a soft dreamy haze, young banana shoots lying ready to plant.
+VISIBLE CAST: exactly one person. Grandma Eiam, a small lively elderly Siamese woman about 68, short cropped snow-white hair, round smiling face with crow's-feet, sun-tanned skin, an old indigo-blue sabai breast cloth over the left shoulder, a burnt-brown chong kraben, her chong kraben hitched up for work, holding a wooden-handled hoe.
+CAMERA POSITION / VIEW DIRECTION: medium-wide at eye level from the side.
+START STATE: the hoe blade has just struck something hard in the soil.
+ACTION: Grandma Eiam lifts the hoe a little and taps the spot again, the blade knocks on something hard with a small puff of dust; she freezes, raises her eyebrows high, leans forward and peers down at the soil with curiosity.
+END STATE: Grandma Eiam leaning over the spot, curious.
+CAMERA: locked-off with a slight push-in toward the spot.
+VISUAL CONTINUITY: Preserve the starting image's faces, hair, wardrobe, set geometry, lighting character and color treatment. Every head stays fully inside the frame for the whole clip. Allow only the specified actions and camera movement. No unplanned cuts, added people or animals, identity swaps or prop teleportation. Family-friendly: no blood, no open-mouth close-up, never show inside the mouth. Warm, hopeful and gentle, never scary: no skeleton, no ghost, no writing on the jar.
+AUDIO MODE: no dialogue.
+No intelligible speech or speech-like lip-sync.
+AMBIENCE/SFX: a dull wooden knock of the hoe on clay, evening birds.

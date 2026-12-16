@@ -1,0 +1,18 @@
+# วินาที: 6
+# ภาพตั้งต้น: S08
+FNML09_S08 SHOT S08. One continuous shot of a stylized 3D animated feature film, vertical 9:16.
+TARGET DURATION: 6 seconds including handles.
+Animate the supplied starting image. Use only this request's image and instructions.
+STYLE LOCK: keep the stylized 3D CG animation look of the starting image for the whole clip: soft rounded shapes, large expressive eyes, smooth stylized skin, sculpted hair. Never drift toward live-action, photographic or realistic rendering.
+One continuous take: no cuts, no transitions, no dissolves, no fades, no zoom-out or reframing.
+SCENE GEOGRAPHY: bright clear morning at the same teak boat landing, a carved teak signboard hanging from the eave beam
+VISIBLE CAST: Perm, a kind, slightly plump Siamese man about 45, a thin mustache, thick glossy black hair with a few silver strands at the temples, natural tan-brown skin, a soft light-gray long-sleeved cotton shirt, a dark brown chong kraben, a red-and-white checked sash, barefoot, the indigo headcloth draped over one shoulder
+CAMERA POSITION / VIEW DIRECTION: half-body medium shot at eye level, locked-off static camera, straight-on.
+START STATE: Perm smiling under the sign.
+ACTION: Perm smiles warmly and waves one hand at the camera in a relaxed, friendly way, then gives a small nod.
+END STATE: Perm smiling and waving.
+CAMERA: locked-off static camera.
+VISUAL CONTINUITY: Preserve the starting image's faces, hair, wardrobe, set geometry, lighting character and color treatment, with natural neutral skin tones. Every head stays fully inside the frame for the whole clip. Allow only the specified actions and camera movement. No unplanned cuts, added people or animals, identity swaps or prop teleportation. Family-friendly: no blood, no open-mouth close-up, never show inside the mouth. Gentle and a little magical, never scary or gross: his head always stays full of thick black hair, never bald, no bald patches, no scalp wounds, no blood. The logo letters on the signboard stay exactly the same, sharp and undistorted for the whole clip; nothing passes in front of the sign.
+AUDIO MODE: no dialogue.
+No intelligible speech or speech-like lip-sync.
+AMBIENCE/SFX: morning birds, cheerful music.

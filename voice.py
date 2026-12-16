@@ -9,7 +9,7 @@
 import argparse, json, os, subprocess, sys
 
 HERE = os.path.dirname(os.path.abspath(__file__))
-ROOT = os.environ.get('VDE_ROOT') or r'C:\Users\snoyk\OneDrive\Documents\VisualDramaEngine_Codex'   # VDE: เครื่องมือ fal/xAI/ElevenLabs, sfx, ledger
+ROOT = os.environ.get('VDE_ROOT') or next((p for p in [os.path.expanduser('~/Desktop/ที่เก็บ/VisualDramaEngine_Codex')] if os.path.isdir(p)), r'C:\Users\snoyk\OneDrive\Documents\VisualDramaEngine_Codex')   # VDE: เครื่องมือ fal/xAI/ElevenLabs, sfx, ledger
 os.chdir(ROOT)
 EL = os.path.join(ROOT, '.claude', 'skills', 'vde-edit', 'scripts', 'elevenlabs.py')
 OUT = os.path.join(HERE, 'เสียง', 'บรรยาย')

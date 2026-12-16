@@ -12,7 +12,7 @@
 import argparse, json, os, sys, time
 
 HERE = os.path.dirname(os.path.abspath(__file__))
-ROOT = os.environ.get('VDE_ROOT') or r'C:\Users\snoyk\OneDrive\Documents\VisualDramaEngine_Codex'   # VDE: เครื่องมือ fal/xAI/ElevenLabs, sfx, ledger
+ROOT = os.environ.get('VDE_ROOT') or next((p for p in [os.path.expanduser('~/Desktop/ที่เก็บ/VisualDramaEngine_Codex')] if os.path.isdir(p)), r'C:\Users\snoyk\OneDrive\Documents\VisualDramaEngine_Codex')   # VDE: เครื่องมือ fal/xAI/ElevenLabs, sfx, ledger
 sys.path.insert(0, os.path.join(ROOT, '.claude', 'skills', 'vde-episode', 'scripts'))
 os.chdir(ROOT)
 import fal_image as F  # noqa: E402  (api_key, http, download, ref_data_uri, ledger)
