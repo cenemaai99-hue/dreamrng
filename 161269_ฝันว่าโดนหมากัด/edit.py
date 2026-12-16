@@ -253,7 +253,7 @@ def main():
             segs[-1]['xf'] = XF   # เฟดผสมรอยต่อ: เฟรมแรกของคลิปต่อสี/รายละเอียดไม่ตรงเฟรมท้ายคลิปแรก ตัดชนแล้วเห็นภาพกระโดด (ผู้ใช้บอกกระตุก 16 ธ.ค.)
     chain('S06w', 'S06b', 'S06b2', vod['S06w'] + VO_IN + PAD)   # การ์ด ระวัง ๔ เรื่อง
     chain('S06L', 'S06c', 'S06c2', vod['S06L'] + VO_IN + PAD)   # การ์ด โชคลาภ ๔ เรื่อง
-    still('S07', 'S06c.png', vod['S07'] + VO_IN + HOLD)   # ฉากหลังการ์ดเลข: ภาพนิ่ง เบลอ มืด (ผู้ใช้สั่ง 16 ธ.ค.: ไม่ต้องเคลื่อนไหว)
+    segs.append({'shot': 'S07', 'file': take('S06c2'), 'len': round(vod['S07'] + VO_IN + HOLD, 2), 'speed': 1.0, 'still': 'loop'})   # ฉากหลังการ์ดเลข: ฟุตเทจเดิม S06c2 เล่นถอยหลังจากเฟรมท้าย (ต่อเนื่องกับช่วงก่อน) แล้วเดินหน้า วน · เบลอ มืด (ผู้ใช้สั่ง 16 ธ.ค.)
     add('S08', 'S08', max(vod['S08'] + VO_IN + 0.9, 5.0))
 
     # ---- 2) ตัดทุกช่วงให้รูปแบบเดียวกัน
@@ -262,6 +262,13 @@ def main():
         out = os.path.join(tmp, f'{i:02d}.mp4')
         if g.get('still'):
             vf = f'scale={W}:{H},gblur=sigma=16,eq=brightness=-0.15:saturation=0.8,fps={FPS},format=yuv420p'
+            if g['still'] == 'loop':
+                run(['ffmpeg', '-v', 'error', '-y', '-i', g['file'], '-f', 'lavfi', '-i', 'anullsrc=r=48000:cl=stereo', '-filter_complex',
+                     f'[0:v]scale={W}:{H},fps={FPS},split[a][b];[a]reverse[r];[r][b]concat=n=2:v=1:a=0,loop=-1:size=32767,'
+                     f'gblur=sigma=16,eq=brightness=-0.15:saturation=0.8,format=yuv420p[v]', '-map', '[v]', '-map', '1:a',
+                     '-t', f'{g["len"]:.3f}', '-c:v', 'libx264', '-preset', 'veryfast', '-crf', '18', '-c:a', 'aac', '-ar', '48000', '-ac', '2', out])
+                start.setdefault(g['shot'], t); g['start'] = t; t += dur(out); parts.append(out)
+                continue
             if g['still'] == 'plain':
                 vf = f'scale={W}:{H}:flags=lanczos,fps={FPS},format=yuv420p'
             run(['ffmpeg', '-v', 'error', '-y', '-loop', '1', '-i', g['file'], '-f', 'lavfi', '-i', 'anullsrc=r=48000:cl=stereo',
