@@ -62,6 +62,7 @@ def ts(t):
     return f'{int(h)}:{int(m):02d}:{s:05.2f}'
 
 
+SUB_Y = 859   # ขอบบนบรรทัดแรกของซับ (พิกัด 720×1280 ≈ 70% ของจอ) ตรึงทุกท่อนด้วย \pos ไม่ให้ขยับขึ้นลง (ผู้ใช้สั่ง 16 ธ.ค.)
 MAX_SYL, MAX_LINES = 6, 2   # ซับไม่เกิน 6 พยางค์ต่อบรรทัด เกินตัดลงบรรทัดใหม่ · ขึ้นจอทีละไม่เกิน 2 บรรทัด (ผู้ใช้สั่ง 16 ธ.ค.)
 try:
     from pythainlp.tokenize import syllable_tokenize, word_tokenize   # pip install pythainlp
@@ -183,7 +184,7 @@ def main():
             t1 = t0 + d * len(c) / n
             SUBT.setdefault(s, []).append((t0, c.replace('\n', ' ')))
             if s not in NOSUB:
-                E.append(f'Dialogue: 0,{ts(t0)},{ts(t1 + 0.05)},Sub,,0,0,0,,{c.replace(chr(10), chr(92) + "N")}')
+                E.append(f'Dialogue: 0,{ts(t0)},{ts(t1)},Sub,,0,0,0,,{{\\an8\\pos({W // 2},{SUB_Y})}}{c.replace(chr(10), chr(92) + "N")}')
             t0 = t1
     def said(s, word, default):
         hit = [t for t, c in SUBT.get(s, []) if word in c.replace(' ', '')]
@@ -207,6 +208,7 @@ Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
     # ---- 4) ภาพซ้อน (cards.py) · OV_EV = (png, เริ่ม, จบ)
     if CARD_STYLE == 'dream-card':     # ข้อความ/เลขบนการ์ดมาจากบท (Script/สคริปต์_<ฝัน>.md) ไม่ใช้ WARN/LUCK/PAIRS/SINGLES ด้านบน
         sys.path.insert(0, DREAM_CARD); import dreamcard  # noqa: E402
+        dreamcard.V_SCROLL = (86, 247, 549)   # คัมภีร์ ๔ ข้อ ราว y 247–538 กลางจอ (ผู้ใช้สั่ง 16 ธ.ค. เฉพาะตอนนี้: ตามกรอบเขียวในภาพตัวอย่าง)
         dc = dreamcard.video_layers(HERE, outdir=ovd)
         warn, luck, num, warn_i, luck_i = dc['warn'], dc['luck'], dc['num'], dc['warn_items'], dc['luck_items']
     else:
