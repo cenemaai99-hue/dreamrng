@@ -1,0 +1,18 @@
+# วินาที: 9
+# ภาพตั้งต้น: last:S06b
+FNML08_S06b2 SHOT S06b2. One continuous shot of a stylized 3D animated feature film, vertical 9:16.
+TARGET DURATION: 9 seconds including handles.
+Animate the supplied starting image. Use only this request's image and instructions.
+STYLE LOCK: keep the stylized 3D CG animation look of the starting image for the whole clip: soft rounded shapes, large expressive eyes, smooth stylized skin, sculpted hair. Never drift toward live-action, photographic or realistic rendering.
+One continuous take: no cuts, no transitions, no dissolves, no fades, no zoom-out or reframing.
+SCENE GEOGRAPHY: dream, the bridal room in dim candlelight with only a few candles left burning.
+VISIBLE CAST: exactly one person. Bua, a sweet young Siamese woman about 20, long black hair in a low bun with jasmine, natural light-tan skin, a gold-thread silk sabai, a lotus-pink pleated silk skirt, antique gold jewelry, a white cotton double-loop wedding headband, sitting alone on the daybed.
+CAMERA POSITION / VIEW DIRECTION: wide shot at eye level, locked-off. Every person stays small and complete in the LOWER half of the frame for the whole clip; the top half stays calm empty background (dark carved teak beams and dim warm shadow), reserved for an on-screen card.
+START STATE: continue exactly from the starting image.
+ACTION: Bua closes her eyes and takes a slow calming breath, then lays the headband carefully on the daybed beside her and folds her hands in her lap, calm and patient; candle flames flicker softly.
+END STATE: Bua calm and composed.
+CAMERA: locked-off.
+VISUAL CONTINUITY: Preserve the starting image's faces, hair, wardrobe, set geometry, lighting character and color treatment, with natural neutral skin tones. Every head stays fully inside the frame for the whole clip. Allow only the specified actions and camera movement. No unplanned cuts, added people or animals, identity swaps or prop teleportation. Family-friendly: no blood, no open-mouth close-up, never show inside the mouth. Mysterious and gentle, never scary: no ghost, no horror, the groom's face stays hidden and is never revealed, never a blank or distorted face, no cold blue or green light, no thick smoke.
+AUDIO MODE: no dialogue.
+No intelligible speech or speech-like lip-sync.
+AMBIENCE/SFX: quiet room tone, calm music.

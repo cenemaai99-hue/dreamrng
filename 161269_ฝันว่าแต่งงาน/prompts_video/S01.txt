@@ -1,0 +1,18 @@
+# วินาที: 7
+# ภาพตั้งต้น: S01
+FNML08_S01 SHOT S01. One continuous shot of a stylized 3D animated feature film, vertical 9:16.
+TARGET DURATION: 7 seconds including handles.
+Animate the supplied starting image. Use only this request's image and instructions.
+STYLE LOCK: keep the stylized 3D CG animation look of the starting image for the whole clip: soft rounded shapes, large expressive eyes, smooth stylized skin, sculpted hair. Never drift toward live-action, photographic or realistic rendering.
+One continuous take: no cuts, no transitions, no dissolves, no fades, no zoom-out or reframing.
+SCENE GEOGRAPHY: night inside an Ayutthaya teak Thai house, a white cotton mosquito net, a woven mat, a small clay oil lamp, blue moonlight through window slats
+VISIBLE CAST: exactly one person. Bua, a sweet young Siamese woman about 20, long black hair in a low bun, natural light-tan skin, a cream-white cotton sabai over the left shoulder, a leaf-green cotton pha nung, barefoot, lying asleep on her side under the net.
+CAMERA POSITION / VIEW DIRECTION: medium close-up, slightly above.
+START STATE: Bua asleep with a small dreamy smile.
+ACTION: In her sleep Bua smiles softly, then her eyebrows draw together a little as if wondering about something; the lamp flame flickers; the net stirs gently.
+END STATE: Bua still asleep, slightly puzzled.
+CAMERA: a very slow gentle push-in.
+VISUAL CONTINUITY: Preserve the starting image's faces, hair, wardrobe, set geometry, lighting character and color treatment, with natural neutral skin tones. Every head stays fully inside the frame for the whole clip. Allow only the specified actions and camera movement. No unplanned cuts, added people or animals, identity swaps or prop teleportation. Family-friendly: no blood, no open-mouth close-up, never show inside the mouth. Mysterious and gentle, never scary: no ghost, no horror, the groom's face stays hidden and is never revealed, never a blank or distorted face, no cold blue or green light, no thick smoke.
+AUDIO MODE: no dialogue.
+No intelligible speech or speech-like lip-sync.
+AMBIENCE/SFX: soft night crickets, a faint distant gong.

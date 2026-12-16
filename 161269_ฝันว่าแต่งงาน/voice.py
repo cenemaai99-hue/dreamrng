@@ -1,4 +1,4 @@
-"""ฝันเห็นงู 3D — อัดเสียงบรรยายของมุกทีละช็อตด้วย elevenlabs.py tts ของ VDE แล้ววัดความยาว
+"""ฝันนี้มีเลข — อัดเสียงบรรยายของผู้ฝันทีละช็อตด้วย elevenlabs.py tts ของ VDE แล้ววัดความยาว
 
 รันจาก Dream Content:
   python 161269_ฝันว่าแต่งงาน/voice.py                 # ทุกช็อตที่ยังไม่มีไฟล์เสียง
@@ -14,7 +14,7 @@ ROOT = VDE
 os.chdir(ROOT)
 EL = os.path.join(ROOT, '.claude', 'skills', 'vde-edit', 'scripts', 'elevenlabs.py')
 OUT = os.path.join(HERE, 'เสียง', 'บรรยาย')
-VOICE = 'มุก'   # voice_id hr5CY48qi7BaM76X9OQq (bible/voices_elevenlabs.json)
+VOICE = 'hr5CY48qi7BaM76X9OQq'   # มุก (หญิงสาว · ผู้ฝันแม่บัว)
 TRIES = 3      # ElevenLabs v3 บางครั้งตัดท้ายประโยค: ตรวจว่าท้ายไฟล์เงียบ ไม่งั้นอัดใหม่
 
 

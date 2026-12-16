@@ -1,0 +1,18 @@
+# วินาที: 6
+# ภาพตั้งต้น: S03
+FNML08_S03 SHOT S03. One continuous shot of a stylized 3D animated feature film, vertical 9:16.
+TARGET DURATION: 6 seconds including handles.
+Animate the supplied starting image. Use only this request's image and instructions.
+STYLE LOCK: keep the stylized 3D CG animation look of the starting image for the whole clip: soft rounded shapes, large expressive eyes, smooth stylized skin, sculpted hair. Never drift toward live-action, photographic or realistic rendering.
+One continuous take: no cuts, no transitions, no dissolves, no fades, no zoom-out or reframing.
+SCENE GEOGRAPHY: dream, the bridal room of an Ayutthaya teak Thai house at night: a silk-covered carved teak daybed, jasmine and marigold garlands, beeswax candles in brass holders, some candles going out.
+VISIBLE CAST: Bua, a sweet young Siamese woman about 20, long black hair in a low bun with jasmine, natural light-tan skin, a gold-thread silk sabai, a lotus-pink pleated silk skirt, antique gold jewelry, a white cotton double-loop wedding headband; the groom, a young Siamese man in a cream long-sleeved silk shirt and a dark silk chong kraben wearing the same white headband, whose face is never shown: he stays turned away from the camera or in shadow, seen from behind.
+CAMERA POSITION / VIEW DIRECTION: medium two-shot at eye level, Bua's face clearly lit.
+START STATE: the joining white thread just snapped, its two ends drifting apart.
+ACTION: The two loose ends of the snapped thread drift down slowly; one by one the candles in the background go out with thin wisps of smoke and the room grows darker step by step; Bua looks up at the broken thread, startled, holding her breath.
+END STATE: the room much darker, Bua startled.
+CAMERA: slow push-in toward Bua.
+VISUAL CONTINUITY: Preserve the starting image's faces, hair, wardrobe, set geometry, lighting character and color treatment, with natural neutral skin tones. Every head stays fully inside the frame for the whole clip. Allow only the specified actions and camera movement. No unplanned cuts, added people or animals, identity swaps or prop teleportation. Family-friendly: no blood, no open-mouth close-up, never show inside the mouth. Mysterious and gentle, never scary: no ghost, no horror, the groom's face stays hidden and is never revealed, never a blank or distorted face, no cold blue or green light, no thick smoke.
+AUDIO MODE: no dialogue.
+No intelligible speech or speech-like lip-sync.
+AMBIENCE/SFX: candles hissing out one by one, a low tension tone.
