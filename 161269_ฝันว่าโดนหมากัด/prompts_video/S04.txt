@@ -6,13 +6,13 @@ Animate the supplied starting image. Use only this request's image and instructi
 STYLE LOCK: keep the stylized 3D CG animation look of the starting image for the whole clip: soft rounded shapes, large expressive eyes, smooth stylized skin, sculpted hair. Never drift toward live-action, photographic or realistic rendering.
 One continuous take: no cuts, no transitions, no dissolves, no fades, no zoom-out or reframing.
 SCENE GEOGRAPHY: dream, a packed-earth lane beside a calm canal in an Ayutthaya riverside village at dusk, teak Thai houses on stilts with hanging clay lamps, small wooden boats at a landing under a purple dusk sky, spilled mangoes and a gold coin on the ground.
-VISIBLE CAST: Kaew (Kaew, a cheerful young Siamese man about 22, short black mahat-thai crop, natural tan-brown skin, a plain short-sleeved light-brown cotton shirt, an indigo-blue chong kraben, a green-and-white checked sash, barefoot) crouching; one big reddish-brown Thai dog with upright ears and a curled tail, kind amber eyes, family-animation style in mid-leap.
+VISIBLE CAST: Kaew (Kaew, a cheerful young Siamese man about 22, short black mahat-thai crop, natural tan-brown skin, a plain short-sleeved light-brown cotton shirt, an indigo-blue chong kraben, a green-and-white checked sash, barefoot) crouching by the coin; one big reddish-brown Thai dog with upright ears and a curled tail, kind amber eyes, family-animation style.
 CAMERA POSITION / VIEW DIRECTION: low medium-wide shot at knee height, side angle.
-START STATE: Kaew crouching and reaching for the coin, the dog in mid-leap still about two meters away.
-ACTION: Extreme dramatic slow motion, almost frozen: Kaew slowly turns his head toward the dog and his eyes go wide in shock while his hand hovers over the coin; the dog hangs in the air and drifts forward only a few centimeters during the whole clip, staying exactly where it is in the starting image, far from Kaew; the gap between the dog and Kaew never gets smaller; the dog never reaches, touches or overlaps Kaew.
-END STATE: the dog still in mid-air at the same distance as in the starting image, Kaew frozen in shock.
-CAMERA: slight slow push-in.
-VISUAL CONTINUITY: Preserve the starting image's faces, hair, wardrobe, set geometry, lighting character and color treatment, with natural neutral skin tones. Every head stays fully inside the frame for the whole clip. Allow only the specified actions and camera movement. No unplanned cuts, added people or animals, identity swaps or prop teleportation. Family-friendly: no blood, no open-mouth close-up, never show inside the mouth. Suspenseful but gentle, never scary: the dog never bites and never touches Kaew, no bared fangs, no snarling, no blood, no wound; the coin is plain with no writing.
+START STATE: Kaew crouching and reaching for the coin, the dog bounding toward him from behind.
+ACTION: In real time with no slow motion, the dog dashes the last few steps across the lane and lunges at Kaew's lower leg, catching his calf through the indigo chong kraben cloth in its mouth in a quick cartoon nip and tugging once; Kaew jolts, flinches and cries out silently with his eyes squeezed shut, one hand still near the coin. Comedic family-animation action, quick and clear.
+END STATE: the dog holding the cloth at Kaew's calf, Kaew wincing in shock.
+CAMERA: slight quick push-in.
+VISUAL CONTINUITY: Preserve the starting image's faces, hair, wardrobe, set geometry, lighting character and color treatment, with natural neutral skin tones. Every head stays fully inside the frame for the whole clip. Allow only the specified actions and camera movement. No unplanned cuts, added people or animals, identity swaps or prop teleportation. Family-friendly: no blood, no open-mouth close-up, never show inside the mouth. Family-friendly cartoon nip: no blood, no wound, no torn skin, no close-up of teeth or fangs, no gore, no lingering pain.
 AUDIO MODE: no dialogue.
 No intelligible speech or speech-like lip-sync.
-AMBIENCE/SFX: a single soft suspense sting.
+AMBIENCE/SFX: quick paw steps on dirt, a short growl, a single suspense sting.

@@ -23,6 +23,8 @@ MUSIC_DREAM, MUSIC_WARM = SFX('mystery_dark_ba64326f.mp3'), SFX('happy_uplifting
 STING, WHOOSH, SPARKLE = SFX('fs_suspense_sting_fs-506295.mp3'), SFX('whoosh_0453066f.mp3'), SFX('sparkle_mi829ba4f9.mp3')
 W, H, FPS = 720, 1280, 24
 PAD, VO_IN, HOLD = 0.45, 0.12, 4.0     # HOLD = การ์ดเลขค้างหลังเสียงจบ ให้คนแคปจอ
+COVER_LEN = 0.5   # เปิดคลิปด้วยภาพปก Edit/cover/cover_NN.png ล่าสุด แทนโลโก้ชื่อตอนบนช็อตหลับ (ผู้ใช้สั่ง 16 ธ.ค.)
+HOOK_CUT = 5.0    # ท่อนชื่อตอน (S01) ย้ายไปหลังฝันจบ (หลัง S05) ตัดเสียงที่ 5.0 วิ เหลือ "ฝันว่าโดนหมากัด… ปากเสียงในบ้าน หรือชนะศัตรู?" ไม่เอา "ฟังข้าเล่าก่อนขอรับ"
 
 # ---- ข้อความ
 DREAM = 'ฝันว่าโดนหมากัด'
@@ -114,7 +116,11 @@ def main():
     tmp, ovd = os.path.join(ED, '_tmp'), os.path.join(ED, 'overlay')
     os.makedirs(tmp, exist_ok=True); os.makedirs(ovd, exist_ok=True)
     nar = json.load(open(os.path.join(HERE, 'narration.json'), encoding='utf-8'))
-    vod = {s: dur(os.path.join(VO, s + '.mp3')) for s in nar}
+    vof = {s: os.path.join(VO, s + '.mp3') for s in nar}
+    vof['S01'] = os.path.join(tmp, 'S01_cut.mp3')
+    run(['ffmpeg', '-v', 'error', '-y', '-i', os.path.join(VO, 'S01.mp3'), '-t', f'{HOOK_CUT}', '-af', f'afade=t=out:st={HOOK_CUT - 0.2}:d=0.2', vof['S01']])
+    nar['S01'] = re.sub(r'\s*ฟังข้าเล่าก่อน\S*', '', nar['S01'])
+    vod = {s: dur(vof[s]) for s in nar}
 
     # ---- 1) ตารางช็อต
     segs = []
@@ -130,9 +136,11 @@ def main():
         segs.append({'shot': shot, 'file': f, 'len': round(need, 2), 'speed': speed, 'hold': round(max(need - run_len, 0), 2)})
     def still(shot, img, need):
         segs.append({'shot': shot, 'file': os.path.join(HERE, 'out', img), 'len': round(need, 2), 'speed': 1.0, 'still': 1})
-    add('S01', 'S01', vod['S01'] + VO_IN + 0.8)          # Hook: โลโก้ชื่อตอนค้างให้อ่านทัน
+    cov = sorted(f for f in os.listdir(os.path.join(ED, 'cover')) if re.fullmatch(r'cover_\d\d\.png', f))[-1]
+    segs.append({'shot': 'COVER', 'file': os.path.join(ED, 'cover', cov), 'len': COVER_LEN, 'speed': 1.0, 'still': 'plain'})
     for s in ['S02', 'S03', 'S04', 'S05']:
         add(s, s, vod[s] + VO_IN + PAD)
+    add('S01', 'S01', vod['S01'] + VO_IN + PAD)          # ชื่อตอน หลังฝันจบ (ภาพช็อตหลับ S01)
     def chain(shot, c1, c2, need):
         """ช่วงการ์ดยาว: คลิปแรกเต็มคลิป ต่อด้วยคลิปต่อเนื่องจากเฟรมท้าย (<c>2) ไม่ให้ภาพค้าง"""
         d1 = min(dur(take(c1)) - 0.05, need)
@@ -150,6 +158,8 @@ def main():
         out = os.path.join(tmp, f'{i:02d}.mp4')
         if g.get('still'):
             vf = f'scale={W}:{H},gblur=sigma=16,eq=brightness=-0.15:saturation=0.8,fps={FPS},format=yuv420p'
+            if g['still'] == 'plain':
+                vf = f'scale={W}:{H}:flags=lanczos,fps={FPS},format=yuv420p'
             run(['ffmpeg', '-v', 'error', '-y', '-loop', '1', '-i', g['file'], '-f', 'lavfi', '-i', 'anullsrc=r=48000:cl=stereo',
                  '-vf', vf, '-t', f'{g["len"]:.3f}', '-c:v', 'libx264', '-preset', 'veryfast', '-crf', '18',
                  '-c:a', 'aac', '-ar', '48000', '-ac', '2', '-shortest', out])
@@ -175,8 +185,6 @@ def main():
     #      ตำแหน่ง: ชิดบน MarginV 859 ขนาด 75 = บรรทัดแรกอยู่ราว 68–71% ของความสูงจอ บรรทัดที่ 2 ต่อลงด้านล่าง (ตามภาพตัวอย่างผู้ใช้ 16 ธ.ค.)
     E, SUBT = [], {}
     for s, text in nar.items():
-        if s == 'S01':
-            continue
         clean = re.sub(r'\[[a-zA-Z ,\-]+\]\s*', '', text).replace('...', '… ').replace('||', ' ').strip()
         cs, t0, d = chunks(clean), start[s] + VO_IN, vod[s]
         n = sum(len(c) for c in cs)
@@ -208,7 +216,7 @@ Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
     # ---- 4) ภาพซ้อน (cards.py) · OV_EV = (png, เริ่ม, จบ)
     if CARD_STYLE == 'dream-card':     # ข้อความ/เลขบนการ์ดมาจากบท (Script/สคริปต์_<ฝัน>.md) ไม่ใช้ WARN/LUCK/PAIRS/SINGLES ด้านบน
         sys.path.insert(0, DREAM_CARD); import dreamcard  # noqa: E402
-        dreamcard.V_SCROLL = (86, 247, 549)   # คัมภีร์ ๔ ข้อ ราว y 247–538 กลางจอ (ผู้ใช้สั่ง 16 ธ.ค. เฉพาะตอนนี้: ตามกรอบเขียวในภาพตัวอย่าง)
+        dreamcard.V_SCROLL = (40, 232, 640)   # คัมภีร์ ๔ ข้อ ขยายกว้าง 640 ราว y 232–571 กลางจอ (ผู้ใช้สั่ง 16 ธ.ค. เฉพาะตอนนี้: ตามกรอบเขียวในภาพตัวอย่าง)
         dc = dreamcard.video_layers(HERE, outdir=ovd)
         warn, luck, num, warn_i, luck_i = dc['warn'], dc['luck'], dc['num'], dc['warn_items'], dc['luck_items']
     else:
@@ -219,7 +227,7 @@ Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
     logo = sorted(f for f in os.listdir(os.path.join(ED, 'logo')) if re.fullmatch(r'title_\d\d\.png', f))[-1]
     hook_logo = cards.shot(f'<img src="{cards.u(os.path.join(ED, "logo", logo))}" style="position:absolute;left:30px;top:150px;width:660px">',
                            os.path.join(ovd, 'hook_logo.png'))
-    OV_EV = [(cards.shade(ovd), 0, end('S01')), (hook_logo, 0.15, end('S01'))]
+    OV_EV = []   # ไม่มีโลโก้ชื่อตอนแล้ว (ใช้ภาพปกเปิดคลิป)
     def card(sh, layers, items):
         c0, c1 = start[sh] + 0.3, end(sh) - 0.1
         OV_EV.append((layers[0], c0, c1))
@@ -241,7 +249,7 @@ Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
     # ---- 5) เสียง: พากย์ + เพลงสองช่วง (ducking) + SFX
     ins, flt, k, vo_l = ['-i', picture], [], 1, []
     for s in nar:
-        ins += ['-i', os.path.join(VO, s + '.mp3')]; ms = int((start[s] + VO_IN) * 1000)
+        ins += ['-i', vof[s]]; ms = int((start[s] + VO_IN) * 1000)
         flt.append(f'[{k}:a]aresample=48000,adelay={ms}|{ms},volume=1.6[v{k}]'); vo_l.append(f'[v{k}]'); k += 1
     flt.append(''.join(vo_l) + f'amix=inputs={len(vo_l)}:normalize=0,aformat=sample_fmts=fltp:sample_rates=48000:channel_layouts=stereo,asplit=2[vo][vo2]')
     split = start['S06w']
