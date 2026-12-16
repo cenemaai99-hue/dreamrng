@@ -22,6 +22,7 @@ SFX = lambda f: os.path.join(ROOT, 'sfx', f)
 MUSIC_DREAM, MUSIC_WARM = SFX('mystery_dark_ba64326f.mp3'), SFX('happy_uplifting_f35eae20.mp3')
 STING, WHOOSH, SPARKLE = SFX('fs_suspense_sting_fs-506295.mp3'), SFX('whoosh_0453066f.mp3'), SFX('sparkle_mi829ba4f9.mp3')
 W, H, FPS = 720, 1280, 24
+XF = 0.4   # วินาทีเฟดผสมรอยต่อคลิปต่อเนื่อง (chain)
 PAD, VO_IN, HOLD = 0.45, 0.12, 4.0     # HOLD = การ์ดเลขค้างหลังเสียงจบ ให้คนแคปจอ
 COVER_LEN = 0.5   # เปิดคลิปด้วยภาพปก Edit/cover/cover_NN.png ล่าสุด แทนโลโก้ชื่อตอนบนช็อตหลับ (ผู้ใช้สั่ง 16 ธ.ค.)
 HOOK_CUT = 5.0    # ท่อนชื่อตอน (S01) ย้ายไปหลังฝันจบ (หลัง S05) ตัดเสียงที่ 5.0 วิ เหลือ "ฝันว่าโดนหมากัด… ปากเสียงในบ้าน หรือชนะศัตรู?" ไม่เอา "ฟังข้าเล่าก่อนขอรับ"
@@ -146,10 +147,11 @@ def main():
         d1 = min(dur(take(c1)) - 0.05, need)
         add(shot, c1, d1)
         if need - d1 > 0.1:
-            addh(shot, c2, need - d1, slow=0.85)
+            addh(shot, c2, need - d1 + XF, slow=0.85)
+            segs[-1]['xf'] = XF   # เฟดผสมรอยต่อ: เฟรมแรกของคลิปต่อสี/รายละเอียดไม่ตรงเฟรมท้ายคลิปแรก ตัดชนแล้วเห็นภาพกระโดด (ผู้ใช้บอกกระตุก 16 ธ.ค.)
     chain('S06w', 'S06b', 'S06b2', vod['S06w'] + VO_IN + PAD)   # การ์ด ระวัง ๔ เรื่อง
     chain('S06L', 'S06c', 'S06c2', vod['S06L'] + VO_IN + PAD)   # การ์ด โชคลาภ ๔ เรื่อง
-    still('S07', 'S06c.png', vod['S07'] + VO_IN + HOLD)   # ฉากหลังการ์ดเลข: เบลอ มืด
+    still('S07', 'S06c.png', vod['S07'] + VO_IN + HOLD)   # ฉากหลังการ์ดเลข: ภาพนิ่ง เบลอ มืด (ผู้ใช้สั่ง 16 ธ.ค.: ไม่ต้องเคลื่อนไหว)
     add('S08', 'S08', max(vod['S08'] + VO_IN + 0.9, 5.0))
 
     # ---- 2) ตัดทุกช่วงให้รูปแบบเดียวกัน
@@ -170,8 +172,16 @@ def main():
                 vf += f',tpad=stop_mode=clone:stop_duration={g["hold"] + 0.2:.2f}'; af += ',apad'
             run(['ffmpeg', '-v', 'error', '-y', '-i', g['file'], '-vf', vf, '-af', af, '-t', f'{g["len"]:.3f}',
                  '-c:v', 'libx264', '-preset', 'veryfast', '-crf', '18', '-c:a', 'aac', '-ar', '48000', '-ac', '2', out])
+        if g.get('xf'):
+            prev = parts.pop(); lp = dur(prev); t -= lp
+            mix = os.path.join(tmp, f'{i:02d}x.mp4')
+            run(['ffmpeg', '-v', 'error', '-y', '-i', prev, '-i', out, '-filter_complex',
+                 f'[0:v][1:v]xfade=transition=fade:duration={g["xf"]}:offset={lp - g["xf"]:.3f},format=yuv420p[v];[0:a][1:a]acrossfade=d={g["xf"]}[a]',
+                 '-map', '[v]', '-map', '[a]', '-c:v', 'libx264', '-preset', 'veryfast', '-crf', '18', '-c:a', 'aac', '-ar', '48000', '-ac', '2', mix])
+            g['start'] = t + lp - g['xf']; out = mix
+        else:
+            g['start'] = t
         start.setdefault(g['shot'], t)
-        g['start'] = t
         t += dur(out)
         parts.append(out)
     total = t
@@ -216,7 +226,7 @@ Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
     # ---- 4) ภาพซ้อน (cards.py) · OV_EV = (png, เริ่ม, จบ)
     if CARD_STYLE == 'dream-card':     # ข้อความ/เลขบนการ์ดมาจากบท (Script/สคริปต์_<ฝัน>.md) ไม่ใช้ WARN/LUCK/PAIRS/SINGLES ด้านบน
         sys.path.insert(0, DREAM_CARD); import dreamcard  # noqa: E402
-        dreamcard.V_SCROLL = (40, 232, 640)   # คัมภีร์ ๔ ข้อ ขยายกว้าง 640 ราว y 232–571 กลางจอ (ผู้ใช้สั่ง 16 ธ.ค. เฉพาะตอนนี้: ตามกรอบเขียวในภาพตัวอย่าง)
+        dreamcard.V_SCROLL = (20, 162, 680)   # คัมภีร์ ๔ ข้อ ขยายกว้าง 680 ราว y 162–522 (กรอบเขียวรอบ 2) กลางจอ (ผู้ใช้สั่ง 16 ธ.ค. เฉพาะตอนนี้: ตามกรอบเขียวในภาพตัวอย่าง)
         dc = dreamcard.video_layers(HERE, outdir=ovd)
         warn, luck, num, warn_i, luck_i = dc['warn'], dc['luck'], dc['num'], dc['warn_items'], dc['luck_items']
     else:
