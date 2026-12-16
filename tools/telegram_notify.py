@@ -49,6 +49,40 @@ def api(tok, method, data=None, files=None):
         sys.exit(f'! Telegram {method} ล้มเหลว HTTP {e.code}: {e.read().decode(errors="replace")[:300]}')
 
 
+def video_meta(video):
+    """กว้าง สูง ความยาว + ภาพปก 9:16 ให้ Telegram แสดงคลิปแนวตั้งเต็มกรอบ (ไม่ส่งค่าพวกนี้ = Telegram ครอปพรีวิวเป็นสี่เหลี่ยม)"""
+    meta = {}
+    try:
+        r = subprocess.run(['ffprobe', '-v', 'error', '-select_streams', 'v:0', '-show_entries',
+                            'stream=width,height:format=duration', '-of', 'json', video], capture_output=True, text=True)
+        j = json.loads(r.stdout)
+        st = j['streams'][0]
+        meta = {'width': st['width'], 'height': st['height'], 'duration': int(float(j['format']['duration']) + 0.5)}
+        thumb = os.path.splitext(video)[0] + '_thumb.jpg'
+        subprocess.run(['ffmpeg', '-v', 'error', '-y', '-ss', '1.5', '-i', video, '-frames:v', '1',
+                        '-vf', 'scale=180:320', '-q:v', '4', thumb], capture_output=True)
+        if os.path.exists(thumb):
+            meta['_thumb'], meta['_thumbpath'] = True, thumb
+    except Exception:
+        pass
+    return meta
+
+
+def tg_copy(video, limit_mb=15):
+    """ไฟล์สำหรับส่ง Telegram เท่านั้น: ถ้าใหญ่เกิน limit_mb บีบเป็นสำเนาเล็ก (~1 Mbps) ใน temp · ต้นฉบับไม่ถูกแตะ
+    (ผู้ใช้สั่ง 16 ธ.ค. เพราะอัปโหลด 30–45 MB ช้ามาก) · บีบไม่ได้ = ส่งต้นฉบับ"""
+    if os.path.getsize(video) <= limit_mb * 1024 * 1024:
+        return video
+    import tempfile
+    out = os.path.join(tempfile.gettempdir(), 'tg_' + uuid.uuid4().hex[:8] + '_' + os.path.basename(video))
+    r = subprocess.run(['ffmpeg', '-v', 'error', '-y', '-i', video, '-c:v', 'libx264', '-preset', 'veryfast',
+                        '-crf', '26', '-maxrate', '1100k', '-bufsize', '2200k', '-pix_fmt', 'yuv420p',
+                        '-c:a', 'aac', '-b:a', '96k', '-movflags', '+faststart', out], capture_output=True)
+    if r.returncode or not os.path.exists(out) or os.path.getsize(out) >= os.path.getsize(video):
+        return video
+    return out
+
+
 SUBS_FILE = os.path.join(SEC, 'telegram_subscribers.json')
 
 
@@ -92,6 +126,8 @@ def send(text, file=None, photo=None, video=None, buttons=None, private_only=Fal
     ok, bad = [], []
     markup = json.dumps({'inline_keyboard': [[{'text': t, 'callback_data': d} for t, d in row] for row in buttons]},
                         ensure_ascii=False) if buttons else None
+    send_video = tg_copy(video) if video else None
+    video_id = None   # อัปโหลดครั้งแรกแล้วใช้ file_id ส่งต่อคนอื่น ไม่อัปโหลดซ้ำ
     for cid, name in subscribers(tok).items():
         if private_only and cid.startswith('-'):
             continue
@@ -105,8 +141,16 @@ def send(text, file=None, photo=None, video=None, buttons=None, private_only=Fal
             else:
                 api(tok, 'sendMessage', {**dest, 'text': text[:4000], **mk})
             if video:
-                if os.path.getsize(video) < 49 * 1024 * 1024:   # bot ส่งได้ไม่เกิน 50 MB
-                    api(tok, 'sendVideo', {**dest, 'supports_streaming': 'true'}, {'video': video})
+                if video_id:
+                    api(tok, 'sendVideo', {**dest, 'video': video_id, 'supports_streaming': True})
+                elif os.path.getsize(send_video) < 49 * 1024 * 1024:   # bot ส่งได้ไม่เกิน 50 MB
+                    meta, files = video_meta(send_video), {'video': send_video}
+                    if meta.pop('_thumb', None):
+                        files['thumbnail'] = meta['_thumbpath'] if '_thumbpath' in meta else None
+                    meta.pop('_thumbpath', None)
+                    files = {k: v for k, v in files.items() if v}
+                    r = api(tok, 'sendVideo', {**dest, 'supports_streaming': 'true', **meta}, files)
+                    video_id = ((r or {}).get('result') or {}).get('video', {}).get('file_id')
                 else:
                     api(tok, 'sendMessage', {**dest, 'text': f'! วิดีโอใหญ่เกิน 50 MB ส่งทาง bot ไม่ได้: {video}'})
             if file:
@@ -114,6 +158,12 @@ def send(text, file=None, photo=None, video=None, buttons=None, private_only=Fal
             ok.append(name or cid)
         except SystemExit as e:   # คนที่บล็อกบอท ไม่ให้ทำให้คนอื่นไม่ได้รับ
             bad.append(f'{name or cid} ({str(e)[:80]})')
+    if send_video and send_video != video:   # ลบสำเนาบีบใน temp
+        for p in (send_video, os.path.splitext(send_video)[0] + '_thumb.jpg'):
+            try:
+                os.remove(p)
+            except OSError:
+                pass
     print(f'✓ ส่ง Telegram ถึง {len(ok)} ที่: ' + ', '.join(ok))
     if bad:
         print('! ส่งไม่ถึง: ' + '; '.join(bad))
