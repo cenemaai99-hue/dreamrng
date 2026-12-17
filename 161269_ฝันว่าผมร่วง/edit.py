@@ -21,7 +21,7 @@ OV, VO, ED = os.path.join(HERE, 'out_video'), os.path.join(HERE, 'เสีย�
 SFX = lambda f: os.path.join(ROOT, 'sfx', f)
 # เพลงคลอไทย Atlas • Thailand (Vadim_Makes_Sound · Pixabay 562340 · ระนาด ขิม ฆ้อง ขลุ่ย) ทั้งคลิป (ผู้ใช้เลือก 17 ธ.ค.) · เดิม mystery_dark + happy_uplifting
 MUSIC_DREAM = MUSIC_WARM = os.path.join(HERE, 'เสียง', 'เพลง', 'atlas_thailand_562340.mp3')
-UNROLL_SFX = SFX('paper_rustle_d23cdeef.mp3')   # เสียงกระดาษคลี่ตอนคัมภีร์/การ์ดเลขเลื่อนลง (ผู้ใช้สั่ง 17 ธ.ค.)
+UNROLL_SFX, UNROLL_SS, UNROLL_VOL = SFX('paper_rustle_0199bc54.mp3'), 1.55, 5.0   # ใช้ช่วงที่กระดาษดังต่อเนื่อง (ไฟล์เงียบช่วงต้น) เร่งเสียง ~+11 dB · d23cdeef เดิมเงียบ 1 วิแรก ผู้ใช้ไม่ได้ยิน   # เสียงกระดาษคลี่ตอนคัมภีร์/การ์ดเลขเลื่อนลง (ผู้ใช้สั่ง 17 ธ.ค.)
 UNROLL_AT = []
 STING, WHOOSH, SPARKLE = SFX('fs_suspense_sting_fs-506295.mp3'), SFX('whoosh_0453066f.mp3'), SFX('sparkle_mi829ba4f9.mp3')
 W, H, FPS = 720, 1280, 24
@@ -411,7 +411,7 @@ Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
             flt.append(f'[{k}:a]aresample=48000,adelay={ms}|{ms},volume={vol}[x{k}]'); sx.append(f'[x{k}]'); k += 1
     for at in UNROLL_AT if os.path.exists(UNROLL_SFX) else []:   # กระดาษคลี่ยาวเท่าคัมภีร์คลี่ แล้วเฟดออก
         ins += ['-i', UNROLL_SFX]; ms = int(max(at - 0.05, 0) * 1000)
-        flt.append(f'[{k}:a]aresample=48000,atrim=0:{UNROLL + 0.35:.2f},afade=t=out:st={UNROLL - 0.1:.2f}:d=0.45,adelay={ms}|{ms},volume=0.7[x{k}]'); sx.append(f'[x{k}]'); k += 1
+        flt.append(f'[{k}:a]aresample=48000,atrim={UNROLL_SS}:{UNROLL_SS + UNROLL + 0.35:.2f},asetpts=PTS-STARTPTS,afade=t=in:d=0.05,afade=t=out:st={UNROLL - 0.1:.2f}:d=0.45,adelay={ms}|{ms},volume={UNROLL_VOL}[x{k}]'); sx.append(f'[x{k}]'); k += 1
     flt.append('[m1][m2]amix=inputs=2:normalize=0,aformat=sample_fmts=fltp:sample_rates=48000:channel_layouts=stereo[mus]')
     flt.append('[mus][vo]sidechaincompress=threshold=0.04:ratio=6:attack=20:release=350[musd]')
     flt.append('[0:a]aformat=sample_fmts=fltp:sample_rates=48000:channel_layouts=stereo[amb0]')
