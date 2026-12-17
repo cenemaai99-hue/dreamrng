@@ -192,11 +192,19 @@ _SC = SCROLL_FRAME[2] / 1462
 UNROLL, ROD_TOP, ROD_BOT = 0.9, round(SCROLL_FRAME[1] + 130 * _SC), round(SCROLL_FRAME[1] + (SCROLL_H - 117) * _SC)   # คัมภีร์คลี่ลงมา (วิ) · แถวล่างของไม้ม้วนบน / แถวบนของไม้ม้วนล่าง บนเฟรม (ผู้ใช้สั่ง 16 ธ.ค.)
 
 
-def unroll(base_png, out):
-    """ภาพเคลื่อนไหวคัมภีร์คลี่: ไม้ม้วนบนอยู่กับที่ ไม้ม้วนล่างเลื่อนลง เผยกระดาษ (และหัวข้อ) จากบนลงล่าง · .mov มีช่องใส"""
+NUM_ROD_TOP, NUM_ROD_BOT, NUM_PAPER_X = 280, 1018, (125, 580)   # การ์ดเลข S07: แถวล่างไม้ม้วนบน / แถวบนไม้ม้วนล่าง / ช่วง x ของกระดาษ (พู่ที่ห้อยข้างนอกช่วงนี้แสดงตลอด) · คลี่ลงมาเหมือนคัมภีร์ ๔ ข้อ (ผู้ใช้สั่ง 17 ธ.ค.)
+
+
+def unroll(base_png, out, rod_top=None, rod_bot=None, keep_x=None):
+    """ภาพเคลื่อนไหวคัมภีร์คลี่: ไม้ม้วนบนอยู่กับที่ ไม้ม้วนล่างเลื่อนลง เผยกระดาษ (และหัวข้อ) จากบนลงล่าง · .mov มีช่องใส
+    keep_x = (x0, x1) ช่วงกระดาษ: ของที่อยู่นอกช่วงนี้เหนือไม้ม้วนล่าง (พู่ห้อยจากไม้ม้วนบน) แสดงเต็มตั้งแต่แรก"""
     import numpy as np
     from PIL import Image
+    ROD_TOP = rod_top or globals()['ROD_TOP']; ROD_BOT = rod_bot or globals()['ROD_BOT']
     b = np.asarray(Image.open(base_png).convert('RGBA')); bot = b[ROD_BOT:]
+    side = None
+    if keep_x:
+        side = b[:ROD_BOT].copy(); side[:, keep_x[0]:keep_x[1]] = 0
     d = os.path.join(os.path.dirname(out), os.path.basename(out) + '_f'); os.makedirs(d, exist_ok=True)
     n = round(UNROLL * FPS)
     for i in range(n):
@@ -204,6 +212,8 @@ def unroll(base_png, out):
         h = round(e * (ROD_BOT - ROD_TOP))
         f = np.zeros_like(b); f[:ROD_TOP + h] = b[:ROD_TOP + h]
         y = ROD_TOP + h; f[y:y + len(bot)] = np.maximum(f[y:y + len(bot)] * (bot[..., 3:] == 0), bot[:b.shape[0] - y])
+        if side is not None:
+            f[:ROD_BOT] = np.where(f[:ROD_BOT, :, 3:] > 0, f[:ROD_BOT], side)
         Image.fromarray(f).save(os.path.join(d, f'{i:03d}.png'))
     run(['ffmpeg', '-v', 'error', '-y', '-framerate', str(FPS), '-i', os.path.join(d, '%03d.png'), '-c:v', 'png', out])
     return out
@@ -370,7 +380,9 @@ Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
     card('S06w', warn, warn_i)
     card('S06L', luck, luck_i)
     a, b = start['S07'] + 0.2, end('S07')
-    OV_EV += [(num['base'], a, b), (num['pairs'], a + 0.5, b), (num['singles'], a + 1.1, b),
+    OV_EV.append((unroll(num['base'], os.path.join(tmp, 'S07_unroll.mov'), NUM_ROD_TOP, NUM_ROD_BOT, NUM_PAPER_X), a, a + UNROLL + 0.05))
+    a += UNROLL                                  # การ์ดเลขคลี่ลงมาก่อน แล้วเลขขึ้น (ผู้ใช้สั่ง 17 ธ.ค.)
+    OV_EV += [(num['base'], a, b, 0), (num['pairs'], a + 0.4, b), (num['singles'], a + 1.0, b),
               (cards.note(ovd), start['S07'], total)]
     # โลโก้ลูกค้าเจนลงป้ายในภาพ S08 แล้ว ไม่แปะ sign_logo ทับ (ผู้ใช้สั่ง 15 ธ.ค.) · S08 ไม่มีข้อความ "ลิงก์ใต้คอมเมนต์ / ใครฝันแบบไหน ไปถามในเว็บ" บนจอ (ผู้ใช้สั่งลบ 16 ธ.ค.)
 
