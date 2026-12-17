@@ -1,0 +1,18 @@
+# วินาที: 8
+# ภาพตั้งต้น: S03
+FNML10_S03 SHOT S03. One continuous shot of a stylized 3D animated feature film, vertical 9:16.
+TARGET DURATION: 8 seconds including handles.
+Animate the supplied starting image. Use only this request's image and instructions.
+STYLE LOCK: keep the stylized 3D CG animation look of the starting image for the whole clip: soft rounded shapes, large expressive eyes, smooth stylized skin, sculpted hair. Never drift toward live-action, photographic or realistic rendering.
+One continuous take: no cuts, no transitions, no dissolves, no fades, no zoom-out or reframing.
+SCENE GEOGRAPHY: dream, early dawn with soft pale mist on the water at an old Ayutthaya wooden river landing: a weathered teak pier with steps down to a wide calm river, a small teak landing pavilion with a carved gold gable, a huge old bodhi tree on dry grassy ground back from the water, tall reeds along the bank, a white chedi faintly on the far bank; under the huge bodhi tree, a round woven bamboo basket lined with white cloth on the dry grass between the roots
+VISIBLE CAST: Champi, a beautiful young Siamese wife about 24, large sparkling dark-brown eyes, rosy cheeks, glossy black hair in a neat high bun with a gold hairpin and a pale-orange champak flower above her left ear, wearing a glittering powder sky-blue silk sabai embroidered with silver and gold over her left shoulder, a pearl-silver gold-patterned pha nung skirt, a gold belt with a blue-sapphire buckle, a gold collar necklace with blue gems, gold armlets, bangles and long gold earrings, kneeling; a chubby, healthy, rosy-cheeked baby about six months old with a little tuft of black hair, swaddled snugly in soft plain white cotton cloth, a tiny thin gold anklet with one tiny gold bell on one little foot
+CAMERA POSITION / VIEW DIRECTION: medium shot at eye level, locked-off, Champi kneeling framed from the waist up.
+START STATE: Champi lifting the baby out of the basket into her arms.
+ACTION: Champi gently gathers the baby close to her chest and rocks it softly; the baby laughs and pats her cheek with one chubby hand, the tiny gold bell on its anklet glinting; Champi laughs through happy tears and touches her forehead to the baby's. BABY LOCK: one single baby, always the same baby, held securely against her chest with both arms the whole clip; the baby never slips, never floats, never duplicates, and stays far from the edge of the pier. Gentle, magical, family-friendly mood, never scary: the baby is happy, safe and well, always held securely or lying on dry ground far from the water; no crying, no danger, no nudity.
+END STATE: Champi cradling the laughing baby under the bodhi tree.
+CAMERA: locked-off, no zoom.
+VISUAL CONTINUITY: Preserve the starting image's faces, hair, wardrobe, set geometry, lighting character and color treatment, with natural neutral skin tones. Every head stays fully inside the frame for the whole clip. Allow only the specified actions and camera movement. No unplanned cuts, added people or animals, identity swaps or prop teleportation. Family-friendly: no blood, no open-mouth close-up, never show inside the mouth. Gentle, magical, family-friendly mood, never scary: the baby is happy, safe and well, always held securely or lying on dry ground far from the water; no crying, no danger, no nudity.
+AUDIO MODE: no dialogue.
+No intelligible speech or speech-like lip-sync.
+AMBIENCE/SFX: a baby laughing softly, morning birds.

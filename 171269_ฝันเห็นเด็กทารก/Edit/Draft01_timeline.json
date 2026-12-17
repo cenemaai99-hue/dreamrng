@@ -1,0 +1,107 @@
+{
+ "segments": [
+  {
+   "shot": "COVER",
+   "file": "/Users/ypproduction/Desktop/ทำนายฝัน/171269_ฝันเห็นเด็กทารก/Edit/cover/cover_01.png",
+   "len": 0.5,
+   "speed": 1.0,
+   "still": "plain",
+   "start": 0.0
+  },
+  {
+   "shot": "S02",
+   "file": "/Users/ypproduction/Desktop/ทำนายฝัน/171269_ฝันเห็นเด็กทารก/out_video/S02_T01.mp4",
+   "len": 6.37,
+   "speed": 1.0,
+   "start": 0.5
+  },
+  {
+   "shot": "S03",
+   "file": "/Users/ypproduction/Desktop/ทำนายฝัน/171269_ฝันเห็นเด็กทารก/out_video/S03_T01.mp4",
+   "len": 7.97,
+   "speed": 1.0,
+   "start": 6.875
+  },
+  {
+   "shot": "S04",
+   "file": "/Users/ypproduction/Desktop/ทำนายฝัน/171269_ฝันเห็นเด็กทารก/out_video/S04_T01.mp4",
+   "len": 7.82,
+   "speed": 1.0,
+   "start": 14.844999999999999
+  },
+  {
+   "shot": "S05",
+   "file": "/Users/ypproduction/Desktop/ทำนายฝัน/171269_ฝันเห็นเด็กทารก/out_video/S05_T01.mp4",
+   "len": 6.87,
+   "speed": 1.0,
+   "start": 22.678333
+  },
+  {
+   "shot": "S01",
+   "file": "/Users/ypproduction/Desktop/ทำนายฝัน/171269_ฝันเห็นเด็กทารก/out_video/S01_T01.mp4",
+   "len": 4.87,
+   "speed": 1.0,
+   "start": 29.553333
+  },
+  {
+   "shot": "S06w",
+   "file": "/Users/ypproduction/Desktop/ทำนายฝัน/171269_ฝันเห็นเด็กทารก/out_video/S06b_T01.mp4",
+   "len": 7.99,
+   "speed": 1.0,
+   "start": 34.428332999999995
+  },
+  {
+   "shot": "S06w",
+   "file": "/Users/ypproduction/Desktop/ทำนายฝัน/171269_ฝันเห็นเด็กทารก/out_video/S06b2_T01.mp4",
+   "len": 6.25,
+   "speed": 1.0,
+   "hold": 0.0,
+   "xf": 0.4,
+   "start": 42.028332999999996
+  },
+  {
+   "shot": "S06L",
+   "file": "/Users/ypproduction/Desktop/ทำนายฝัน/171269_ฝันเห็นเด็กทารก/out_video/S06c_T02.mp4",
+   "len": 6.99,
+   "speed": 1.0,
+   "start": 48.303332999999995
+  },
+  {
+   "shot": "S06L",
+   "file": "/Users/ypproduction/Desktop/ทำนายฝัน/171269_ฝันเห็นเด็กทารก/out_video/S06c2_T01.mp4",
+   "len": 6.27,
+   "speed": 1.0,
+   "hold": 0.0,
+   "xf": 0.4,
+   "start": 54.903332999999996
+  },
+  {
+   "shot": "S07",
+   "file": "/Users/ypproduction/Desktop/ทำนายฝัน/171269_ฝันเห็นเด็กทารก/out_video/S06c2_T01.mp4",
+   "len": 16.94,
+   "speed": 1.0,
+   "still": "loop",
+   "start": 61.178332999999995
+  },
+  {
+   "shot": "S08",
+   "file": "/Users/ypproduction/Desktop/ทำนายฝัน/171269_ฝันเห็นเด็กทารก/out_video/S08_T01.mp4",
+   "len": 5.67,
+   "speed": 0.8803645502645502,
+   "start": 78.13666599999999
+  }
+ ],
+ "start": {
+  "COVER": 0.0,
+  "S02": 0.5,
+  "S03": 6.875,
+  "S04": 14.844999999999999,
+  "S05": 22.678333,
+  "S01": 29.553333,
+  "S06w": 34.428332999999995,
+  "S06L": 48.303332999999995,
+  "S07": 61.178332999999995,
+  "S08": 78.13666599999999
+ },
+ "total": 83.81
+}
