@@ -1,0 +1,18 @@
+# วินาที: 8
+# ภาพตั้งต้น: S04
+FNML09_S04 SHOT S04. One continuous shot of a stylized 3D animated feature film, vertical 9:16.
+TARGET DURATION: 8 seconds including handles.
+Animate the supplied starting image. Use only this request's image and instructions.
+STYLE LOCK: keep the stylized 3D CG animation look of the starting image for the whole clip: soft rounded shapes, large expressive eyes, smooth stylized skin, sculpted hair. Never drift toward live-action, photographic or realistic rendering.
+One continuous take: no cuts, no transitions, no dissolves, no fades, no zoom-out or reframing.
+SCENE GEOGRAPHY: morning at the royal boat landing pavilion in front of the Ayutthaya palace, a red-and-gold tiered roof, white brick steps going down into the water, a white palace wall and golden spires behind
+VISIBLE CAST: Perm, a kind, slightly plump Siamese man about 45, a thin mustache, thick glossy black hair with a few silver strands at the temples, natural tan-brown skin, a soft light-gray long-sleeved cotton shirt, a dark brown chong kraben, a red-and-white checked sash, barefoot, an indigo-blue cloth wrapped neatly around his head, kneeling on the steps; Phraya Khlang, a dignified Ayutthaya noble minister about 60, short white hair, a white mustache, kind eyes, a tall white conical lomphok hat, a navy silk shirt under a sheer white gauze long coat, a dark red gold-patterned chong kraben, barefoot, seated on a low carved teak dais in the pavilion
+CAMERA POSITION / VIEW DIRECTION: medium-wide shot at eye level from the side, locked-off static camera.
+START STATE: Perm bowing low, the headcloth lying on the step beside him, Phraya Khlang staring at his head.
+ACTION: In real time, Perm, still bowing with his palms together, slowly realizes the headcloth has slipped off; his eyes go wide and he freezes; Phraya Khlang raises his eyebrows high, leans forward and stares at the top of Perm's head, slowly opening his mouth as if about to speak; the clip ends just before he speaks.
+END STATE: Phraya Khlang leaning forward about to speak, Perm frozen mid-bow.
+CAMERA: a very slow push-in.
+VISUAL CONTINUITY: Preserve the starting image's faces, hair, wardrobe, set geometry, lighting character and color treatment, with natural neutral skin tones. Every head stays fully inside the frame for the whole clip. Allow only the specified actions and camera movement. No unplanned cuts, added people or animals, identity swaps or prop teleportation. Family-friendly: no blood, no open-mouth close-up, never show inside the mouth. Lighthearted family-film mood, never scary or gross: his head always stays full of thick black hair, never bald, no bald patches, no scalp wounds, no blood.
+AUDIO MODE: no dialogue.
+No intelligible speech or speech-like lip-sync.
+AMBIENCE/SFX: a soft tense sting (no whoosh), a distant palace drum.

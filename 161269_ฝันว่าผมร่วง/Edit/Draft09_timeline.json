@@ -1,0 +1,107 @@
+{
+ "segments": [
+  {
+   "shot": "COVER",
+   "file": "/Users/ypproduction/Desktop/ทำนายฝัน/161269_ฝันว่าผมร่วง/Edit/cover/cover_01.png",
+   "len": 0.5,
+   "speed": 1.0,
+   "still": "plain",
+   "start": 0.0
+  },
+  {
+   "shot": "S02",
+   "file": "/Users/ypproduction/Desktop/ทำนายฝัน/161269_ฝันว่าผมร่วง/out_video/S02_T01.mp4",
+   "len": 7.27,
+   "speed": 0.961714855570839,
+   "start": 0.5
+  },
+  {
+   "shot": "S03",
+   "file": "/Users/ypproduction/Desktop/ทำนายฝัน/161269_ฝันว่าผมร่วง/out_video/S03_T01.mp4",
+   "len": 7.07,
+   "speed": 0.9889203677510608,
+   "start": 7.77
+  },
+  {
+   "shot": "S04",
+   "file": "/Users/ypproduction/Desktop/ทำนายฝัน/161269_ฝันว่าผมร่วง/out_video/S04_T01.mp4",
+   "len": 7.22,
+   "speed": 0.9683749307479225,
+   "start": 14.853333
+  },
+  {
+   "shot": "S05",
+   "file": "/Users/ypproduction/Desktop/ทำนายฝัน/161269_ฝันว่าผมร่วง/out_video/S05_T01.mp4",
+   "len": 7.27,
+   "speed": 0.961714855570839,
+   "start": 22.073332999999998
+  },
+  {
+   "shot": "S01",
+   "file": "/Users/ypproduction/Desktop/ทำนายฝัน/161269_ฝันว่าผมร่วง/out_video/S01_T01.mp4",
+   "len": 4.82,
+   "speed": 1.0,
+   "start": 29.343332999999998
+  },
+  {
+   "shot": "S06w",
+   "file": "/Users/ypproduction/Desktop/ทำนายฝัน/161269_ฝันว่าผมร่วง/out_video/S06b_T01.mp4",
+   "len": 7.99,
+   "speed": 1.0,
+   "start": 34.176666
+  },
+  {
+   "shot": "S06w",
+   "file": "/Users/ypproduction/Desktop/ทำนายฝัน/161269_ฝันว่าผมร่วง/out_video/S06b2_T01.mp4",
+   "len": 6.67,
+   "speed": 1.0,
+   "hold": 0.0,
+   "xf": 0.4,
+   "start": 41.776666
+  },
+  {
+   "shot": "S06L",
+   "file": "/Users/ypproduction/Desktop/ทำนายฝัน/161269_ฝันว่าผมร่วง/out_video/S06c_T01.mp4",
+   "len": 6.99,
+   "speed": 1.0,
+   "start": 48.468333
+  },
+  {
+   "shot": "S06L",
+   "file": "/Users/ypproduction/Desktop/ทำนายฝัน/161269_ฝันว่าผมร่วง/out_video/S06c2_T01.mp4",
+   "len": 6.08,
+   "speed": 1.0,
+   "hold": 0.0,
+   "xf": 0.4,
+   "start": 55.068333
+  },
+  {
+   "shot": "S07",
+   "file": "/Users/ypproduction/Desktop/ทำนายฝัน/161269_ฝันว่าผมร่วง/out_video/S06c2_T01.mp4",
+   "len": 15.17,
+   "speed": 1.0,
+   "still": "loop",
+   "start": 61.176666
+  },
+  {
+   "shot": "S08",
+   "file": "/Users/ypproduction/Desktop/ทำนายฝัน/161269_ฝันว่าผมร่วง/out_video/S08_T01.mp4",
+   "len": 5.52,
+   "speed": 0.9042875,
+   "start": 76.384999
+  }
+ ],
+ "start": {
+  "COVER": 0.0,
+  "S02": 0.5,
+  "S03": 7.77,
+  "S04": 14.853333,
+  "S05": 22.073332999999998,
+  "S01": 29.343332999999998,
+  "S06w": 34.176666,
+  "S06L": 48.468333,
+  "S07": 61.176666,
+  "S08": 76.384999
+ },
+ "total": 81.9
+}

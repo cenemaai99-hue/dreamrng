@@ -1,0 +1,18 @@
+# วินาที: 6
+# ภาพตั้งต้น: S02
+FNML09_S02 SHOT S02. One continuous shot of a stylized 3D animated feature film, vertical 9:16.
+TARGET DURATION: 6 seconds including handles.
+Animate the supplied starting image. Use only this request's image and instructions.
+STYLE LOCK: keep the stylized 3D CG animation look of the starting image for the whole clip: soft rounded shapes, large expressive eyes, smooth stylized skin, sculpted hair. Never drift toward live-action, photographic or realistic rendering.
+One continuous take: no cuts, no transitions, no dissolves, no fades, no zoom-out or reframing.
+SCENE GEOGRAPHY: dream, early dawn on the wide calm river-canal leading to the Ayutthaya royal palace, soft mist on the water, a pale gold sky, the red-and-gold palace landing pavilion and golden spires in the distance
+VISIBLE CAST: Perm, a kind, slightly plump Siamese man about 45, a thin mustache, thick glossy black hair with a few silver strands at the temples, natural tan-brown skin, a soft light-gray long-sleeved cotton shirt, a dark brown chong kraben, a red-and-white checked sash, barefoot, sitting in a long wooden dugout boat piled with folded bolts of colorful cloth and baskets of fruit
+CAMERA POSITION / VIEW DIRECTION: close medium shot at eye level from the side of the boat, locked-off static camera.
+START STATE: Perm paddling hard, a clump of hair flying beside his head.
+ACTION: In real time, Perm paddles fast and hard; a gust of wind blows, and a clump of black hair flies off and tumbles through the air, landing on the water beside the boat; Perm clutches his head with his free hand, panicked, glances toward the palace in the distance and paddles even faster. PROP LOCK: one single wooden paddle in his hands, the same paddle for the whole clip; it does not bend, break, split or multiply.
+END STATE: Perm paddling fast, one hand on his head, a hair clump floating behind on the water.
+CAMERA: locked-off static camera.
+VISUAL CONTINUITY: Preserve the starting image's faces, hair, wardrobe, set geometry, lighting character and color treatment, with natural neutral skin tones. Every head stays fully inside the frame for the whole clip. Allow only the specified actions and camera movement. No unplanned cuts, added people or animals, identity swaps or prop teleportation. Family-friendly: no blood, no open-mouth close-up, never show inside the mouth. Lighthearted family-film mood, never scary or gross: his head always stays full of thick black hair, never bald, no bald patches, no scalp wounds, no blood.
+AUDIO MODE: no dialogue.
+No intelligible speech or speech-like lip-sync.
+AMBIENCE/SFX: quick paddle strokes in water, a gust of wind, a faint distant palace drum.
