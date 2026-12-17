@@ -1,18 +1,18 @@
-# วินาที: 8
+# วินาที: 7
 # ภาพตั้งต้น: S03
 FNML09_S03 SHOT S03. One continuous shot of a stylized 3D animated feature film, vertical 9:16.
-TARGET DURATION: 8 seconds including handles.
+TARGET DURATION: 7 seconds including handles.
 Animate the supplied starting image. Use only this request's image and instructions.
 STYLE LOCK: keep the stylized 3D CG animation look of the starting image for the whole clip: soft rounded shapes, large expressive eyes, smooth stylized skin, sculpted hair. Never drift toward live-action, photographic or realistic rendering.
 One continuous take: no cuts, no transitions, no dissolves, no fades, no zoom-out or reframing.
-SCENE GEOGRAPHY: dream, early dawn on the wide calm river-canal leading to the Ayutthaya royal palace, soft mist on the water, a pale gold sky, the red-and-gold palace landing pavilion and golden spires in the distance
-VISIBLE CAST: Perm, a kind, slightly plump Siamese man about 45, a thin mustache, thick glossy black hair with a few silver strands at the temples, natural tan-brown skin, a soft light-gray long-sleeved cotton shirt, a dark brown chong kraben, a red-and-white checked sash, barefoot, sitting in a long wooden dugout boat piled with folded bolts of colorful cloth and baskets of fruit; Mee, a tall lean grinning Siamese boat trader about 45, bare-chested, sun-darkened skin, an olive-green chong kraben, a blue-and-white checked cloth over one shoulder, a woven palm-leaf hat in a second wooden boat
-CAMERA POSITION / VIEW DIRECTION: medium-wide shot at eye level across the water, locked-off.
-START STATE: Mee's boat beside Perm's, Mee holding out a folded indigo headcloth.
-ACTION: Perm looks sadly at a few hair clumps floating by and at his load of cloth and fruit; Mee leans over with a big grin and puts the folded indigo headcloth into his hands; Perm, touched, quickly wraps it around his head and gives Mee a grateful nod; Mee gives a thumbs-up and pushes Perm's boat on toward the palace.
-END STATE: Perm wearing the indigo headcloth, paddling away, Mee waving.
-CAMERA: locked-off.
-VISUAL CONTINUITY: Preserve the starting image's faces, hair, wardrobe, set geometry, lighting character and color treatment, with natural neutral skin tones. Every head stays fully inside the frame for the whole clip. Allow only the specified actions and camera movement. No unplanned cuts, added people or animals, identity swaps or prop teleportation. Family-friendly: no blood, no open-mouth close-up, never show inside the mouth. Lighthearted family-film mood, never scary or gross: his head always stays full of thick black hair, never bald, no bald patches, no scalp wounds, no blood.
+SCENE GEOGRAPHY: dream, early dawn on the open teak veranda of a Thai stilt house, a pink-gold dawn sky, a round polished brass hand mirror on a carved wooden stand on a low teak bench, a small clay oil lamp, colorful festival flags of a temple faintly visible far away beyond the canal; a tall phan phum flower offering stands on the bench
+VISIBLE CAST: Kaew, a beautiful young Siamese woman about 22, large sparkling dark-brown eyes, rosy cheeks, extremely long thick glossy jet-black hair reaching her waist, the top part in a loose bun with a slim gold hairpin, wearing a gold-embroidered glittering saffron-orange silk sabai over her left shoulder, an ivory-cream gold-patterned pha nung skirt, a gold ruby-buckle belt, a gold collar necklace, gold armlets, bangles and long gold earrings, seated; On, her cheerful slightly plump best friend about 22, short black dok-krathum hair, a light banana-leaf-green silk sabai, a light-brown pha nung, simple silver jewelry, kneeling behind her
+CAMERA POSITION / VIEW DIRECTION: medium shot at eye level, locked-off, both women framed from the waist up; legs, knees and feet stay out of frame.
+START STATE: On winding the jasmine garland around Kaew's bun.
+ACTION: Kaew sniffles, looking down at the clump of hair in her hand; On, grinning, finishes winding the long jasmine garland around Kaew's bun, pats her shoulder and points at the mirror; Kaew looks into the mirror, wipes her eye and smiles with relief. PROP LOCK: one single long white jasmine garland; it does not split, multiply or change color. Lighthearted family-film mood, never scary or gross: her head always stays full of long thick glossy black hair, never bald, no bald patches, no scalp wounds, no blood.
+END STATE: Kaew smiling at the mirror, On grinning behind her.
+CAMERA: locked-off, no zoom.
+VISUAL CONTINUITY: Preserve the starting image's faces, hair, wardrobe, set geometry, lighting character and color treatment, with natural neutral skin tones. Every head stays fully inside the frame for the whole clip. Allow only the specified actions and camera movement. No unplanned cuts, added people or animals, identity swaps or prop teleportation. Family-friendly: no blood, no open-mouth close-up, never show inside the mouth. Lighthearted family-film mood, never scary or gross: her head always stays full of long thick glossy black hair, never bald, no bald patches, no scalp wounds, no blood.
 AUDIO MODE: no dialogue.
 No intelligible speech or speech-like lip-sync.
-AMBIENCE/SFX: water lapping, wooden boats knocking softly.
+AMBIENCE/SFX: a long drum faintly far away, morning birds.

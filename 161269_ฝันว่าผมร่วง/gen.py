@@ -24,13 +24,11 @@ USD = 0.06
 SHEET_SIZE = {'width': 1920, 'height': 1080}
 FRAME_SIZE = {'width': 1080, 'height': 1920}
 # ชีตของตอนนี้ (ชื่อ: ภาพอ้างอิงที่แนบตอนเจนชีต) · ไม่มีแม่จันทร์ในตอนนี้ (C01_Jan_CS.png ใน out/ ไม่ได้ใช้)
-CHAR_REFS = {'C16_Perm_CS': [],                          # นายเพิ่ม ~45 ผู้ฝัน/ผู้เล่า
-             'C17_Mee_CS': [],                           # นายมี เพื่อนเก่า (ฉากโชคลาภ)
-             'L14_Landing_LS': [],                       # ท่าน้ำหน้าเรือนนายเพิ่ม (BG_ระวัง)
-             'C18_Phraya_CS': [],                        # พระยาคลัง
-             'L15_PalaceLanding_LS': []}                 # ท่าน้ำหน้าพระราชวัง + เรือมาด + ผ้าโพก/ใบลาน
+CHAR_REFS = {'C19_Kaew_CS': [],                          # แม่แก้ว ~22 ผู้ฝัน/ผู้เล่า
+             'C20_On_CS': [],                            # แม่อ่อน เพื่อนรัก
+             'L16_TempleFair_LS': []}                    # ลานวัดงานบุญ + ชานเรือน + หวี/มาลัย/พานพุ่ม/ถุงเงิน
 CHARS = list(CHAR_REFS)
-REF_FILE = {'P': 'C16_Perm_CS', 'M': 'C17_Mee_CS', 'K': 'C18_Phraya_CS', 'L': 'L14_Landing_LS', 'W': 'L15_PalaceLanding_LS', 'G': '_LOGO_ref'}   # G = โลโก้ลูกค้า (เจนลงป้ายในฉาก)
+REF_FILE = {'K': 'C19_Kaew_CS', 'O': 'C20_On_CS', 'T': 'L16_TempleFair_LS', 'G': '_LOGO_ref'}   # G = โลโก้ลูกค้า (เจนลงป้ายในฉาก)
 SHOT_REFS = json.load(open(os.path.join(HERE, 'refs.json'), encoding='utf-8'))
 
 

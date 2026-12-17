@@ -260,7 +260,10 @@ def main():
         """ช่วงการ์ดยาว: คลิปแรกเต็มคลิป ต่อด้วยคลิปต่อเนื่องจากเฟรมท้าย (<c>2) ไม่ให้ภาพค้าง"""
         d1 = min(dur(take(c1)) - 0.05, need)
         add(shot, c1, d1)
-        if need - d1 > 0.1:
+        if need - d1 > 0.1 and not any(re.fullmatch(rf'{c2}_T\d\d\.mp4', f) for f in os.listdir(OV)):
+            print(f'~ ไม่มีวิดีโอ {c2}: ใช้ {c1} เล่นถอยหลัง-เดินหน้าวนแทน (ไม่ค้างภาพ)')
+            segs.append({'shot': shot, 'file': take(c1), 'len': round(need - d1, 2), 'speed': 1.0, 'still': 'loopc'})
+        elif need - d1 > 0.1:
             addh(shot, c2, need - d1 + XF, slow=0.85)
             segs[-1]['xf'] = XF   # เฟดผสมรอยต่อ: เฟรมแรกของคลิปต่อสี/รายละเอียดไม่ตรงเฟรมท้ายคลิปแรก ตัดชนแล้วเห็นภาพกระโดด (ผู้ใช้บอกกระตุก 16 ธ.ค.)
     chain('S06w', 'S06b', 'S06b2', vod['S06w'] + VO_IN + PAD)   # การ์ด ระวัง ๔ เรื่อง
@@ -274,10 +277,10 @@ def main():
         out = os.path.join(tmp, f'{i:02d}.mp4')
         if g.get('still'):
             vf = f'scale={W}:{H},gblur=sigma=16,eq=brightness=-0.15:saturation=0.8,fps={FPS},format=yuv420p'
-            if g['still'] == 'loop':
+            if g['still'] in ('loop', 'loopc'):   # loopc = วนแบบไม่หรี่แสง (แทนคลิปต่อเนื่องที่ยังไม่มี)
                 run(['ffmpeg', '-v', 'error', '-y', '-i', g['file'], '-f', 'lavfi', '-i', 'anullsrc=r=48000:cl=stereo', '-filter_complex',
                      f'[0:v]scale={W}:{H},fps={FPS},split[a][b];[a]reverse[r];[r][b]concat=n=2:v=1:a=0,loop=-1:size=32767,'
-                     f'eq=brightness=-0.15:saturation=0.8,format=yuv420p[v]', '-map', '[v]', '-map', '1:a',
+                     + (f'eq=brightness=-0.15:saturation=0.8,' if g['still'] == 'loop' else '') + 'format=yuv420p[v]', '-map', '[v]', '-map', '1:a',
                      '-t', f'{g["len"]:.3f}', '-c:v', 'libx264', '-preset', 'veryfast', '-crf', '18', '-c:a', 'aac', '-ar', '48000', '-ac', '2', out])
                 start.setdefault(g['shot'], t); g['start'] = t; t += dur(out); parts.append(out)
                 continue
@@ -419,7 +422,7 @@ Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
         cur, k = f'o{j}', k + 1
     fp = lambda p: p.replace('\\', '/').replace(':', r'\:')
     flt.append(f"[{cur}]ass='{fp(ass)}':fontsdir='{fp(os.path.join(KIT, 'fonts'))}':shaping=complex[vout]")
-    n = 2   # Draft01 = บทแรก (เก็บใน _บทแรก/Edit)
+    n = 5   # Draft01–04 = บทพ่อค้าเรือ (เก็บใน _บทชาย/Edit) · บทแม่แก้วเริ่ม Draft05
     while os.path.exists(os.path.join(ED, f'ผมร่วง_Draft{n:02d}.mp4')):
         n += 1
     outp = os.path.join(ED, f'ผมร่วง_Draft{n:02d}.mp4')

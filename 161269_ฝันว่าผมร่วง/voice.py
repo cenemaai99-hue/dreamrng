@@ -14,7 +14,7 @@ ROOT = VDE
 os.chdir(ROOT)
 EL = os.path.join(ROOT, '.claude', 'skills', 'vde-edit', 'scripts', 'elevenlabs.py')
 OUT = os.path.join(HERE, 'เสียง', 'บรรยาย')
-VOICE = 'A67W0PZx18wQRMcPcMI0'   # Dream - Warm Thai Narrator (ชายวัยกลางคน · ผู้ฝันนายเพิ่ม ~45 ปี)
+VOICE = 'hr5CY48qi7BaM76X9OQq'   # มุก (หญิงสาว · ผู้ฝันแม่แก้ว ~22 ปี)
 TRIES = 3      # ElevenLabs v3 บางครั้งตัดท้ายประโยค: ตรวจว่าท้ายไฟล์เงียบ ไม่งั้นอัดใหม่
 
 

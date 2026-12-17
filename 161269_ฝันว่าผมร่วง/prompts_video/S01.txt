@@ -1,18 +1,18 @@
-# วินาที: 7
+# วินาที: 5
 # ภาพตั้งต้น: S01
 FNML09_S01 SHOT S01. One continuous shot of a stylized 3D animated feature film, vertical 9:16.
-TARGET DURATION: 7 seconds including handles.
+TARGET DURATION: 5 seconds including handles.
 Animate the supplied starting image. Use only this request's image and instructions.
 STYLE LOCK: keep the stylized 3D CG animation look of the starting image for the whole clip: soft rounded shapes, large expressive eyes, smooth stylized skin, sculpted hair. Never drift toward live-action, photographic or realistic rendering.
 One continuous take: no cuts, no transitions, no dissolves, no fades, no zoom-out or reframing.
-SCENE GEOGRAPHY: early morning in the same an Ayutthaya teak Thai house bedroom, a white cotton mosquito net, a woven mat, a small clay oil lamp, pale dawn light through window slats, morning light through the window slats
-VISIBLE CAST: Perm, a kind, slightly plump Siamese man about 45, a thin mustache, thick glossy black hair with a few silver strands at the temples, natural tan-brown skin, a soft light-gray long-sleeved cotton shirt, a dark brown chong kraben, a red-and-white checked sash, barefoot, sitting on the edge of the mat
-CAMERA POSITION / VIEW DIRECTION: medium close-up at eye level, locked-off static camera, framed from the waist up for the whole clip; his legs, knees and feet stay completely out of frame and never appear; the camera never pulls back, never zooms out, never tilts down.
-START STATE: Perm sitting on the mat scratching his head.
-ACTION: Perm scratches his head with a sheepish, embarrassed laugh, shakes his head at himself, then smiles at the camera.
-END STATE: Perm smiling sheepishly at the camera.
-CAMERA: locked-off static camera, no zoom, no dolly; framed from the waist up for the whole clip; his legs, knees and feet stay completely out of frame and never appear; the camera never pulls back, never zooms out, never tilts down.
-VISUAL CONTINUITY: Preserve the starting image's faces, hair, wardrobe, set geometry, lighting character and color treatment, with natural neutral skin tones. Every head stays fully inside the frame for the whole clip. Allow only the specified actions and camera movement. No unplanned cuts, added people or animals, identity swaps or prop teleportation. Family-friendly: no blood, no open-mouth close-up, never show inside the mouth. Lighthearted family-film mood, never scary or gross: his head always stays full of thick black hair, never bald, no bald patches, no scalp wounds, no blood.
+SCENE GEOGRAPHY: early morning in the same an Ayutthaya teak Thai house bedroom, a white cotton mosquito net, a woven mat, a small clay oil lamp, pale dawn light through window slats, a round brass hand mirror on a stand
+VISIBLE CAST: Kaew, a beautiful young Siamese woman about 22, large dark-brown eyes, rosy cheeks, extremely long thick glossy jet-black hair reaching her waist in a loose bun with a gold hairpin, wearing a plain cream cotton sabai for sleeping, sitting before the mirror
+CAMERA POSITION / VIEW DIRECTION: medium close-up at eye level, locked-off static camera, framed from the waist up for the whole clip; legs, knees and feet stay completely out of frame and never appear; the camera never pulls back, never zooms out, never tilts down.
+START STATE: Kaew gently combing her long hair before the mirror.
+ACTION: Kaew gently combs her long hair once, checks the comb, giggles shyly in relief and smiles at the camera. PROP LOCK: one single flat wooden comb with fine teeth, the same comb for the whole clip; it does not bend, break, split or multiply.
+END STATE: Kaew smiling shyly at the camera.
+CAMERA: locked-off static camera, no zoom; framed from the waist up for the whole clip; legs, knees and feet stay completely out of frame and never appear; the camera never pulls back, never zooms out, never tilts down.
+VISUAL CONTINUITY: Preserve the starting image's faces, hair, wardrobe, set geometry, lighting character and color treatment, with natural neutral skin tones. Every head stays fully inside the frame for the whole clip. Allow only the specified actions and camera movement. No unplanned cuts, added people or animals, identity swaps or prop teleportation. Family-friendly: no blood, no open-mouth close-up, never show inside the mouth. Lighthearted family-film mood, never scary or gross: her head always stays full of long thick glossy black hair, never bald, no bald patches, no scalp wounds, no blood.
 AUDIO MODE: no dialogue.
 No intelligible speech or speech-like lip-sync.
 AMBIENCE/SFX: morning birds.
