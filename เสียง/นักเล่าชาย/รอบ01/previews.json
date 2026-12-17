@@ -1,0 +1,23 @@
+{
+ "description": "A Thai male narrator in his early 40s, native Thai speaker with a clear natural Thai accent. Deep, warm, rich baritone with a smooth velvety tone, like a seasoned documentary or folk-tale storyteller. Calm and confident, slightly mysterious and intriguing, medium-slow measured pace with natural dramatic pauses. Clear studio-quality recording.",
+ "text": "ฝันเห็นเจดีย์... เงินยังไม่มา หรือจะได้เลื่อนขั้น? คืนนั้น ลูกมือช่างปูนคนหนึ่ง ฝันว่าบันไดเจดีย์ที่เคยนับได้เก้าสิบเก้าขั้น กลับมีขั้นที่ร้อยงอกขึ้นมา บนยอดมีเกรียงทองวางรออยู่ ตำราว่าไว้ ฝันเช่นนี้ บอกเหตุดี แต่ต้องอดทนอีกนิดขอรับ",
+ "model": "eleven_ttv_v3",
+ "at": "2026-12-17T12:02:25",
+ "previews": [
+  {
+   "n": 1,
+   "generated_voice_id": "iYG4ynnbTFEj9xFTlZ7D",
+   "file": "preview_1.mp3"
+  },
+  {
+   "n": 2,
+   "generated_voice_id": "I8FEnNtkIJ2XcOSqCVEl",
+   "file": "preview_2.mp3"
+  },
+  {
+   "n": 3,
+   "generated_voice_id": "iVQZjADYm78UdksOlS9Y",
+   "file": "preview_3.mp3"
+  }
+ ]
+}

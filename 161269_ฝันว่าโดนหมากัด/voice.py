@@ -14,7 +14,9 @@ ROOT = VDE
 os.chdir(ROOT)
 EL = os.path.join(ROOT, '.claude', 'skills', 'vde-edit', 'scripts', 'elevenlabs.py')
 OUT = os.path.join(HERE, 'เสียง', 'บรรยาย')
-VOICE = 'uI1epevl1X6hqrxEciKt'   # Kirin - Natural Thai Male (เสียงชาย ผู้ฝันนายแก้ว ~22 ปี)
+VOICE = 'kp2WxAx3qaZtiS2MR5iY'   # นักเล่าชาย (ชายวัย 30 เสียงกลาง ไม่ทุ้ม · Voice Design รอบ04/preview_1 · เสียงชายมาตรฐาน 17 ธ.ค.) · เสียงชายเดิม Kirin = uI1epevl1X6hqrxEciKt
+SPEEDS = {'kp2WxAx3qaZtiS2MR5iY': 0.9}   # เสียงที่ต้องปรับความเร็วหลังอัด (นักเล่าชายพูดเร็ว: ผู้ใช้เลือกช้าลง 90%)
+SPEED = SPEEDS.get(VOICE, 1.0)
 TRIES = 3      # ElevenLabs v3 บางครั้งตัดท้ายประโยค: ตรวจว่าท้ายไฟล์เงียบ ไม่งั้นอัดใหม่
 
 
@@ -52,6 +54,15 @@ def trim_tail(p, keep=0.25):
         subprocess.run(['ffmpeg', '-v', 'error', '-y', '-i', p, '-t', f'{end + keep:.2f}', '-af', f'afade=t=out:st={end:.2f}:d={keep}',
                         '-c:a', 'libmp3lame', '-q:a', '2', tmp], check=True)
         os.replace(tmp, p)
+
+
+def slow_down(p, speed=SPEED):
+    """ปรับความเร็วพูด (atempo ไม่เปลี่ยนระดับเสียง)"""
+    if abs(speed - 1) < 0.001:
+        return
+    tmp = p.replace('.mp3', '_s.mp3')
+    subprocess.run(['ffmpeg', '-v', 'error', '-y', '-i', p, '-af', f'atempo={speed}', '-c:a', 'libmp3lame', '-q:a', '2', tmp], check=True)
+    os.replace(tmp, p)
 
 
 def main():
@@ -93,6 +104,7 @@ def main():
             else:
                 print(f'! {sid}: อัด {TRIES} รอบแล้วท้ายเสียงยังไม่เงียบ ต้องฟังเอง')
             trim_tail(pdest)
+            slow_down(pdest)
             files.append(pdest)
         t, marks = 0.0, []                    # เวลาเริ่มของแต่ละท่อน || ในไฟล์รวม → edit.py ให้ข้อคัมภีร์ขึ้นตรงเสียง (ผู้ใช้สั่ง 16 ธ.ค.)
         for f, part in zip(files, parts):
