@@ -113,8 +113,8 @@ def chunks(text):
     return ['\n'.join(lines[i:i + MAX_LINES]) for i in range(0, len(lines), MAX_LINES)]
 
 
-SCROLL_FRAME = (0, 48, 720)          # คัมภีร์ ๔ ข้อ left top กว้าง บนเฟรม 720×1280 → ราว y 48–654 (ตามภาพตัวอย่างผู้ใช้ 16 ธ.ค.)
-SCROLL_H, SCROLL_HEAD, SCROLL_ITEM, SCROLL_CY = 1230, 104, 80, 560   # กระดาษสูง (px ของภาพคัมภีร์ 1462 กว้าง) · ขนาดหัวข้อ/ข้อ · กลางบล็อกตัวอักษร
+SCROLL_FRAME = (82, 213, 557)        # คัมภีร์ ๔ ข้อ left top กว้าง บนเฟรม 720×1280 → ราว x 82–639 y 213–545 (กรอบเขียวที่ผู้ใช้วาด 17 ธ.ค. "ย่อคัมภีร์ให้พอดี ไม่ใหญ่เกินไป" · เดิม 0,48,720 ใหญ่เกิน)
+SCROLL_H, SCROLL_HEAD, SCROLL_ITEM, SCROLL_CY = 874, 92, 70, 445   # กระดาษสูง (px ของภาพคัมภีร์ 1462 กว้าง) · ขนาดหัวข้อ/ข้อ · กลางบล็อกตัวอักษร
 
 
 def tall_scroll(dc):
@@ -188,7 +188,8 @@ def item_cues(mp3, items):
     return out
 
 
-UNROLL, ROD_TOP, ROD_BOT = 0.9, 112, 596   # คัมภีร์คลี่ลงมา (วิ) · แถวล่างของไม้ม้วนบน / แถวบนของไม้ม้วนล่าง บนเฟรม (ผู้ใช้สั่ง 16 ธ.ค.)
+_SC = SCROLL_FRAME[2] / 1462
+UNROLL, ROD_TOP, ROD_BOT = 0.9, round(SCROLL_FRAME[1] + 130 * _SC), round(SCROLL_FRAME[1] + (SCROLL_H - 117) * _SC)   # คัมภีร์คลี่ลงมา (วิ) · แถวล่างของไม้ม้วนบน / แถวบนของไม้ม้วนล่าง บนเฟรม (ผู้ใช้สั่ง 16 ธ.ค.)
 
 
 def unroll(base_png, out):
