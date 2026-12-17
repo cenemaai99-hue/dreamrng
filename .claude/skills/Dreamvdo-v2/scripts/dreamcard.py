@@ -166,7 +166,7 @@ def banner(ep, d):
 
 # ---------- S07 การ์ดเลข ----------
 # ตำแหน่งบนการ์ดต้นแบบ (ตกหน้าผา S07_T04): หัว 2 บรรทัด กลาง y 600 · ป้าย y 880 / 1284 · เลข y 1068 / 1448 · กึ่งกลาง x 536
-C_CX, C_TITLE_Y, C_LABEL_Y, C_NUM_Y, C_NUM_W = 536, 600, (880, 1284), (1068, 1448), 600
+C_CX, C_TITLE_Y, C_LABEL_Y, C_NUM_Y, C_NUM_W = 536, 600, (880, 1284), (1068, 1448), 620   # เลขกว้างได้ 620 (ขอบกระดาษใน x ~215–858)
 
 def _card_paper(d, tmp):
     """กระดาษการ์ดต้นแบบที่ลบหัว ป้าย เลขเดิมแล้ว + spec ตัวอักษร (หัว ป้าย เลข)"""
@@ -194,8 +194,8 @@ def _card_paper(d, tmp):
     pp = os.path.join(tmp, 'paper.png')
     Image.fromarray(np.clip(img * (1 - soft) + (low + tile) * soft, 0, 255).astype(np.uint8)).save(pp)
 
-    nums = [' · '.join(n) for _, n in d['rows']]
-    nsz = fit(FONT, 150, nums, C_NUM_W)              # ทุกแถวขนาดเท่ากัน (ผู้ใช้สั่ง 15 ธ.ค.)
+    nums = [' '.join(n) for _, n in d['rows']]      # แบบ C (ผู้ใช้เลือก 17 ธ.ค.): ไม่มีจุดคั่น เว้นวรรคเดียว เลขใหญ่ขึ้นราว 45% อ่านง่าย ไม่เลยขอบคัมภีร์
+    nsz = fit(FONT, 170, nums, C_NUM_W)              # ทุกแถวขนาดเท่ากัน (ผู้ใช้สั่ง 15 ธ.ค.)
     lsz = fit(FONT, 74, [l for l, _ in d['rows']], 300)
     specs = [{'cy': C_TITLE_Y, 'maxw': 560, 'font': TITLE_FONT,
               'lines': [{'text': d['title'][0], 'size': 138, 'color': INK, 'gap': -88, 'group': 't'},
