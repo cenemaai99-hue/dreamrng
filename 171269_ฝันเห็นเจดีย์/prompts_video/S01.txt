@@ -1,0 +1,18 @@
+# วินาที: 6
+# ภาพตั้งต้น: S01
+FNML12_S01 SHOT S01. One continuous shot of a stylized 3D animated feature film, vertical 9:16.
+TARGET DURATION: 6 seconds including handles.
+Animate the supplied starting image. Use only this request's image and instructions.
+STYLE LOCK: keep the stylized 3D CG animation look of the starting image for the whole clip: soft rounded shapes, large expressive eyes, smooth stylized skin, sculpted hair. Never drift toward live-action, photographic or realistic rendering.
+One continuous take: no cuts, no transitions, no dissolves, no fades, no zoom-out or reframing.
+SCENE GEOGRAPHY: early morning with fresh natural daylight in the yard behind the temple: an old Ayutthaya bell-shaped chedi of brick covered with white lime stucco that has flaked off in patches, a long steep brick staircase leading straight up its front to a walled terrace, bamboo scaffolding tied with rope against one side of the dome, a bodhi tree, a small teak sala with a steep gabled roof beside it
+VISIBLE CAST: In, a handsome, kind young Siamese plasterer about 26 with short black hair, sun-tanned skin, a long-sleeved off-white cotton shirt with faint lime dust at the cuffs, a brick-brown cotton chong kraben, a red-and-indigo checked pha khao ma sash at the waist, holding his old iron trowel
+CAMERA POSITION / VIEW DIRECTION: medium close-up at eye level, locked-off static camera, framed from the waist up for the whole clip; legs, knees and feet stay completely out of frame and never appear; the camera never pulls back, never zooms out, never tilts down.
+START STATE: In gazing up at the top of the chedi, scratching the back of his head.
+ACTION: In looks up at the top of the chedi, scratches the back of his head, glances at the old trowel in his hand, then turns to the camera with an amused, curious little smile and raises his eyebrows. PROP LOCK: one single old iron plastering trowel with a flat diamond-shaped blade with a crescent-shaped chip in its tip and a short wooden handle; it never bends, breaks, duplicates, changes shape or teleports.
+END STATE: In smiling curiously at the camera.
+CAMERA: locked-off static camera, no zoom; framed from the waist up for the whole clip.
+VISUAL CONTINUITY: Preserve the starting image's faces, hair, wardrobe, set geometry, lighting character and color treatment, with natural neutral skin tones. Every head stays fully inside the frame for the whole clip. Allow only the specified actions and camera movement. No unplanned cuts, added people or animals, identity swaps or prop teleportation. Family-friendly: no blood, no injury, no open-mouth close-up, never show inside the mouth.
+AUDIO MODE: no dialogue.
+No intelligible speech or speech-like lip-sync.
+AMBIENCE/SFX: morning birds, a distant temple bell.

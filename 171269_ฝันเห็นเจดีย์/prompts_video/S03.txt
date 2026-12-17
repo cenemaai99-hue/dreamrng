@@ -1,0 +1,18 @@
+# วินาที: 8
+# ภาพตั้งต้น: S03
+FNML12_S03 SHOT S03. One continuous shot of a stylized 3D animated feature film, vertical 9:16.
+TARGET DURATION: 8 seconds including handles.
+Animate the supplied starting image. Use only this request's image and instructions.
+STYLE LOCK: keep the stylized 3D CG animation look of the starting image for the whole clip: soft rounded shapes, large expressive eyes, smooth stylized skin, sculpted hair. Never drift toward live-action, photographic or realistic rendering.
+One continuous take: no cuts, no transitions, no dissolves, no fades, no zoom-out or reframing.
+SCENE GEOGRAPHY: dream, night under soft warm moonlight halfway up the brick staircase of the chedi: an old Ayutthaya bell-shaped chedi of brick covered with white lime stucco that has flaked off in patches, a long steep brick staircase leading straight up its front to a walled terrace, bamboo scaffolding tied with rope against one side of the dome, a bodhi tree, a small teak sala with a steep gabled roof beside it; lamps glowing on the steps
+VISIBLE CAST: In, a handsome, kind young Siamese plasterer about 26 with short black hair, sun-tanned skin, a long-sleeved off-white cotton shirt with faint lime dust at the cuffs, a brick-brown cotton chong kraben, a red-and-indigo checked pha khao ma sash at the waist, holding his old iron trowel
+CAMERA POSITION / VIEW DIRECTION: medium shot at eye level from the side, In framed from the waist up for the whole clip; legs and feet never appear.
+START STATE: In gripping his old chipped trowel, looking up at the scaffolding, hesitant.
+ACTION: In looks up at the bamboo scaffolding he was never allowed to climb, bites his lip and shifts half a step back, hesitating; then he takes a deep breath, firmly tucks the trowel into the checked sash at his waist, and steps forward and up the staircase with determination. PROP LOCK: one single old iron plastering trowel with a flat diamond-shaped blade with a crescent-shaped chip in its tip and a short wooden handle; it never bends, breaks, duplicates, changes shape or teleports. Calm, warm, magical family-film mood, never scary: no ghosts, no strangers appearing in the dark, no strange shadows, no cold eerie light; nobody climbs on the body of the chedi itself, only the staircase and the terrace.
+END STATE: In stepping upward, determined, the trowel tucked in his sash.
+CAMERA: a gentle slow pan following him upward; he stays framed from the waist up.
+VISUAL CONTINUITY: Preserve the starting image's faces, hair, wardrobe, set geometry, lighting character and color treatment, with natural neutral skin tones. Every head stays fully inside the frame for the whole clip. Allow only the specified actions and camera movement. No unplanned cuts, added people or animals, identity swaps or prop teleportation. Family-friendly: no blood, no injury, no open-mouth close-up, never show inside the mouth.
+AUDIO MODE: no dialogue.
+No intelligible speech or speech-like lip-sync.
+AMBIENCE/SFX: a deep breath, soft footsteps on brick, night crickets.
