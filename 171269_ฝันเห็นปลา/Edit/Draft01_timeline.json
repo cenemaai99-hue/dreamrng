@@ -1,0 +1,107 @@
+{
+ "segments": [
+  {
+   "shot": "COVER",
+   "file": "/Users/ypproduction/Desktop/ทำนายฝัน/171269_ฝันเห็นปลา/Edit/cover/cover_01.png",
+   "len": 0.5,
+   "speed": 1.0,
+   "still": "plain",
+   "start": 0.0
+  },
+  {
+   "shot": "S02",
+   "file": "/Users/ypproduction/Desktop/ทำนายฝัน/171269_ฝันเห็นปลา/out_video/S02_T01.mp4",
+   "len": 6.22,
+   "speed": 1.0,
+   "start": 0.5
+  },
+  {
+   "shot": "S03",
+   "file": "/Users/ypproduction/Desktop/ทำนายฝัน/171269_ฝันเห็นปลา/out_video/S03_T02.mp4",
+   "len": 7.77,
+   "speed": 0.7657657657657657,
+   "start": 6.72
+  },
+  {
+   "shot": "S04",
+   "file": "/Users/ypproduction/Desktop/ทำนายฝัน/171269_ฝันเห็นปลา/out_video/S04_T01.mp4",
+   "len": 8.87,
+   "speed": 1.0,
+   "start": 14.469999999999999
+  },
+  {
+   "shot": "S05",
+   "file": "/Users/ypproduction/Desktop/ทำนายฝัน/171269_ฝันเห็นปลา/out_video/S05_T01.mp4",
+   "len": 5.82,
+   "speed": 1.0,
+   "start": 23.345
+  },
+  {
+   "shot": "S01",
+   "file": "/Users/ypproduction/Desktop/ทำนายฝัน/171269_ฝันเห็นปลา/out_video/S01_T01.mp4",
+   "len": 4.52,
+   "speed": 1.0,
+   "start": 29.178333
+  },
+  {
+   "shot": "S06w",
+   "file": "/Users/ypproduction/Desktop/ทำนายฝัน/171269_ฝันเห็นปลา/out_video/S06b_T01.mp4",
+   "len": 6.99,
+   "speed": 1.0,
+   "start": 33.698333
+  },
+  {
+   "shot": "S06w",
+   "file": "/Users/ypproduction/Desktop/ทำนายฝัน/171269_ฝันเห็นปลา/out_video/S06b2_T01.mp4",
+   "len": 5.97,
+   "speed": 1.0,
+   "hold": 0.0,
+   "xf": 0.4,
+   "start": 40.298333
+  },
+  {
+   "shot": "S06L",
+   "file": "/Users/ypproduction/Desktop/ทำนายฝัน/171269_ฝันเห็นปลา/out_video/S06c_T01.mp4",
+   "len": 6.99,
+   "speed": 1.0,
+   "start": 46.281666
+  },
+  {
+   "shot": "S06L",
+   "file": "/Users/ypproduction/Desktop/ทำนายฝัน/171269_ฝันเห็นปลา/out_video/S06c2_T01.mp4",
+   "len": 6.43,
+   "speed": 1.0,
+   "hold": 0.0,
+   "xf": 0.4,
+   "start": 52.881666
+  },
+  {
+   "shot": "S07",
+   "file": "/Users/ypproduction/Desktop/ทำนายฝัน/171269_ฝันเห็นปลา/out_video/S06c2_T01.mp4",
+   "len": 14.28,
+   "speed": 1.0,
+   "still": "loop",
+   "start": 59.323333000000005
+  },
+  {
+   "shot": "S08",
+   "file": "/Users/ypproduction/Desktop/ทำนายฝัน/171269_ฝันเห็นปลา/out_video/S08_T01.mp4",
+   "len": 5.02,
+   "speed": 0.9943559760956175,
+   "start": 73.61500000000001
+  }
+ ],
+ "start": {
+  "COVER": 0.0,
+  "S02": 0.5,
+  "S03": 6.72,
+  "S04": 14.469999999999999,
+  "S05": 23.345,
+  "S01": 29.178333,
+  "S06w": 33.698333,
+  "S06L": 46.281666,
+  "S07": 59.323333000000005,
+  "S08": 73.61500000000001
+ },
+ "total": 78.64
+}

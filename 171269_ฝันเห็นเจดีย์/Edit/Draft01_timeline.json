@@ -1,0 +1,107 @@
+{
+ "segments": [
+  {
+   "shot": "COVER",
+   "file": "/Users/ypproduction/Desktop/ทำนายฝัน/171269_ฝันเห็นเจดีย์/Edit/cover/cover_01.png",
+   "len": 0.5,
+   "speed": 1.0,
+   "still": "plain",
+   "start": 0.0
+  },
+  {
+   "shot": "S02",
+   "file": "/Users/ypproduction/Desktop/ทำนายฝัน/171269_ฝันเห็นเจดีย์/out_video/S02_T01.mp4",
+   "len": 6.47,
+   "speed": 1.0,
+   "start": 0.5
+  },
+  {
+   "shot": "S03",
+   "file": "/Users/ypproduction/Desktop/ทำนายฝัน/171269_ฝันเห็นเจดีย์/out_video/S03_T01.mp4",
+   "len": 7.85,
+   "speed": 1.0,
+   "start": 6.97
+  },
+  {
+   "shot": "S04",
+   "file": "/Users/ypproduction/Desktop/ทำนายฝัน/171269_ฝันเห็นเจดีย์/out_video/S04_T01.mp4",
+   "len": 9.29,
+   "speed": 0.9678866523143165,
+   "start": 14.82
+  },
+  {
+   "shot": "S05",
+   "file": "/Users/ypproduction/Desktop/ทำนายฝัน/171269_ฝันเห็นเจดีย์/out_video/S05_T01.mp4",
+   "len": 7.05,
+   "speed": 0.9917258156028369,
+   "start": 24.111667
+  },
+  {
+   "shot": "S01",
+   "file": "/Users/ypproduction/Desktop/ทำนายฝัน/171269_ฝันเห็นเจดีย์/out_video/S01_T01.mp4",
+   "len": 5.22,
+   "speed": 1.0,
+   "start": 31.161667
+  },
+  {
+   "shot": "S06w",
+   "file": "/Users/ypproduction/Desktop/ทำนายฝัน/171269_ฝันเห็นเจดีย์/out_video/S06b_T01.mp4",
+   "len": 7.99,
+   "speed": 1.0,
+   "start": 36.381667
+  },
+  {
+   "shot": "S06w",
+   "file": "/Users/ypproduction/Desktop/ทำนายฝัน/171269_ฝันเห็นเจดีย์/out_video/S06b2_T01.mp4",
+   "len": 7.99,
+   "speed": 1.0,
+   "hold": 0.0,
+   "xf": 0.4,
+   "start": 43.981667
+  },
+  {
+   "shot": "S06L",
+   "file": "/Users/ypproduction/Desktop/ทำนายฝัน/171269_ฝันเห็นเจดีย์/out_video/S06c_T01.mp4",
+   "len": 7.99,
+   "speed": 1.0,
+   "start": 52.006667
+  },
+  {
+   "shot": "S06L",
+   "file": "/Users/ypproduction/Desktop/ทำนายฝัน/171269_ฝันเห็นเจดีย์/out_video/S06c2_T01.mp4",
+   "len": 6.56,
+   "speed": 1.0,
+   "hold": 0.0,
+   "xf": 0.4,
+   "start": 59.606667
+  },
+  {
+   "shot": "S07",
+   "file": "/Users/ypproduction/Desktop/ทำนายฝัน/171269_ฝันเห็นเจดีย์/out_video/S06c2_T01.mp4",
+   "len": 14.57,
+   "speed": 1.0,
+   "still": "loop",
+   "start": 66.173334
+  },
+  {
+   "shot": "S08",
+   "file": "/Users/ypproduction/Desktop/ทำนายฝัน/171269_ฝันเห็นเจดีย์/out_video/S08_T01.mp4",
+   "len": 5.17,
+   "speed": 0.9655061895551257,
+   "start": 80.756667
+  }
+ ],
+ "start": {
+  "COVER": 0.0,
+  "S02": 0.5,
+  "S03": 6.97,
+  "S04": 14.82,
+  "S05": 24.111667,
+  "S01": 31.161667,
+  "S06w": 36.381667,
+  "S06L": 52.006667,
+  "S07": 66.173334,
+  "S08": 80.756667
+ },
+ "total": 85.93
+}
