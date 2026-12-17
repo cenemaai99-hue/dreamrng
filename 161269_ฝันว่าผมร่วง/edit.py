@@ -21,6 +21,8 @@ OV, VO, ED = os.path.join(HERE, 'out_video'), os.path.join(HERE, 'เสีย�
 SFX = lambda f: os.path.join(ROOT, 'sfx', f)
 # เพลงคลอไทย Atlas • Thailand (Vadim_Makes_Sound · Pixabay 562340 · ระนาด ขิม ฆ้อง ขลุ่ย) ทั้งคลิป (ผู้ใช้เลือก 17 ธ.ค.) · เดิม mystery_dark + happy_uplifting
 MUSIC_DREAM = MUSIC_WARM = os.path.join(HERE, 'เสียง', 'เพลง', 'atlas_thailand_562340.mp3')
+UNROLL_SFX = SFX('paper_rustle_d23cdeef.mp3')   # เสียงกระดาษคลี่ตอนคัมภีร์/การ์ดเลขเลื่อนลง (ผู้ใช้สั่ง 17 ธ.ค.)
+UNROLL_AT = []
 STING, WHOOSH, SPARKLE = SFX('fs_suspense_sting_fs-506295.mp3'), SFX('whoosh_0453066f.mp3'), SFX('sparkle_mi829ba4f9.mp3')
 W, H, FPS = 720, 1280, 24
 XF = 0.4   # วินาทีเฟดผสมรอยต่อคลิปต่อเนื่อง (chain)
@@ -367,7 +369,7 @@ Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
     OV_EV = []   # ไม่มีโลโก้ชื่อตอนแล้ว (ใช้ภาพปกเปิดคลิป)
     def card(sh, layers, items):
         c0, c1 = start[sh] + 0.3, end(sh) - 0.1
-        OV_EV.append((unroll(layers[0], os.path.join(tmp, sh + '_unroll.mov')), c0, c0 + UNROLL + 0.05))
+        OV_EV.append((unroll(layers[0], os.path.join(tmp, sh + '_unroll.mov')), c0, c0 + UNROLL + 0.05)); UNROLL_AT.append(c0)
         OV_EV.append((layers[0], c0 + UNROLL, c1, 0))
         prev = c0 + UNROLL
         auto = item_cues(vof[sh], items)
@@ -384,7 +386,7 @@ Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
     card('S06w', warn, warn_i)
     card('S06L', luck, luck_i)
     a, b = start['S07'] + 0.2, end('S07')
-    OV_EV.append((unroll(num['base'], os.path.join(tmp, 'S07_unroll.mov'), NUM_ROD_TOP, NUM_ROD_BOT, NUM_PAPER_X), a, a + UNROLL + 0.05))
+    OV_EV.append((unroll(num['base'], os.path.join(tmp, 'S07_unroll.mov'), NUM_ROD_TOP, NUM_ROD_BOT, NUM_PAPER_X), a, a + UNROLL + 0.05)); UNROLL_AT.append(a)
     a += UNROLL                                  # การ์ดเลขคลี่ลงมาก่อน แล้วเลขขึ้น (ผู้ใช้สั่ง 17 ธ.ค.)
     OV_EV += [(num['base'], a, b, 0), (num['pairs'], a + 0.4, b), (num['singles'], a + 1.0, b),
               (cards.note(ovd), start['S07'], total)]
@@ -407,6 +409,9 @@ Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
         if os.path.exists(f):
             ins += ['-i', f]; ms = int(at * 1000)
             flt.append(f'[{k}:a]aresample=48000,adelay={ms}|{ms},volume={vol}[x{k}]'); sx.append(f'[x{k}]'); k += 1
+    for at in UNROLL_AT if os.path.exists(UNROLL_SFX) else []:   # กระดาษคลี่ยาวเท่าคัมภีร์คลี่ แล้วเฟดออก
+        ins += ['-i', UNROLL_SFX]; ms = int(max(at - 0.05, 0) * 1000)
+        flt.append(f'[{k}:a]aresample=48000,atrim=0:{UNROLL + 0.35:.2f},afade=t=out:st={UNROLL - 0.1:.2f}:d=0.45,adelay={ms}|{ms},volume=0.7[x{k}]'); sx.append(f'[x{k}]'); k += 1
     flt.append('[m1][m2]amix=inputs=2:normalize=0,aformat=sample_fmts=fltp:sample_rates=48000:channel_layouts=stereo[mus]')
     flt.append('[mus][vo]sidechaincompress=threshold=0.04:ratio=6:attack=20:release=350[musd]')
     flt.append('[0:a]aformat=sample_fmts=fltp:sample_rates=48000:channel_layouts=stereo[amb0]')
