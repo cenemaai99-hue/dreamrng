@@ -1,0 +1,18 @@
+# วินาที: 7
+# ภาพตั้งต้น: S02
+FNML13_S02 SHOT S02. One continuous shot of a stylized 3D animated feature film, vertical 9:16.
+TARGET DURATION: 7 seconds including handles.
+Animate the supplied starting image. Use only this request's image and instructions.
+STYLE LOCK: keep the stylized 3D CG animation look of the starting image for the whole clip: soft rounded shapes, large expressive eyes, smooth stylized skin, sculpted hair. Never drift toward live-action, photographic or realistic rendering.
+One continuous take: no cuts, no transitions, no dissolves, no fades, no zoom-out or reframing.
+SCENE GEOGRAPHY: dream, early dawn in a soft golden mist on a calm clear canal in old Ayutthaya, teak Thai houses on stilts with steep gabled roofs along the bank, coconut palms, clumps of water hyacinth, a wooden landing with a small sala, and across the water a grand teak noble house with wide landing steps; fish float and swim slowly through the open air above the water as if it were water
+VISIBLE CAST: Phoem, a cheerful young Siamese fisherman about 24 with short messy black hair, sun-tanned skin and dimples, wearing a short-sleeved faded-indigo cotton shirt (always worn, never shirtless), a black cotton chong kraben, a green-and-yellow checked pha khao ma sash at the waist, a woven palm-leaf hat hanging on his back, standing in his small sampan; small silver fish and one big golden-scaled fish swimming in the air around him
+CAMERA POSITION / VIEW DIRECTION: low-angle medium shot from just above the water, framed from the waist up for the whole clip; legs, knees and feet stay completely out of frame and never appear; the camera never pulls back, never zooms out, never tilts down.
+START STATE: fish swimming in the air around the boat, Phoem looking around in wonder.
+ACTION: Small silver fish and the big golden fish swim slow, graceful circles through the air around the boat, scales sparkling; Phoem turns his head following them, eyes wide, then slowly raises one hand in astonishment. One single small wooden sampan boat; the wooden side of the boat hides his legs. ANIMAL LOCK: one single big friendly golden-scaled fish, the same fish for the whole clip; it never duplicates, never changes color or size. Joyful, magical family-film mood, never scary: the fish are cute, friendly and alive; nobody falls into the water; the boat never capsizes; no blood, no gutting, no fish bones.
+END STATE: Phoem gazing at the fish in the air, amazed.
+CAMERA: a very slow gentle rise upward from water level; he stays framed from the waist up.
+VISUAL CONTINUITY: Preserve the starting image's faces, hair, wardrobe, set geometry, lighting character and color treatment, with natural neutral skin tones. Every head stays fully inside the frame for the whole clip. Allow only the specified actions and camera movement. No unplanned cuts, added people or animals, identity swaps or prop teleportation. Family-friendly: no blood, no injury, no open-mouth close-up, never show inside the mouth. Phoem always wears his indigo shirt.
+AUDIO MODE: no dialogue.
+No intelligible speech or speech-like lip-sync.
+AMBIENCE/SFX: soft water lapping, a gentle magical shimmer, mysterious music.

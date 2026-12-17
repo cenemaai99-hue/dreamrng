@@ -1,0 +1,18 @@
+# วินาที: 7
+# ภาพตั้งต้น: last:S06c
+FNML13_S06c2 SHOT S06c2. One continuous shot of a stylized 3D animated feature film, vertical 9:16.
+TARGET DURATION: 7 seconds including handles.
+Animate the supplied starting image. Use only this request's image and instructions.
+STYLE LOCK: keep the stylized 3D CG animation look of the starting image for the whole clip: soft rounded shapes, large expressive eyes, smooth stylized skin, sculpted hair. Never drift toward live-action, photographic or realistic rendering.
+One continuous take: no cuts, no transitions, no dissolves, no fades, no zoom-out or reframing.
+SCENE GEOGRAPHY: bright clear late morning with natural white daylight at the wide landing steps of the grand teak noble house across the canal
+VISIBLE CAST: Phoem, a cheerful young Siamese fisherman about 24 with short messy black hair, sun-tanned skin and dimples, wearing a short-sleeved faded-indigo cotton shirt (always worn, never shirtless), a black cotton chong kraben, a green-and-yellow checked pha khao ma sash at the waist, a woven palm-leaf hat hanging on his back; his small sampan tied at the steps, full of happy silver fish with the big golden-scaled fish on top; a kind, plump senior head cook about 58 with grey hair in a neat bun, plain cream cotton sabai and dark pha nung; two young female servants carrying round bamboo baskets of fish
+CAMERA POSITION / VIEW DIRECTION: very wide shot from a slightly high angle, locked-off. Every person stays small and complete in the LOWER half of the frame for the whole clip; the top half stays calm empty background (the clear pale morning sky and the high carved gable roofs of the teak noble house), reserved for an on-screen card.
+START STATE: continue exactly from the starting image.
+ACTION: Small gentle movements only, nobody walks: Phoem, standing exactly where he is, hugs the new net to his chest and bows his head to the head cook; she pats his arm and nods kindly; the servants set baskets down and smile; the boat bobs gently. PROP LOCK: one single new cream-white cast net; it never multiplies or changes color. ANIMAL LOCK: one single big friendly golden-scaled fish, the same fish for the whole clip; it never duplicates, never changes color or size.
+END STATE: Phoem smiling beside the head cook in the morning light.
+CAMERA: locked-off static camera on a tripod: absolutely no push-in, no zoom, no dolly, no pan; the framing at the end is identical to the starting image; everyone stays small in the lower part of the frame and never walks toward the camera.
+VISUAL CONTINUITY: Preserve the starting image's faces, hair, wardrobe, set geometry, lighting character and color treatment, with natural neutral skin tones. Every head stays fully inside the frame for the whole clip. Allow only the specified actions and camera movement. No unplanned cuts, added people or animals, identity swaps or prop teleportation. Family-friendly: no blood, no injury, no open-mouth close-up, never show inside the mouth. Phoem always wears his indigo shirt.
+AUDIO MODE: no dialogue.
+No intelligible speech or speech-like lip-sync.
+AMBIENCE/SFX: warm calm Thai music.

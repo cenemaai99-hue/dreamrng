@@ -1,0 +1,18 @@
+# วินาที: 8
+# ภาพตั้งต้น: S03
+FNML13_S03 SHOT S03. One continuous shot of a stylized 3D animated feature film, vertical 9:16.
+TARGET DURATION: 8 seconds including handles.
+Animate the supplied starting image. Use only this request's image and instructions.
+STYLE LOCK: keep the stylized 3D CG animation look of the starting image for the whole clip: soft rounded shapes, large expressive eyes, smooth stylized skin, sculpted hair. Never drift toward live-action, photographic or realistic rendering.
+One continuous take: no cuts, no transitions, no dissolves, no fades, no zoom-out or reframing.
+SCENE GEOGRAPHY: dream, early dawn in a soft golden mist on a calm clear canal in old Ayutthaya, teak Thai houses on stilts with steep gabled roofs along the bank, coconut palms, clumps of water hyacinth, a wooden landing with a small sala, and across the water a grand teak noble house with wide landing steps; fish float and swim slowly through the open air above the water as if it were water
+VISIBLE CAST: Phoem, a cheerful young Siamese fisherman about 24 with short messy black hair, sun-tanned skin and dimples, wearing a short-sleeved faded-indigo cotton shirt (always worn, never shirtless), a black cotton chong kraben, a green-and-yellow checked pha khao ma sash at the waist, a woven palm-leaf hat hanging on his back, in his small sampan; fish swimming in the air
+CAMERA POSITION / VIEW DIRECTION: medium shot at eye level from the side, framed from the waist up for the whole clip; legs, knees and feet stay completely out of frame and never appear; the camera never pulls back, never zooms out, never tilts down.
+START STATE: Phoem lunging at a silver fish that slips between his fingers.
+ACTION: In real time: the silver fish slips out between Phoem's fingers; he grabs at another, it slips away too; he stops, looks at his empty hands, glances down at his empty bamboo basket, sets his jaw, scoops up the soft, loose bundle of old brown cast net from the bottom of the boat with both hands, draping it over his forearm, and in the last second swings the soft bundle up over his shoulder, ready to throw; the net stays a soft loose heap of brown mesh in his arms the whole time and does not open. PROP LOCK: the net is one single old brown Thai cast net (hae): a soft round mesh net with a ring of small lead weights around its edge and a hand rope, thrown by hand so it spreads open into a wide circle in the air; it has NO frame, NO hoop, NO handle and NO pole; it is never a scoop net, never a landing net; it never multiplies, never changes color. One single small wooden sampan boat; the wooden side of the boat hides his legs. Joyful, magical family-film mood, never scary: the fish are cute, friendly and alive; nobody falls into the water; the boat never capsizes; no blood, no gutting, no fish bones.
+END STATE: Phoem in a throwing stance, the soft bundled brown net over his shoulder, eyes looking up at the sky.
+CAMERA: locked-off static camera, no tilt; he stays framed from the waist up.
+VISUAL CONTINUITY: Preserve the starting image's faces, hair, wardrobe, set geometry, lighting character and color treatment, with natural neutral skin tones. Every head stays fully inside the frame for the whole clip. Allow only the specified actions and camera movement. No unplanned cuts, added people or animals, identity swaps or prop teleportation. Family-friendly: no blood, no injury, no open-mouth close-up, never show inside the mouth. Phoem always wears his indigo shirt.
+AUDIO MODE: no dialogue.
+No intelligible speech or speech-like lip-sync.
+AMBIENCE/SFX: a net swishing, water lapping.

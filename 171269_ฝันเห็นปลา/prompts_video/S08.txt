@@ -1,0 +1,18 @@
+# วินาที: 5
+# ภาพตั้งต้น: S08
+FNML13_S08 SHOT S08. One continuous shot of a stylized 3D animated feature film, vertical 9:16.
+TARGET DURATION: 5 seconds including handles.
+Animate the supplied starting image. Use only this request's image and instructions.
+STYLE LOCK: keep the stylized 3D CG animation look of the starting image for the whole clip: soft rounded shapes, large expressive eyes, smooth stylized skin, sculpted hair. Never drift toward live-action, photographic or realistic rendering.
+One continuous take: no cuts, no transitions, no dissolves, no fades, no zoom-out or reframing.
+SCENE GEOGRAPHY: bright clear late morning at the wooden landing of his house on the same canal: a calm clear canal in old Ayutthaya, teak Thai houses on stilts with steep gabled roofs along the bank, coconut palms, clumps of water hyacinth, a wooden landing with a small sala, and across the water a grand teak noble house with wide landing steps; a carved teak signboard hanging from the front eave beam of the landing sala
+VISIBLE CAST: Phoem, a cheerful young Siamese fisherman about 24 with short messy black hair, sun-tanned skin and dimples, wearing a short-sleeved faded-indigo cotton shirt (always worn, never shirtless), a black cotton chong kraben, a green-and-yellow checked pha khao ma sash at the waist, a woven palm-leaf hat hanging on his back, the new cream-white cast net draped over one shoulder
+CAMERA POSITION / VIEW DIRECTION: tight half-body shot (waist up) at eye level, locked-off static camera, straight-on; framed from the waist up for the whole clip; legs, knees and feet stay completely out of frame and never appear; the camera never pulls back, never zooms out, never tilts down.
+START STATE: Phoem smiling and waving under the sign.
+ACTION: Phoem smiles warmly and waves one hand at the camera in a relaxed, friendly way, then gives a small nod; he stays in place. PROP LOCK: one single new cream-white cast net; it never multiplies or changes color.
+END STATE: Phoem smiling and waving, framed from the waist up.
+CAMERA: locked-off static camera, no zoom, no dolly, the framing stays exactly the same.
+VISUAL CONTINUITY: Preserve the starting image's faces, hair, wardrobe, set geometry, lighting character and color treatment, with natural neutral skin tones. Every head stays fully inside the frame for the whole clip. Allow only the specified actions and camera movement. No unplanned cuts, added people or animals, identity swaps or prop teleportation. Family-friendly: no blood, no injury, no open-mouth close-up, never show inside the mouth. Phoem always wears his indigo shirt. The logo letters on the signboard stay exactly the same, sharp and undistorted for the whole clip; nothing passes in front of the sign.
+AUDIO MODE: no dialogue.
+No intelligible speech or speech-like lip-sync.
+AMBIENCE/SFX: morning birds, cheerful music.

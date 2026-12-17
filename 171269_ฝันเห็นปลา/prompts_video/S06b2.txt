@@ -1,0 +1,18 @@
+# วินาที: 7
+# ภาพตั้งต้น: last:S06b
+FNML13_S06b2 SHOT S06b2. One continuous shot of a stylized 3D animated feature film, vertical 9:16.
+TARGET DURATION: 7 seconds including handles.
+Animate the supplied starting image. Use only this request's image and instructions.
+STYLE LOCK: keep the stylized 3D CG animation look of the starting image for the whole clip: soft rounded shapes, large expressive eyes, smooth stylized skin, sculpted hair. Never drift toward live-action, photographic or realistic rendering.
+One continuous take: no cuts, no transitions, no dissolves, no fades, no zoom-out or reframing.
+SCENE GEOGRAPHY: early evening with a soft orange sky on the same canal: a calm clear canal in old Ayutthaya, teak Thai houses on stilts with steep gabled roofs along the bank, coconut palms, clumps of water hyacinth, a wooden landing with a small sala, and across the water a grand teak noble house with wide landing steps
+VISIBLE CAST: Phoem, a cheerful young Siamese fisherman about 24 with short messy black hair, sun-tanned skin and dimples, wearing a short-sleeved faded-indigo cotton shirt (always worn, never shirtless), a black cotton chong kraben, a green-and-yellow checked pha khao ma sash at the waist, a woven palm-leaf hat hanging on his back, in his small sampan; a kind old Thai grandmother neighbor about 70 with short white hair in a plain faded-brown sabai sitting on a wooden landing at the bank
+CAMERA POSITION / VIEW DIRECTION: very wide shot from a slightly high angle, locked-off. Every person stays small and complete in the LOWER half of the frame for the whole clip; the top half stays calm empty background (the soft orange evening sky and the green coconut palm fronds), reserved for an on-screen card.
+START STATE: continue exactly from the starting image.
+ACTION: Small gentle movements only, nobody walks: Phoem shrugs, laughs at himself and waves to the grandmother; she waves back, still chuckling; the boat drifts very slowly on the calm water; palm fronds sway gently. Everyone stays exactly where they are, small in the lower part of the frame.
+END STATE: both smiling in the evening light.
+CAMERA: locked-off static camera on a tripod: absolutely no push-in, no zoom, no dolly, no pan; the framing at the end is identical to the starting image; everyone stays small in the lower part of the frame and never walks toward the camera.
+VISUAL CONTINUITY: Preserve the starting image's faces, hair, wardrobe, set geometry, lighting character and color treatment, with natural neutral skin tones. Every head stays fully inside the frame for the whole clip. Allow only the specified actions and camera movement. No unplanned cuts, added people or animals, identity swaps or prop teleportation. Family-friendly: no blood, no injury, no open-mouth close-up, never show inside the mouth. Phoem always wears his indigo shirt.
+AUDIO MODE: no dialogue.
+No intelligible speech or speech-like lip-sync.
+AMBIENCE/SFX: soft laughter, calm Thai music.
