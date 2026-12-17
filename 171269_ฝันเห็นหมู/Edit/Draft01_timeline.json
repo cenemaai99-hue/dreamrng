@@ -1,0 +1,107 @@
+{
+ "segments": [
+  {
+   "shot": "COVER",
+   "file": "/Users/ypproduction/Desktop/ทำนายฝัน/171269_ฝันเห็นหมู/Edit/cover/cover_01.png",
+   "len": 0.5,
+   "speed": 1.0,
+   "still": "plain",
+   "start": 0.0
+  },
+  {
+   "shot": "S02",
+   "file": "/Users/ypproduction/Desktop/ทำนายฝัน/171269_ฝันเห็นหมู/out_video/S02_T01.mp4",
+   "len": 5.47,
+   "speed": 1.0,
+   "start": 0.5
+  },
+  {
+   "shot": "S03",
+   "file": "/Users/ypproduction/Desktop/ทำนายฝัน/171269_ฝันเห็นหมู/out_video/S03_T01.mp4",
+   "len": 6.72,
+   "speed": 1.0,
+   "start": 5.97
+  },
+  {
+   "shot": "S04",
+   "file": "/Users/ypproduction/Desktop/ทำนายฝัน/171269_ฝันเห็นหมู/out_video/S04_T01.mp4",
+   "len": 8.49,
+   "speed": 0.9413035335689048,
+   "start": 12.69
+  },
+  {
+   "shot": "S05",
+   "file": "/Users/ypproduction/Desktop/ทำนายฝัน/171269_ฝันเห็นหมู/out_video/S05_T01.mp4",
+   "len": 5.92,
+   "speed": 1.0,
+   "start": 21.189999999999998
+  },
+  {
+   "shot": "S01",
+   "file": "/Users/ypproduction/Desktop/ทำนายฝัน/171269_ฝันเห็นหมู/out_video/S01_T01.mp4",
+   "len": 4.47,
+   "speed": 1.0,
+   "start": 27.11
+  },
+  {
+   "shot": "S06w",
+   "file": "/Users/ypproduction/Desktop/ทำนายฝัน/171269_ฝันเห็นหมู/out_video/S06b_T01.mp4",
+   "len": 7.99,
+   "speed": 1.0,
+   "start": 31.58
+  },
+  {
+   "shot": "S06w",
+   "file": "/Users/ypproduction/Desktop/ทำนายฝัน/171269_ฝันเห็นหมู/out_video/S06b2_T01.mp4",
+   "len": 5.59,
+   "speed": 1.0,
+   "hold": 0.0,
+   "xf": 0.4,
+   "start": 39.18
+  },
+  {
+   "shot": "S06L",
+   "file": "/Users/ypproduction/Desktop/ทำนายฝัน/171269_ฝันเห็นหมู/out_video/S06c_T01.mp4",
+   "len": 6.99,
+   "speed": 1.0,
+   "start": 44.788332999999994
+  },
+  {
+   "shot": "S06L",
+   "file": "/Users/ypproduction/Desktop/ทำนายฝัน/171269_ฝันเห็นหมู/out_video/S06c2_T01.mp4",
+   "len": 7.38,
+   "speed": 0.9475943956446533,
+   "hold": 0.0,
+   "xf": 0.4,
+   "start": 51.388332999999996
+  },
+  {
+   "shot": "S07",
+   "file": "/Users/ypproduction/Desktop/ทำนายฝัน/171269_ฝันเห็นหมู/out_video/S06c2_T01.mp4",
+   "len": 16.32,
+   "speed": 1.0,
+   "still": "loop",
+   "start": 58.788332999999994
+  },
+  {
+   "shot": "S08",
+   "file": "/Users/ypproduction/Desktop/ทำนายฝัน/171269_ฝันเห็นหมู/out_video/S08_T01.mp4",
+   "len": 5.52,
+   "speed": 0.9042875,
+   "start": 75.12166599999999
+  }
+ ],
+ "start": {
+  "COVER": 0.0,
+  "S02": 0.5,
+  "S03": 5.97,
+  "S04": 12.69,
+  "S05": 21.189999999999998,
+  "S01": 27.11,
+  "S06w": 31.58,
+  "S06L": 44.788332999999994,
+  "S07": 58.788332999999994,
+  "S08": 75.12166599999999
+ },
+ "total": 80.64
+}

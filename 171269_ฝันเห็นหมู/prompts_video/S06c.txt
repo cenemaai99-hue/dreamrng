@@ -1,0 +1,18 @@
+# วินาที: 7
+# ภาพตั้งต้น: S06c
+FNML11_S06c SHOT S06c. One continuous shot of a stylized 3D animated feature film, vertical 9:16.
+TARGET DURATION: 7 seconds including handles.
+Animate the supplied starting image. Use only this request's image and instructions.
+STYLE LOCK: keep the stylized 3D CG animation look of the starting image for the whole clip: soft rounded shapes, large expressive eyes, smooth stylized skin, sculpted hair. Never drift toward live-action, photographic or realistic rendering.
+One continuous take: no cuts, no transitions, no dissolves, no fades, no zoom-out or reframing.
+SCENE GEOGRAPHY: bright clear morning with natural white daylight at an Ayutthaya floating market: an open teak market sala pavilion with a carved gold gable at the canal edge, old glazed brown clay rice jars with wooden lids under it, wooden boats on the canal, coconut palms, a white chedi far behind, busy and cheerful
+VISIBLE CAST: Khwan Khao, a beautiful cheerful young Siamese woman about 23, large sparkling dark-brown eyes, rosy cheeks, glossy black hair in a neat low bun with a gold hairpin and a white gardenia above her right ear, wearing a glittering buttercup-yellow silk sabai embroidered with gold over her left shoulder, a pandan-green gold-patterned pha nung skirt, a gold belt with an emerald buckle, a gold collar necklace with green gems, gold armlets, bangles and long gold earrings, standing beside her old clay rice jar; a kind elderly merchant about 60 in a plain cream silk shirt; a short line of villagers; one big, round, clean, cute pink pig with a friendly smiling face, small floppy ears, a curly tail and a bright red silk ribbon bow around its neck, lying beside the jar
+CAMERA POSITION / VIEW DIRECTION: very wide shot from a slightly high angle, locked-off. Every person stays small and complete in the LOWER half of the frame for the whole clip; the top half stays calm empty background (the clear pale morning sky and the roof eaves of the sala far above), reserved for an on-screen card.
+START STATE: the merchant handing Khwan Khao a small red silk money pouch beside the jar.
+ACTION: The merchant smiles and places the small red silk pouch tied with gold cord into Khwan Khao's hands; she raises her hands in a respectful wai, beaming; the villagers in line smile; the pig beside the jar rolls happily onto its back. They all stay on the same spot. PROP LOCK: one single small red silk pouch; it does not open or multiply. ANIMAL LOCK: one single big pink pig with one red ribbon bow, the same pig for the whole clip; it never duplicates, never changes color or size, and the red bow never disappears.
+END STATE: Khwan Khao holding the pouch, beaming, both still small in the lower part of the frame.
+CAMERA: locked-off static camera on a tripod: absolutely no push-in, no zoom, no dolly, no pan; the framing at the end is identical to the starting image; everyone stays small in the lower part of the frame and never walks toward the camera.
+VISUAL CONTINUITY: Preserve the starting image's faces, hair, wardrobe, set geometry, lighting character and color treatment, with natural neutral skin tones. Every head stays fully inside the frame for the whole clip. Allow only the specified actions and camera movement. No unplanned cuts, added people or animals, identity swaps or prop teleportation. Family-friendly: no blood, no open-mouth close-up, never show inside the mouth. Cheerful, cute family-film mood: the pigs are clean, adorable and happy; nobody hurts or roughly grabs the animals; no meat, no butchering, no mud mess.
+AUDIO MODE: no dialogue.
+No intelligible speech or speech-like lip-sync.
+AMBIENCE/SFX: a gentle market bustle, warm calm Thai music.

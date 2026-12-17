@@ -1,0 +1,18 @@
+# วินาที: 5
+# ภาพตั้งต้น: S01
+FNML11_S01 SHOT S01. One continuous shot of a stylized 3D animated feature film, vertical 9:16.
+TARGET DURATION: 5 seconds including handles.
+Animate the supplied starting image. Use only this request's image and instructions.
+STYLE LOCK: keep the stylized 3D CG animation look of the starting image for the whole clip: soft rounded shapes, large expressive eyes, smooth stylized skin, sculpted hair. Never drift toward live-action, photographic or realistic rendering.
+One continuous take: no cuts, no transitions, no dissolves, no fades, no zoom-out or reframing.
+SCENE GEOGRAPHY: early morning on the open teak veranda of the stilt house, the bamboo pigsty below
+VISIBLE CAST: Khwan Khao, a beautiful cheerful young Siamese woman about 23, large sparkling dark-brown eyes, rosy cheeks, glossy black hair in a neat low bun with a gold hairpin and a white gardenia above her right ear, wearing a glittering buttercup-yellow silk sabai embroidered with gold over her left shoulder, a pandan-green gold-patterned pha nung skirt, a gold belt with an emerald buckle, a gold collar necklace with green gems, gold armlets, bangles and long gold earrings, sitting at the edge of the veranda; one big, round, clean, cute pink pig with a friendly smiling face, small floppy ears, a curly tail and a bright red silk ribbon bow around its neck, asleep in the sty
+CAMERA POSITION / VIEW DIRECTION: medium close-up at eye level, locked-off static camera, framed from the waist up for the whole clip; legs, knees and feet stay completely out of frame and never appear; the camera never pulls back, never zooms out, never tilts down.
+START STATE: Khwan Khao resting her chin on her hand, looking at the sleeping pig.
+ACTION: Khwan Khao watches the sleeping pig snore softly, giggles, then turns her head to the camera and raises her eyebrows with an amused, curious smile.
+END STATE: Khwan Khao smiling curiously at the camera.
+CAMERA: locked-off static camera, no zoom; framed from the waist up for the whole clip; legs, knees and feet stay completely out of frame and never appear; the camera never pulls back, never zooms out, never tilts down.
+VISUAL CONTINUITY: Preserve the starting image's faces, hair, wardrobe, set geometry, lighting character and color treatment, with natural neutral skin tones. Every head stays fully inside the frame for the whole clip. Allow only the specified actions and camera movement. No unplanned cuts, added people or animals, identity swaps or prop teleportation. Family-friendly: no blood, no open-mouth close-up, never show inside the mouth. Cheerful, cute family-film mood: the pigs are clean, adorable and happy; nobody hurts or roughly grabs the animals; no meat, no butchering, no mud mess.
+AUDIO MODE: no dialogue.
+No intelligible speech or speech-like lip-sync.
+AMBIENCE/SFX: a soft pig snore, morning birds.
