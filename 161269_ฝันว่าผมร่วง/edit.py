@@ -19,7 +19,8 @@ DREAM_CARD = os.path.join(os.path.dirname(HERE), '.claude', 'skills', 'Dreamvdo-
 
 OV, VO, ED = os.path.join(HERE, 'out_video'), os.path.join(HERE, 'เสียง', 'บรรยาย'), os.path.join(HERE, 'Edit')
 SFX = lambda f: os.path.join(ROOT, 'sfx', f)
-MUSIC_DREAM, MUSIC_WARM = SFX('mystery_dark_ba64326f.mp3'), SFX('happy_uplifting_f35eae20.mp3')
+# เพลงคลอไทย Atlas • Thailand (Vadim_Makes_Sound · Pixabay 562340 · ระนาด ขิม ฆ้อง ขลุ่ย) ทั้งคลิป (ผู้ใช้เลือก 17 ธ.ค.) · เดิม mystery_dark + happy_uplifting
+MUSIC_DREAM = MUSIC_WARM = os.path.join(HERE, 'เสียง', 'เพลง', 'atlas_thailand_562340.mp3')
 STING, WHOOSH, SPARKLE = SFX('fs_suspense_sting_fs-506295.mp3'), SFX('whoosh_0453066f.mp3'), SFX('sparkle_mi829ba4f9.mp3')
 W, H, FPS = 720, 1280, 24
 XF = 0.4   # วินาทีเฟดผสมรอยต่อคลิปต่อเนื่อง (chain)
@@ -398,7 +399,8 @@ Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
     split = start['S06w']
     ins += ['-i', MUSIC_DREAM]; flt.append(f'[{k}:a]aresample=48000,atrim=0:{split + 1:.2f},afade=t=in:d=1.0,afade=t=out:st={split - 0.6:.2f}:d=1.2,volume=0.2[m1]'); k += 1
     ins += ['-i', MUSIC_WARM]; ms = int((split - 0.3) * 1000)
-    flt.append(f'[{k}:a]aresample=48000,atrim=0:{total - split + 1:.2f},afade=t=in:d=1.2,afade=t=out:st={total - split - 1.2:.2f}:d=1.5,adelay={ms}|{ms},volume=0.2[m2]'); k += 1
+    mo = split - 0.3 if MUSIC_WARM == MUSIC_DREAM else 0   # เพลงเดียวทั้งคลิป: ช่วงหลังเล่นต่อจากตำแหน่งเดิม ไม่เริ่มเพลงใหม่
+    flt.append(f'[{k}:a]aresample=48000,atrim={mo:.2f}:{mo + total - split + 1:.2f},asetpts=PTS-STARTPTS,afade=t=in:d=1.2,afade=t=out:st={total - split - 1.2:.2f}:d=1.5,adelay={ms}|{ms},volume=0.2[m2]'); k += 1
     sx = []
     for f, at, vol in [(STING, start['S04'], 0.45), (SPARKLE, start['S04'] + 0.2, 0.5),   # ไม่ใช้ whoosh (ผู้ใช้ไม่เอา)
                        (SPARKLE, start['S07'] + 0.6, 0.45)]:
