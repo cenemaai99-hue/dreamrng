@@ -257,9 +257,6 @@ def main():
         sys.exit('! ยังไม่มีภาพปก Edit/cover/cover_NN.png — ทำปกก่อน (dream-cover) คลิปเปิดด้วยปก 0.5 วิ')
     cov = cov[-1]
     segs.append({'shot': 'COVER', 'file': os.path.join(ED, 'cover', cov), 'len': COVER_LEN, 'speed': 1.0, 'still': 'plain'})
-    for s in ['S02', 'S03', 'S04', 'S05']:
-        add(s, s, vod[s] + VO_IN + PAD)
-    add('S01', 'S01', vod['S01'] + VO_IN + PAD)          # ชื่อตอน หลังฝันจบ (ภาพช็อตหลับ S01)
     def chain(shot, c1, c2, need):
         """ช่วงการ์ดยาว: คลิปแรกเต็มคลิป ต่อด้วยคลิปต่อเนื่องจากเฟรมท้าย (<c>2) ไม่ให้ภาพค้าง"""
         d1 = min(dur(take(c1)) - 0.05, need)
@@ -270,6 +267,11 @@ def main():
         elif need - d1 > 0.1:
             addh(shot, c2, need - d1 + XF, slow=0.85)
             segs[-1]['xf'] = XF   # เฟดผสมรอยต่อ: เฟรมแรกของคลิปต่อสี/รายละเอียดไม่ตรงเฟรมท้ายคลิปแรก ตัดชนแล้วเห็นภาพกระโดด (ผู้ใช้บอกกระตุก 16 ธ.ค.)
+    for s in ['S02', 'S03']:
+        add(s, s, vod[s] + VO_IN + PAD)
+    chain('S04', 'S04a', 'S04', vod['S04'] + VO_IN + PAD)   # EP14: S04a ก้าวเข้าหาเสือ ขี่ กระโจนข้ามเหว (ต่อจากเฟรมท้าย S03) → เฟดผสมเข้า S04 ลงหน้าประตูวัง
+    add('S05', 'S05', vod['S05'] + VO_IN + PAD)
+    add('S01', 'S01', vod['S01'] + VO_IN + PAD)          # ชื่อตอน หลังฝันจบ (ภาพช็อตหลับ S01)
     chain('S06w', 'S06b', 'S06b2', vod['S06w'] + VO_IN + PAD)   # การ์ด ระวัง ๔ เรื่อง
     chain('S06L', 'S06c', 'S06c2', vod['S06L'] + VO_IN + PAD)   # การ์ด โชคลาภ ๔ เรื่อง
     segs.append({'shot': 'S07', 'file': take('S06c2'), 'len': round(vod['S07'] + VO_IN + HOLD, 2), 'speed': 1.0, 'still': 'loop'})   # ฉากหลังการ์ดเลข: ฟุตเทจเดิม S06c2 เล่นถอยหลังจากเฟรมท้าย (ต่อเนื่องกับช่วงก่อน) แล้วเดินหน้า วน · ไม่เบลอ หรี่แสงเล็กน้อย (ผู้ใช้สั่ง 16 ธ.ค.)

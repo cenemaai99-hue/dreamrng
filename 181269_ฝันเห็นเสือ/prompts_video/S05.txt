@@ -1,0 +1,18 @@
+# วินาที: 7
+# ภาพตั้งต้น: S05
+FNML14_S05 SHOT S05. One continuous shot of a stylized 3D animated feature film, vertical 9:16.
+TARGET DURATION: 7 seconds including handles.
+Animate the supplied starting image. Use only this request's image and instructions.
+STYLE LOCK: keep the stylized 3D CG animation look of the starting image for the whole clip: soft rounded shapes, large expressive eyes, smooth stylized skin, sculpted hair. Never drift toward live-action, photographic or realistic rendering.
+One continuous take: no cuts, no transitions, no dissolves, no fades, no zoom-out or reframing.
+SCENE GEOGRAPHY: night just before dawn inside a small Ayutthaya teak Thai house bedroom: a white mosquito net, a woven mat, a clay oil lamp, dried herb bundles on a bamboo rail, pale light at the window slats
+VISIBLE CAST: Phueng, a young Siamese woman about 26 with black hair in a loose low bun, wearing her cream long-sleeved blouse, lying asleep on her side hugging a long pillow, a thin cream blanket over her legs
+CAMERA POSITION / VIEW DIRECTION: close shot at mat level from the side, locked-off static camera; the blanket keeps her legs and feet covered the whole clip, feet never visible; the camera never pulls back, never zooms out, never tilts down.
+START STATE: Phueng fast asleep on her side, eyes closed, both arms hugging the long pillow tightly.
+ACTION: In real time: Phueng sleeps peacefully for about one second, hugging the pillow; then she suddenly jolts awake with a gasp, her eyes snap wide open and she sits bolt upright in one quick startled movement, the blanket staying over her legs; she looks down at her arms still tightly hugging the pillow, slowly loosens them, then turns toward the camera with a puzzled, wondering look. No slow motion.
+END STATE: Phueng sitting up under the net, looking at the camera, puzzled; the blanket still over her legs.
+CAMERA: locked-off static camera, no zoom; she rises into the empty space above her; her head stays fully inside the frame; legs and feet stay covered and never visible.
+VISUAL CONTINUITY: Preserve the starting image's faces, hair, wardrobe, set geometry, lighting character and color treatment, with natural neutral skin tones. Every head stays fully inside the frame for the whole clip. Allow only the specified actions and camera movement. No unplanned cuts, added people or animals, identity swaps or prop teleportation. Family-friendly: no blood, no injury, no open-mouth close-up, never show inside the mouth. Phueng always wears her cream blouse with the green sabai.
+AUDIO MODE: no dialogue.
+No intelligible speech or speech-like lip-sync.
+AMBIENCE/SFX: crickets fading, a soft gasp.

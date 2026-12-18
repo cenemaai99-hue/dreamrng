@@ -1,0 +1,18 @@
+# วินาที: 7
+# ภาพตั้งต้น: S06c
+FNML14_S06c SHOT S06c. One continuous shot of a stylized 3D animated feature film, vertical 9:16.
+TARGET DURATION: 7 seconds including handles.
+Animate the supplied starting image. Use only this request's image and instructions.
+STYLE LOCK: keep the stylized 3D CG animation look of the starting image for the whole clip: soft rounded shapes, large expressive eyes, smooth stylized skin, sculpted hair. Never drift toward live-action, photographic or realistic rendering.
+One continuous take: no cuts, no transitions, no dissolves, no fades, no zoom-out or reframing.
+SCENE GEOGRAPHY: bright clear late morning with natural white daylight at the front courtyard of the Ayutthaya royal palace: a white-washed wall with bai sema crenellations, a gate tower with a golden prang spire, huge vermilion gate doors, a brick-paved courtyard, the gate doors open
+VISIBLE CAST: Phueng, a bright young Siamese woman about 26 with long black hair in a low bun held by a wooden pin, a cream long-sleeved blouse with a dark leaf-green sabai draped over it (always fully dressed), a reddish-brown pha nung, an indigo shoulder bag; a kind elderly royal physician about 65 with white hair in a topknot, white cotton jacket and dark pha nung; a cheerful young male herbal apprentice about 25 in a white cotton shirt; palace guards in red jackets with spears in two rows in the background
+CAMERA POSITION / VIEW DIRECTION: very wide shot from a slightly high angle, locked-off. Every person stays small and complete in the LOWER half of the frame for the whole clip; the top half stays calm empty background (the clear pale morning sky and the top of the gate tower), reserved for an on-screen card.
+START STATE: the royal physician placing a vermilion-red silk sash with a gold tiger-stripe pattern over Phueng's shoulder.
+ACTION: The physician settles the red sash on Phueng's shoulder and pats her arm kindly; Phueng raises her hands in a respectful wai, beaming; the young apprentice smiles and returns a wai; the guards stand still. They all stay on the same spot. This is waking real life: there is NO tiger and NO animal anywhere. No money, no coins.
+END STATE: Phueng wearing the red sash, beaming, everyone small in the lower part of the frame.
+CAMERA: locked-off static camera on a tripod: absolutely no push-in, no zoom, no dolly, no pan; the framing at the end is identical to the starting image; everyone stays small in the lower part of the frame and never walks toward the camera.
+VISUAL CONTINUITY: Preserve the starting image's faces, hair, wardrobe, set geometry, lighting character and color treatment, with natural neutral skin tones. Every head stays fully inside the frame for the whole clip. Allow only the specified actions and camera movement. No unplanned cuts, added people or animals, identity swaps or prop teleportation. Family-friendly: no blood, no injury, no open-mouth close-up, never show inside the mouth. Phueng always wears her cream blouse with the green sabai.
+AUDIO MODE: no dialogue.
+No intelligible speech or speech-like lip-sync.
+AMBIENCE/SFX: a gentle courtyard ambience, warm calm Thai music.

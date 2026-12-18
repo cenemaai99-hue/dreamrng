@@ -1,0 +1,18 @@
+# วินาที: 5
+# ภาพตั้งต้น: S01
+FNML14_S01 SHOT S01. One continuous shot of a stylized 3D animated feature film, vertical 9:16.
+TARGET DURATION: 5 seconds including handles.
+Animate the supplied starting image. Use only this request's image and instructions.
+STYLE LOCK: keep the stylized 3D CG animation look of the starting image for the whole clip: soft rounded shapes, large expressive eyes, smooth stylized skin, sculpted hair. Never drift toward live-action, photographic or realistic rendering.
+One continuous take: no cuts, no transitions, no dissolves, no fades, no zoom-out or reframing.
+SCENE GEOGRAPHY: early morning with fresh natural daylight at the small teak rest sala at the forest entrance of a hillside bamboo forest in old Ayutthaya: tall green bamboo, a dirt path, a small teak rest sala at the forest entrance, a mossy rocky ledge over a deep misty ravine, and far across the ravine the golden prang spires of the royal palace
+VISIBLE CAST: Phueng, a bright young Siamese woman about 26 with long black hair in a low bun held by a wooden pin, a cream long-sleeved blouse with a dark leaf-green sabai draped over it (always fully dressed), a reddish-brown pha nung, an indigo shoulder bag, wearing a bamboo herb basket on her back
+CAMERA POSITION / VIEW DIRECTION: medium close-up at eye level, locked-off static camera, framed from the waist up for the whole clip; legs, knees and feet stay completely out of frame and never appear; the camera never pulls back, never zooms out, never tilts down.
+START STATE: Phueng standing by the sala, looking down at the ground.
+ACTION: Phueng glances down at the smooth ground where there are no paw prints, tilts her head, then looks up at the camera with an amused, puzzled little smile and raises her eyebrows. She stays in place.
+END STATE: Phueng smiling curiously at the camera.
+CAMERA: locked-off static camera, no zoom; framed from the waist up for the whole clip; legs, knees and feet stay completely out of frame and never appear; the camera never pulls back, never zooms out, never tilts down.
+VISUAL CONTINUITY: Preserve the starting image's faces, hair, wardrobe, set geometry, lighting character and color treatment, with natural neutral skin tones. Every head stays fully inside the frame for the whole clip. Allow only the specified actions and camera movement. No unplanned cuts, added people or animals, identity swaps or prop teleportation. Family-friendly: no blood, no injury, no open-mouth close-up, never show inside the mouth. Phueng always wears her cream blouse with the green sabai.
+AUDIO MODE: no dialogue.
+No intelligible speech or speech-like lip-sync.
+AMBIENCE/SFX: morning birds, bamboo leaves rustling.

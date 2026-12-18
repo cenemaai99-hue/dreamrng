@@ -1,0 +1,18 @@
+# วินาที: 7
+# ภาพตั้งต้น: last:S06b
+FNML14_S06b2 SHOT S06b2. One continuous shot of a stylized 3D animated feature film, vertical 9:16.
+TARGET DURATION: 7 seconds including handles.
+Animate the supplied starting image. Use only this request's image and instructions.
+STYLE LOCK: keep the stylized 3D CG animation look of the starting image for the whole clip: soft rounded shapes, large expressive eyes, smooth stylized skin, sculpted hair. Never drift toward live-action, photographic or realistic rendering.
+One continuous take: no cuts, no transitions, no dissolves, no fades, no zoom-out or reframing.
+SCENE GEOGRAPHY: early evening with warm orange light in an herbalist's workshop under a teak Thai house on stilts: bamboo racks of drying herbs, baskets of herbs stacked high, palm-leaf order slips on a string
+VISIBLE CAST: Phueng, a bright young Siamese woman about 26 with long black hair in a low bun held by a wooden pin, a cream long-sleeved blouse with a dark leaf-green sabai draped over it (always fully dressed), a reddish-brown pha nung, an indigo shoulder bag, sitting on a low mat with a stone mortar; two small tabby cats with tiger-like stripes sleeping beside the mortar
+CAMERA POSITION / VIEW DIRECTION: very wide shot from a slightly high angle, locked-off. Every person stays small and complete in the LOWER half of the frame for the whole clip; the top half stays calm empty background (the slatted teak wall and the rail of hanging herb bundles), reserved for an on-screen card.
+START STATE: continue exactly from the starting image.
+ACTION: Small gentle movements only, nobody walks: Phueng keeps pounding herbs, then reaches out and gently strokes one of the sleeping cats, which stretches happily; the drying herb bundles sway slightly. Everyone stays exactly where they are, small in the lower part of the frame.
+END STATE: Phueng smiling at the cat, the mortar in front of her.
+CAMERA: locked-off static camera on a tripod: absolutely no push-in, no zoom, no dolly, no pan; the framing at the end is identical to the starting image; everyone stays small in the lower part of the frame and never walks toward the camera.
+VISUAL CONTINUITY: Preserve the starting image's faces, hair, wardrobe, set geometry, lighting character and color treatment, with natural neutral skin tones. Every head stays fully inside the frame for the whole clip. Allow only the specified actions and camera movement. No unplanned cuts, added people or animals, identity swaps or prop teleportation. Family-friendly: no blood, no injury, no open-mouth close-up, never show inside the mouth. Phueng always wears her cream blouse with the green sabai.
+AUDIO MODE: no dialogue.
+No intelligible speech or speech-like lip-sync.
+AMBIENCE/SFX: soft purring, calm Thai music.

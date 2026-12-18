@@ -1,0 +1,18 @@
+# วินาที: 8
+# ภาพตั้งต้น: last:S03
+FNML14_S04a SHOT S04a. One continuous shot of a stylized 3D animated feature film, vertical 9:16.
+TARGET DURATION: 8 seconds including handles.
+Animate the supplied starting image. Use only this request's image and instructions.
+STYLE LOCK: keep the stylized 3D CG animation look of the starting image for the whole clip: soft rounded shapes, large expressive eyes, smooth stylized skin, sculpted hair. Never drift toward live-action, photographic or realistic rendering.
+One continuous take: no cuts, no transitions, no dissolves, no fades, no zoom-out or reframing.
+SCENE GEOGRAPHY: dream, before dawn in soft white-blue mist in a hillside bamboo forest in old Ayutthaya: tall green bamboo, a dirt path, a small teak rest sala at the forest entrance, a mossy rocky ledge over a deep misty ravine, and far across the ravine the golden prang spires of the royal palace
+VISIBLE CAST: Phueng, a bright young Siamese woman about 26 with long black hair in a low bun held by a wooden pin, a cream long-sleeved blouse with a dark leaf-green sabai draped over it (always fully dressed), a reddish-brown pha nung, an indigo shoulder bag, wearing a bamboo herb basket on her back; ONE big friendly Indochinese tiger with warm orange fur, black stripes, a white chest and kind amber eyes; a clay pot of gold-veined wan herb at the far end of the ledge
+CAMERA POSITION / VIEW DIRECTION: medium-wide shot from the side of the ledge; the camera stays in place and only pans gently to follow the action.
+START STATE: continue exactly from the starting image.
+ACTION: In real time, no slow motion: Phueng takes three slow, careful steps toward the tiger and holds out her open hand; the tiger lowers its head and gently sniffs her hand, then calmly lies down low on its belly in front of her; she climbs onto its back, sits astride its shoulders and hugs its neck with one arm, then reaches down and picks up the clay pot of wan herb, holding it to her chest; the tiger rises, bounds along the ledge to its very edge and leaps powerfully out over the misty ravine, Phueng holding on tightly, her hair and sabai flying. She never falls; the tiger's body hides her legs. ANIMAL LOCK: exactly one tiger, the same tiger for the whole clip; it never duplicates, never changes size, color or stripes. The tiger is calm and gentle: its mouth stays closed, no bared teeth, no roaring, no claws, no biting, no pouncing at her. PROP LOCK: exactly one small round clay pot with one gold-veined wan herb plant; it never duplicates, never changes. Thrilling family-adventure mood, never scary: nobody falls, nobody is hurt; no blood.
+END STATE: the tiger mid-leap in the air over the misty ravine with Phueng safely on its back, the golden palace spires far ahead.
+CAMERA: gentle pan following the tiger to the edge of the ledge; no zoom-out.
+VISUAL CONTINUITY: Preserve the starting image's faces, hair, wardrobe, set geometry, lighting character and color treatment, with natural neutral skin tones. Every head stays fully inside the frame for the whole clip. Allow only the specified actions and camera movement. No unplanned cuts, added people or animals, identity swaps or prop teleportation. Family-friendly: no blood, no injury, no open-mouth close-up, never show inside the mouth. Phueng always wears her cream blouse with the green sabai.
+AUDIO MODE: no dialogue.
+No intelligible speech or speech-like lip-sync.
+AMBIENCE/SFX: soft paws on stone, a rush of wind, a soft sting as it leaps (no whoosh).

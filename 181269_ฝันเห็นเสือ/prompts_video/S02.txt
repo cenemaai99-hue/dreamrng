@@ -1,0 +1,18 @@
+# วินาที: 6
+# ภาพตั้งต้น: S02
+FNML14_S02 SHOT S02. One continuous shot of a stylized 3D animated feature film, vertical 9:16.
+TARGET DURATION: 6 seconds including handles.
+Animate the supplied starting image. Use only this request's image and instructions.
+STYLE LOCK: keep the stylized 3D CG animation look of the starting image for the whole clip: soft rounded shapes, large expressive eyes, smooth stylized skin, sculpted hair. Never drift toward live-action, photographic or realistic rendering.
+One continuous take: no cuts, no transitions, no dissolves, no fades, no zoom-out or reframing.
+SCENE GEOGRAPHY: dream, before dawn in soft white-blue mist in a hillside bamboo forest in old Ayutthaya: tall green bamboo, a dirt path, a small teak rest sala at the forest entrance, a mossy rocky ledge over a deep misty ravine, and far across the ravine the golden prang spires of the royal palace
+VISIBLE CAST: Phueng, a bright young Siamese woman about 26 with long black hair in a low bun held by a wooden pin, a cream long-sleeved blouse with a dark leaf-green sabai draped over it (always fully dressed), a reddish-brown pha nung, an indigo shoulder bag, kneeling on the path beside a huge tiger paw print
+CAMERA POSITION / VIEW DIRECTION: low three-quarter side shot from a little above ground level; her whole kneeling figure stays in frame, her feet hidden under her pha nung.
+START STATE: Phueng kneeling, her hand resting inside the giant paw print.
+ACTION: Phueng slowly spreads her fingers inside the huge paw print, feeling how big it is; a faint wisp of warm steam curls up from the print around her hand; she lifts her head and her eyes follow the trail of giant paw prints leading up the path into the misty bamboo forest; bamboo leaves sway gently. She stays kneeling. No tiger appears.
+END STATE: Phueng looking up the trail of paw prints with an alert, wondering face.
+CAMERA: a very slow, gentle push-in toward her face; her kneeling figure stays complete.
+VISUAL CONTINUITY: Preserve the starting image's faces, hair, wardrobe, set geometry, lighting character and color treatment, with natural neutral skin tones. Every head stays fully inside the frame for the whole clip. Allow only the specified actions and camera movement. No unplanned cuts, added people or animals, identity swaps or prop teleportation. Family-friendly: no blood, no injury, no open-mouth close-up, never show inside the mouth. Phueng always wears her cream blouse with the green sabai.
+AUDIO MODE: no dialogue.
+No intelligible speech or speech-like lip-sync.
+AMBIENCE/SFX: bamboo leaves rustling, soft wind.
